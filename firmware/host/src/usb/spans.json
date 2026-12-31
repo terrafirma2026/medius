@@ -1,0 +1,4881 @@
+{
+  "input": "medius_host.bin",
+  "version": "3.6.2",
+  "sha256": "b57a2c5327d1e38204698abc6fe215bbeaa640b45ef825dffe492c69b349f1ed",
+  "size": 538000,
+  "definition": "All ranges are hex [start,end) pairs. For each function concatenate bytes in listed order, excluding padding and gaps. ranges use native virtual addresses. file_ranges use offsets in the application binary.",
+  "functions": {
+    "0x4037707c": {
+      "name": "host_get_queued_generation",
+      "source": "outbound.c",
+      "body_bytes": 13,
+      "instruction_count": 5,
+      "sha256": "c6a683ca1e21cc1da4f26aa16f727522c5c8881486b96d01b0f1432fd5652ca9",
+      "ranges": [
+        [
+          "0x4037707c",
+          "0x40377089"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x632e8",
+          "0x632f5"
+        ]
+      ]
+    },
+    "0x4037708c": {
+      "name": "host_generation_is_applied",
+      "source": "outbound.c",
+      "body_bytes": 24,
+      "instruction_count": 9,
+      "sha256": "8988baab52b515042c8562ded07a0dc3d655532188c0bc7a69b6e845db3dcf14",
+      "ranges": [
+        [
+          "0x4037708c",
+          "0x403770a4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x632f8",
+          "0x63310"
+        ]
+      ]
+    },
+    "0x403770b4": {
+      "name": "host_get_forwarding_inhibit",
+      "source": "streams.c",
+      "body_bytes": 17,
+      "instruction_count": 6,
+      "sha256": "db2540d54e5d24bae024263c2a07a866ba88a16b6debc21e6998c7019bfade58",
+      "ranges": [
+        [
+          "0x403770b4",
+          "0x403770c5"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x63320",
+          "0x63331"
+        ]
+      ]
+    },
+    "0x403770f0": {
+      "name": "hid_submit_read",
+      "source": "streams.c",
+      "body_bytes": 185,
+      "instruction_count": 71,
+      "sha256": "afffbe09bf2e21fbd0e0a2218bea4c6b0f0bc34dc0ff94ab42fe0014d37022d0",
+      "ranges": [
+        [
+          "0x403770f0",
+          "0x403771a5"
+        ],
+        [
+          "0x403771a6",
+          "0x403771aa"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6335c",
+          "0x63411"
+        ],
+        [
+          "0x63412",
+          "0x63416"
+        ]
+      ]
+    },
+    "0x40377a80": {
+      "name": "host_iso_rearm",
+      "source": "periodic.c",
+      "body_bytes": 213,
+      "instruction_count": 79,
+      "sha256": "609f29f068c08f1b0161b6433cfaad62b995ff242d7ceea494dab495680e6993",
+      "ranges": [
+        [
+          "0x40377a80",
+          "0x40377aae"
+        ],
+        [
+          "0x40377ab1",
+          "0x40377b58"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x63cec",
+          "0x63d1a"
+        ],
+        [
+          "0x63d1d",
+          "0x63dc4"
+        ]
+      ]
+    },
+    "0x40377b58": {
+      "name": "host_iso_complete",
+      "source": "periodic.c",
+      "body_bytes": 251,
+      "instruction_count": 98,
+      "sha256": "91286fb0b33ded08a81c25a0bedc66dc36a6502f9c913c7862ac9f5e8dd9980b",
+      "ranges": [
+        [
+          "0x40377b58",
+          "0x40377bcb"
+        ],
+        [
+          "0x40377bcc",
+          "0x40377c54"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x63dc4",
+          "0x63e37"
+        ],
+        [
+          "0x63e38",
+          "0x63ec0"
+        ]
+      ]
+    },
+    "0x40377c54": {
+      "name": "host_iso_receive_out",
+      "source": "periodic.c",
+      "body_bytes": 307,
+      "instruction_count": 111,
+      "sha256": "e3175a5e673e4af31bdb70f899866a82e7e135bcbcbd78162442d45d5537ca83",
+      "ranges": [
+        [
+          "0x40377c54",
+          "0x40377cb2"
+        ],
+        [
+          "0x40377cb4",
+          "0x40377cc3"
+        ],
+        [
+          "0x40377cc4",
+          "0x40377d7f"
+        ],
+        [
+          "0x40377d80",
+          "0x40377d8b"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x63ec0",
+          "0x63f1e"
+        ],
+        [
+          "0x63f20",
+          "0x63f2f"
+        ],
+        [
+          "0x63f30",
+          "0x63feb"
+        ],
+        [
+          "0x63fec",
+          "0x63ff7"
+        ]
+      ]
+    },
+    "0x4037a0ac": {
+      "name": "host_mark_activity",
+      "source": "outbound.c",
+      "body_bytes": 26,
+      "instruction_count": 9,
+      "sha256": "a537bb58e95805f630b7e720efdde92a8c32bb882a6bc1ada157d724e0b909e5",
+      "ranges": [
+        [
+          "0x4037a0ac",
+          "0x4037a0c6"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x66318",
+          "0x66332"
+        ]
+      ]
+    },
+    "0x40382a58": {
+      "name": "dwc2_host_start_noncontrol",
+      "source": "dwc2.c",
+      "body_bytes": 371,
+      "instruction_count": 137,
+      "sha256": "e3bfbc5778cebd9ba0eb70469aef4ea4c74eb7bf188deb3cbfe6bb437292d131",
+      "ranges": [
+        [
+          "0x40382a58",
+          "0x40382bcb"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6ecc4",
+          "0x6ee37"
+        ]
+      ]
+    },
+    "0x40382bcc": {
+      "name": "dwc2_host_claim_channel",
+      "source": "dwc2.c",
+      "body_bytes": 260,
+      "instruction_count": 96,
+      "sha256": "d8dd75d00ed07b1af4f68c676cd39b70a4f38889116a128e9b2a070f8c4ff45b",
+      "ranges": [
+        [
+          "0x40382bcc",
+          "0x40382cd0"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6ee38",
+          "0x6ef3c"
+        ]
+      ]
+    },
+    "0x40382cd0": {
+      "name": "dwc2_host_channel_configure",
+      "source": "dwc2.c",
+      "body_bytes": 251,
+      "instruction_count": 90,
+      "sha256": "877ceb84f57f1d052eae54abe60823018803c8a0a251a280352b94e9483aec00",
+      "ranges": [
+        [
+          "0x40382cd0",
+          "0x40382dcb"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6ef3c",
+          "0x6f037"
+        ]
+      ]
+    },
+    "0x40383204": {
+      "name": "dwc2_host_halt_periodic",
+      "source": "dwc2.c",
+      "body_bytes": 64,
+      "instruction_count": 24,
+      "sha256": "1a3bcabedc7886b70b906f2d4e0ed6ca744ef460684f6c2f595b3116faf2c207",
+      "ranges": [
+        [
+          "0x40383204",
+          "0x40383244"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6f470",
+          "0x6f4b0"
+        ]
+      ]
+    },
+    "0x40383244": {
+      "name": "dwc2_host_submit_iso",
+      "source": "dwc2.c",
+      "body_bytes": 372,
+      "instruction_count": 137,
+      "sha256": "aa187952ed04ae500b8487848f8cc093e699766ad7a903cbe6a420d0822bc961",
+      "ranges": [
+        [
+          "0x40383244",
+          "0x403833af"
+        ],
+        [
+          "0x403833b0",
+          "0x403833b9"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6f4b0",
+          "0x6f61b"
+        ],
+        [
+          "0x6f61c",
+          "0x6f625"
+        ]
+      ]
+    },
+    "0x40383458": {
+      "name": "dwc2_host_open_periodic",
+      "source": "dwc2.c",
+      "body_bytes": 75,
+      "instruction_count": 27,
+      "sha256": "93e2a19d6485ee25f6592678cdb0bc4c27cd53a1e5f5408be8e4a1664cec4ae8",
+      "ranges": [
+        [
+          "0x40383458",
+          "0x4038349f"
+        ],
+        [
+          "0x403834a0",
+          "0x403834a4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6f6c4",
+          "0x6f70b"
+        ],
+        [
+          "0x6f70c",
+          "0x6f710"
+        ]
+      ]
+    },
+    "0x403837f8": {
+      "name": "usbh_submit_urb",
+      "source": "dwc2.c",
+      "body_bytes": 643,
+      "instruction_count": 236,
+      "sha256": "5e8d3ecd58be7b9a35177d40d3b21863e4ed52eb37bef3c08fa3633e4622a697",
+      "ranges": [
+        [
+          "0x403837f8",
+          "0x4038381f"
+        ],
+        [
+          "0x40383820",
+          "0x40383883"
+        ],
+        [
+          "0x40383884",
+          "0x40383893"
+        ],
+        [
+          "0x40383894",
+          "0x403839b8"
+        ],
+        [
+          "0x403839b9",
+          "0x40383a6f"
+        ],
+        [
+          "0x40383a70",
+          "0x40383a80"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6fa64",
+          "0x6fa8b"
+        ],
+        [
+          "0x6fa8c",
+          "0x6faef"
+        ],
+        [
+          "0x6faf0",
+          "0x6faff"
+        ],
+        [
+          "0x6fb00",
+          "0x6fc24"
+        ],
+        [
+          "0x6fc25",
+          "0x6fcdb"
+        ],
+        [
+          "0x6fcdc",
+          "0x6fcec"
+        ]
+      ]
+    },
+    "0x40383a80": {
+      "name": "usbh_critical_enter",
+      "source": "usb_osal.c",
+      "body_bytes": 20,
+      "instruction_count": 7,
+      "sha256": "8f101ac6707bbbe7d044423f36910c4226a8f94737ac35af5a3643f42f438dce",
+      "ranges": [
+        [
+          "0x40383a80",
+          "0x40383a94"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6fcec",
+          "0x6fd00"
+        ]
+      ]
+    },
+    "0x40383a94": {
+      "name": "usbh_critical_exit",
+      "source": "usb_osal.c",
+      "body_bytes": 14,
+      "instruction_count": 5,
+      "sha256": "cba1f81de54c42b156177741be1ec05c69f8c855856b07e65765eac282f62b0b",
+      "ranges": [
+        [
+          "0x40383a94",
+          "0x40383aa2"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x6fd00",
+          "0x6fd0e"
+        ]
+      ]
+    },
+    "0x4038dd90": {
+      "name": "vendor_rearm",
+      "source": "streams.c",
+      "body_bytes": 478,
+      "instruction_count": 171,
+      "sha256": "238e097261ff4a08f4add628e2eda6d1ae7f42fe3fba43411563b68fbb39c8d1",
+      "ranges": [
+        [
+          "0x4038dd90",
+          "0x4038de22"
+        ],
+        [
+          "0x4038de24",
+          "0x4038df48"
+        ],
+        [
+          "0x4038df49",
+          "0x4038df6b"
+        ],
+        [
+          "0x4038df6c",
+          "0x4038df72"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x79ffc",
+          "0x7a08e"
+        ],
+        [
+          "0x7a090",
+          "0x7a1b4"
+        ],
+        [
+          "0x7a1b5",
+          "0x7a1d7"
+        ],
+        [
+          "0x7a1d8",
+          "0x7a1de"
+        ]
+      ]
+    },
+    "0x4038df74": {
+      "name": "vendor_history_append",
+      "source": "streams.c",
+      "body_bytes": 272,
+      "instruction_count": 98,
+      "sha256": "aa4d6a0a89e3f7538048aa1a63796f84fc33533fef8772fdaa3462288af7fafd",
+      "ranges": [
+        [
+          "0x4038df74",
+          "0x4038dfaa"
+        ],
+        [
+          "0x4038dfad",
+          "0x4038dfc6"
+        ],
+        [
+          "0x4038dfc8",
+          "0x4038e03f"
+        ],
+        [
+          "0x4038e040",
+          "0x4038e04f"
+        ],
+        [
+          "0x4038e051",
+          "0x4038e08c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x7a1e0",
+          "0x7a216"
+        ],
+        [
+          "0x7a219",
+          "0x7a232"
+        ],
+        [
+          "0x7a234",
+          "0x7a2ab"
+        ],
+        [
+          "0x7a2ac",
+          "0x7a2bb"
+        ],
+        [
+          "0x7a2bd",
+          "0x7a2f8"
+        ]
+      ]
+    },
+    "0x4038e08c": {
+      "name": "vendor_history_drop",
+      "source": "vendor_streams.c",
+      "body_bytes": 66,
+      "instruction_count": 24,
+      "sha256": "0fbf626b8bc35f59d2a5a0c5f18d2bbb63d8d29b0770ee87011946defd3627ea",
+      "ranges": [
+        [
+          "0x4038e08c",
+          "0x4038e0ce"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x7a2f8",
+          "0x7a33a"
+        ]
+      ]
+    },
+    "0x4038e908": {
+      "name": "vendor_sorted_indices",
+      "source": "vendor_streams.c",
+      "body_bytes": 159,
+      "instruction_count": 61,
+      "sha256": "63584afb3beb2a7e799996126853f2d527b15e53e52947246bc1d60ec161e27c",
+      "ranges": [
+        [
+          "0x4038e908",
+          "0x4038e95b"
+        ],
+        [
+          "0x4038e95c",
+          "0x4038e973"
+        ],
+        [
+          "0x4038e975",
+          "0x4038e9aa"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x7ab74",
+          "0x7abc7"
+        ],
+        [
+          "0x7abc8",
+          "0x7abdf"
+        ],
+        [
+          "0x7abe1",
+          "0x7ac16"
+        ]
+      ]
+    },
+    "0x4038eebc": {
+      "name": "hid_rearm_with_credit_gate",
+      "source": "streams.c",
+      "body_bytes": 448,
+      "instruction_count": 159,
+      "sha256": "91c0cb9bb07921f2a1864ce0767ceca6a25e018d0ba30d64cd52b12e9812ee9f",
+      "ranges": [
+        [
+          "0x4038eebc",
+          "0x4038ef1d"
+        ],
+        [
+          "0x4038ef1e",
+          "0x4038ef46"
+        ],
+        [
+          "0x4038ef48",
+          "0x4038ef57"
+        ],
+        [
+          "0x4038ef59",
+          "0x4038efd2"
+        ],
+        [
+          "0x4038efd4",
+          "0x4038f064"
+        ],
+        [
+          "0x4038f067",
+          "0x4038f086"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x7b128",
+          "0x7b189"
+        ],
+        [
+          "0x7b18a",
+          "0x7b1b2"
+        ],
+        [
+          "0x7b1b4",
+          "0x7b1c3"
+        ],
+        [
+          "0x7b1c5",
+          "0x7b23e"
+        ],
+        [
+          "0x7b240",
+          "0x7b2d0"
+        ],
+        [
+          "0x7b2d3",
+          "0x7b2f2"
+        ]
+      ]
+    },
+    "0x403918e0": {
+      "name": "host_recent_phase_within_tolerance",
+      "source": "streams.c",
+      "body_bytes": 104,
+      "instruction_count": 39,
+      "sha256": "02b917ce2f6e87d6305e9683daa636d4c79709ad99057bc93d776c089bb7f1aa",
+      "ranges": [
+        [
+          "0x403918e0",
+          "0x4039190f"
+        ],
+        [
+          "0x40391910",
+          "0x40391949"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x7db4c",
+          "0x7db7b"
+        ],
+        [
+          "0x7db7c",
+          "0x7dbb5"
+        ]
+      ]
+    },
+    "0x4039194c": {
+      "name": "host_phase_gate_open",
+      "source": "streams.c",
+      "body_bytes": 31,
+      "instruction_count": 11,
+      "sha256": "21226f60b53a99e702e8b5f62907b2f755371595266dfcd5b684b308bc156a77",
+      "ranges": [
+        [
+          "0x4039194c",
+          "0x4039196b"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x7dbb8",
+          "0x7dbd7"
+        ]
+      ]
+    },
+    "0x4200a3e0": {
+      "name": "usbh_hid_set_idle",
+      "source": "hid.c",
+      "body_bytes": 69,
+      "instruction_count": 25,
+      "sha256": "be7826da4b0cdaf9d957e651532b41278f4bac3dd99d34ae5abc4799e20bf7ad",
+      "ranges": [
+        [
+          "0x4200a3e0",
+          "0x4200a425"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2a3e0",
+          "0x2a425"
+        ]
+      ]
+    },
+    "0x4200a428": {
+      "name": "host_hid_class_connect",
+      "source": "hid.c",
+      "body_bytes": 448,
+      "instruction_count": 172,
+      "sha256": "5cc7dd11769537d85eef66bfc426e4dc6c82f25feaeb8c44820eddeb1c1dacd6",
+      "ranges": [
+        [
+          "0x4200a428",
+          "0x4200a556"
+        ],
+        [
+          "0x4200a558",
+          "0x4200a56a"
+        ],
+        [
+          "0x4200a56d",
+          "0x4200a5c7"
+        ],
+        [
+          "0x4200a5c8",
+          "0x4200a5e3"
+        ],
+        [
+          "0x4200a5e4",
+          "0x4200a5eb"
+        ],
+        [
+          "0x4200a5ec",
+          "0x4200a5f0"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2a428",
+          "0x2a556"
+        ],
+        [
+          "0x2a558",
+          "0x2a56a"
+        ],
+        [
+          "0x2a56d",
+          "0x2a5c7"
+        ],
+        [
+          "0x2a5c8",
+          "0x2a5e3"
+        ],
+        [
+          "0x2a5e4",
+          "0x2a5eb"
+        ],
+        [
+          "0x2a5ec",
+          "0x2a5f0"
+        ]
+      ]
+    },
+    "0x4200a5f0": {
+      "name": "host_hid_class_disconnect",
+      "source": "hid.c",
+      "body_bytes": 117,
+      "instruction_count": 47,
+      "sha256": "7a96518957555c1aacbdeaed7945b40ea045e14418c90e98a53c1756453544bb",
+      "ranges": [
+        [
+          "0x4200a5f0",
+          "0x4200a665"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2a5f0",
+          "0x2a665"
+        ]
+      ]
+    },
+    "0x4200a668": {
+      "name": "usbh_find_port_in_hub",
+      "source": "hub.c",
+      "body_bytes": 191,
+      "instruction_count": 74,
+      "sha256": "f95ba897ddbdbf81a7647c0f3b9c88d0ef840adcf8bd682efd66342dfb21348a",
+      "ranges": [
+        [
+          "0x4200a668",
+          "0x4200a687"
+        ],
+        [
+          "0x4200a688",
+          "0x4200a700"
+        ],
+        [
+          "0x4200a701",
+          "0x4200a71e"
+        ],
+        [
+          "0x4200a71f",
+          "0x4200a72a"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2a668",
+          "0x2a687"
+        ],
+        [
+          "0x2a688",
+          "0x2a700"
+        ],
+        [
+          "0x2a701",
+          "0x2a71e"
+        ],
+        [
+          "0x2a71f",
+          "0x2a72a"
+        ]
+      ]
+    },
+    "0x4200a72c": {
+      "name": "usbh_valid_ep0_packet_size",
+      "source": "enumeration.c",
+      "body_bytes": 101,
+      "instruction_count": 36,
+      "sha256": "21279b35ac637cc764e63055cd01db75c53a6ab98135f39e8d50cdc9a5534ccb",
+      "ranges": [
+        [
+          "0x4200a72c",
+          "0x4200a75e"
+        ],
+        [
+          "0x4200a760",
+          "0x4200a793"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2a72c",
+          "0x2a75e"
+        ],
+        [
+          "0x2a760",
+          "0x2a793"
+        ]
+      ]
+    },
+    "0x4200a794": {
+      "name": "usbh_retire_descriptor_storage",
+      "source": "configuration.c",
+      "body_bytes": 98,
+      "instruction_count": 38,
+      "sha256": "709d6b4843a57c991b006ec5bd702cdebd9ecfc3791ccd091cf4237b73c62a2b",
+      "ranges": [
+        [
+          "0x4200a794",
+          "0x4200a7f6"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2a794",
+          "0x2a7f6"
+        ]
+      ]
+    },
+    "0x4200a7f8": {
+      "name": "parse_configuration",
+      "source": "configuration.c",
+      "body_bytes": 1081,
+      "instruction_count": 435,
+      "sha256": "8cfc9dddd9e035592f48f430cb40d6de2d4810964932da9cdc92fef66450c433",
+      "ranges": [
+        [
+          "0x4200a7f8",
+          "0x4200a913"
+        ],
+        [
+          "0x4200a914",
+          "0x4200a91d"
+        ],
+        [
+          "0x4200a91f",
+          "0x4200a981"
+        ],
+        [
+          "0x4200a982",
+          "0x4200a9db"
+        ],
+        [
+          "0x4200a9dc",
+          "0x4200aa47"
+        ],
+        [
+          "0x4200aa49",
+          "0x4200aba7"
+        ],
+        [
+          "0x4200aba9",
+          "0x4200abd7"
+        ],
+        [
+          "0x4200abd8",
+          "0x4200ac1d"
+        ],
+        [
+          "0x4200ac1e",
+          "0x4200ac3c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2a7f8",
+          "0x2a913"
+        ],
+        [
+          "0x2a914",
+          "0x2a91d"
+        ],
+        [
+          "0x2a91f",
+          "0x2a981"
+        ],
+        [
+          "0x2a982",
+          "0x2a9db"
+        ],
+        [
+          "0x2a9dc",
+          "0x2aa47"
+        ],
+        [
+          "0x2aa49",
+          "0x2aba7"
+        ],
+        [
+          "0x2aba9",
+          "0x2abd7"
+        ],
+        [
+          "0x2abd8",
+          "0x2ac1d"
+        ],
+        [
+          "0x2ac1e",
+          "0x2ac3c"
+        ]
+      ]
+    },
+    "0x4200ac3c": {
+      "name": "usbh_bind_interfaces",
+      "source": "configuration.c",
+      "body_bytes": 321,
+      "instruction_count": 118,
+      "sha256": "131e2cb87bd0169e2dfe86a6ec8de2fdd5bbfdb055d3a332935c7900e624dce3",
+      "ranges": [
+        [
+          "0x4200ac3c",
+          "0x4200ad3f"
+        ],
+        [
+          "0x4200ad42",
+          "0x4200ad56"
+        ],
+        [
+          "0x4200ad58",
+          "0x4200ad82"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2ac3c",
+          "0x2ad3f"
+        ],
+        [
+          "0x2ad42",
+          "0x2ad56"
+        ],
+        [
+          "0x2ad58",
+          "0x2ad82"
+        ]
+      ]
+    },
+    "0x4200ad84": {
+      "name": "usbh_request_configuration",
+      "source": "configuration.c",
+      "body_bytes": 119,
+      "instruction_count": 44,
+      "sha256": "ac057af859e11bd8aa27594db505a6b9878d7ca5a6afe213b915dcd7227db9b4",
+      "ranges": [
+        [
+          "0x4200ad84",
+          "0x4200adf7"
+        ],
+        [
+          "0x4200adf8",
+          "0x4200adfc"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2ad84",
+          "0x2adf7"
+        ],
+        [
+          "0x2adf8",
+          "0x2adfc"
+        ]
+      ]
+    },
+    "0x4200adfc": {
+      "name": "usbh_hubport_release",
+      "source": "hub.c",
+      "body_bytes": 255,
+      "instruction_count": 92,
+      "sha256": "dd688f939a7fad6ea06f63d965b9357d3262064af997fe0d3cd0573428225264",
+      "ranges": [
+        [
+          "0x4200adfc",
+          "0x4200ae67"
+        ],
+        [
+          "0x4200ae68",
+          "0x4200aefc"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2adfc",
+          "0x2ae67"
+        ],
+        [
+          "0x2ae68",
+          "0x2aefc"
+        ]
+      ]
+    },
+    "0x4200aefc": {
+      "name": "usbh_initialize",
+      "source": "enumeration.c",
+      "body_bytes": 96,
+      "instruction_count": 35,
+      "sha256": "cddf5a0bb2ee5d7419ac29e665911c901e0ebbc836c0d53ae4f2059a5a0d878f",
+      "ranges": [
+        [
+          "0x4200aefc",
+          "0x4200af5c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2aefc",
+          "0x2af5c"
+        ]
+      ]
+    },
+    "0x4200af5c": {
+      "name": "usbh_deinitialize",
+      "source": "enumeration.c",
+      "body_bytes": 39,
+      "instruction_count": 16,
+      "sha256": "b5164d14136fb366a82f6529ba126545d48ea2f51eac12e7b27419c74ca738a4",
+      "ranges": [
+        [
+          "0x4200af5c",
+          "0x4200af67"
+        ],
+        [
+          "0x4200af69",
+          "0x4200af85"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2af5c",
+          "0x2af67"
+        ],
+        [
+          "0x2af69",
+          "0x2af85"
+        ]
+      ]
+    },
+    "0x4200af88": {
+      "name": "usbh_control_transfer",
+      "source": "enumeration.c",
+      "body_bytes": 169,
+      "instruction_count": 62,
+      "sha256": "2fd9c484f21534903743e9dd645b0b88812669f969f388d124c6c946aff985b4",
+      "ranges": [
+        [
+          "0x4200af88",
+          "0x4200b026"
+        ],
+        [
+          "0x4200b029",
+          "0x4200b034"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2af88",
+          "0x2b026"
+        ],
+        [
+          "0x2b029",
+          "0x2b034"
+        ]
+      ]
+    },
+    "0x4200b034": {
+      "name": "usbh_process_configuration_request",
+      "source": "configuration.c",
+      "body_bytes": 310,
+      "instruction_count": 118,
+      "sha256": "3090c7c5a4fd5edcb7ee17075a85f161009a1e92d0887f3a3672209a66a1c720",
+      "ranges": [
+        [
+          "0x4200b034",
+          "0x4200b14f"
+        ],
+        [
+          "0x4200b150",
+          "0x4200b16b"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2b034",
+          "0x2b14f"
+        ],
+        [
+          "0x2b150",
+          "0x2b16b"
+        ]
+      ]
+    },
+    "0x4200b16c": {
+      "name": "usbh_find_hubport",
+      "source": "hub.c",
+      "body_bytes": 50,
+      "instruction_count": 19,
+      "sha256": "67cdd1e1ae8a7b101d41f21244441099a7dae0bc4c5711372a8fe3c2eb88b819",
+      "ranges": [
+        [
+          "0x4200b16c",
+          "0x4200b19e"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2b16c",
+          "0x2b19e"
+        ]
+      ]
+    },
+    "0x4200b1a0": {
+      "name": "usbh_enumerate",
+      "source": "enumeration.c",
+      "body_bytes": 1229,
+      "instruction_count": 454,
+      "sha256": "236f723dd87b83d3dc5f1841a49757efb25141d04deb9e971147f589c43ee792",
+      "ranges": [
+        [
+          "0x4200b1a0",
+          "0x4200b25b"
+        ],
+        [
+          "0x4200b25c",
+          "0x4200b2c7"
+        ],
+        [
+          "0x4200b2c9",
+          "0x4200b2f7"
+        ],
+        [
+          "0x4200b2fa",
+          "0x4200b3b2"
+        ],
+        [
+          "0x4200b3b4",
+          "0x4200b459"
+        ],
+        [
+          "0x4200b45a",
+          "0x4200b513"
+        ],
+        [
+          "0x4200b514",
+          "0x4200b5a3"
+        ],
+        [
+          "0x4200b5a4",
+          "0x4200b5be"
+        ],
+        [
+          "0x4200b5c1",
+          "0x4200b628"
+        ],
+        [
+          "0x4200b62a",
+          "0x4200b677"
+        ],
+        [
+          "0x4200b678",
+          "0x4200b67e"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2b1a0",
+          "0x2b25b"
+        ],
+        [
+          "0x2b25c",
+          "0x2b2c7"
+        ],
+        [
+          "0x2b2c9",
+          "0x2b2f7"
+        ],
+        [
+          "0x2b2fa",
+          "0x2b3b2"
+        ],
+        [
+          "0x2b3b4",
+          "0x2b459"
+        ],
+        [
+          "0x2b45a",
+          "0x2b513"
+        ],
+        [
+          "0x2b514",
+          "0x2b5a3"
+        ],
+        [
+          "0x2b5a4",
+          "0x2b5be"
+        ],
+        [
+          "0x2b5c1",
+          "0x2b628"
+        ],
+        [
+          "0x2b62a",
+          "0x2b677"
+        ],
+        [
+          "0x2b678",
+          "0x2b67e"
+        ]
+      ]
+    },
+    "0x4200b680": {
+      "name": "usbh_hub_get_port_status",
+      "source": "hub.c",
+      "body_bytes": 198,
+      "instruction_count": 73,
+      "sha256": "1d0d501e10399710bdfc6efc51197a42a92df338647839a870c62c84733118e7",
+      "ranges": [
+        [
+          "0x4200b680",
+          "0x4200b746"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2b680",
+          "0x2b746"
+        ]
+      ]
+    },
+    "0x4200b748": {
+      "name": "usbh_hub_set_port_feature",
+      "source": "hub.c",
+      "body_bytes": 172,
+      "instruction_count": 61,
+      "sha256": "cd712e1369c54fa86e26bb9f018592325b10740e536d2c235552c49ff6b90efb",
+      "ranges": [
+        [
+          "0x4200b748",
+          "0x4200b7f4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2b748",
+          "0x2b7f4"
+        ]
+      ]
+    },
+    "0x4200b7f4": {
+      "name": "usbh_hub_clear_port_feature",
+      "source": "hub.c",
+      "body_bytes": 127,
+      "instruction_count": 46,
+      "sha256": "adff1e70539dadc01f7f7af0a3d1ca78023e972ab944fb6465677a336dd1686d",
+      "ranges": [
+        [
+          "0x4200b7f4",
+          "0x4200b873"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2b7f4",
+          "0x2b873"
+        ]
+      ]
+    },
+    "0x4200b874": {
+      "name": "usbh_hub_thread",
+      "source": "hub.c",
+      "body_bytes": 1027,
+      "instruction_count": 385,
+      "sha256": "f777ce27158ce4fff3d8034da959125220e7ebcbcfabfb47962f1c1706224d4f",
+      "ranges": [
+        [
+          "0x4200b874",
+          "0x4200b907"
+        ],
+        [
+          "0x4200b909",
+          "0x4200b973"
+        ],
+        [
+          "0x4200b974",
+          "0x4200b9b3"
+        ],
+        [
+          "0x4200b9b4",
+          "0x4200b9d1"
+        ],
+        [
+          "0x4200b9d2",
+          "0x4200ba27"
+        ],
+        [
+          "0x4200ba28",
+          "0x4200ba37"
+        ],
+        [
+          "0x4200ba38",
+          "0x4200ba43"
+        ],
+        [
+          "0x4200ba44",
+          "0x4200ba86"
+        ],
+        [
+          "0x4200ba88",
+          "0x4200bae3"
+        ],
+        [
+          "0x4200bae4",
+          "0x4200bb6a"
+        ],
+        [
+          "0x4200bb6d",
+          "0x4200bb83"
+        ],
+        [
+          "0x4200bb84",
+          "0x4200bbb3"
+        ],
+        [
+          "0x4200bbb4",
+          "0x4200bc87"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2b874",
+          "0x2b907"
+        ],
+        [
+          "0x2b909",
+          "0x2b973"
+        ],
+        [
+          "0x2b974",
+          "0x2b9b3"
+        ],
+        [
+          "0x2b9b4",
+          "0x2b9d1"
+        ],
+        [
+          "0x2b9d2",
+          "0x2ba27"
+        ],
+        [
+          "0x2ba28",
+          "0x2ba37"
+        ],
+        [
+          "0x2ba38",
+          "0x2ba43"
+        ],
+        [
+          "0x2ba44",
+          "0x2ba86"
+        ],
+        [
+          "0x2ba88",
+          "0x2bae3"
+        ],
+        [
+          "0x2bae4",
+          "0x2bb6a"
+        ],
+        [
+          "0x2bb6d",
+          "0x2bb83"
+        ],
+        [
+          "0x2bb84",
+          "0x2bbb3"
+        ],
+        [
+          "0x2bbb4",
+          "0x2bc87"
+        ]
+      ]
+    },
+    "0x4200bc88": {
+      "name": "usbh_notify_hub",
+      "source": "hub.c",
+      "body_bytes": 16,
+      "instruction_count": 6,
+      "sha256": "1fdb350fc7a222dbe5d1da0c76e07d1e651d1161fe64135f8480b57e757e651f",
+      "ranges": [
+        [
+          "0x4200bc88",
+          "0x4200bc98"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2bc88",
+          "0x2bc98"
+        ]
+      ]
+    },
+    "0x4200bc98": {
+      "name": "usbh_hub_initialize",
+      "source": "hub.c",
+      "body_bytes": 152,
+      "instruction_count": 57,
+      "sha256": "a907e1370c5b98d35eae905266b0bc383df742dac1675450c8d99c2ed3944cb2",
+      "ranges": [
+        [
+          "0x4200bc98",
+          "0x4200bd30"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2bc98",
+          "0x2bd30"
+        ]
+      ]
+    },
+    "0x4200bd30": {
+      "name": "usbh_hub_shutdown",
+      "source": "hub.c",
+      "body_bytes": 66,
+      "instruction_count": 25,
+      "sha256": "33a8cdbeaf9481da3cbee3af7cb57a3f293031e2888a856ec9f308a090a0a9a8",
+      "ranges": [
+        [
+          "0x4200bd30",
+          "0x4200bd72"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2bd30",
+          "0x2bd72"
+        ]
+      ]
+    },
+    "0x4200bd74": {
+      "name": "vendor_clear_interface",
+      "source": "vendor.c",
+      "body_bytes": 99,
+      "instruction_count": 37,
+      "sha256": "8514dcb1b39af197b124a3365e0b4653b2d00823b2ea994f86d4639528529dd3",
+      "ranges": [
+        [
+          "0x4200bd74",
+          "0x4200bdd7"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2bd74",
+          "0x2bdd7"
+        ]
+      ]
+    },
+    "0x4200bdd8": {
+      "name": "vendor_disconnect",
+      "source": "vendor.c",
+      "body_bytes": 216,
+      "instruction_count": 80,
+      "sha256": "007492980ed2d2e1f014600a441db05ac6c41d4bb12ea3fffee01c788f686895",
+      "ranges": [
+        [
+          "0x4200bdd8",
+          "0x4200be77"
+        ],
+        [
+          "0x4200be79",
+          "0x4200beb2"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2bdd8",
+          "0x2be77"
+        ],
+        [
+          "0x2be79",
+          "0x2beb2"
+        ]
+      ]
+    },
+    "0x4200beb4": {
+      "name": "vendor_release_interface_streams",
+      "source": "vendor.c",
+      "body_bytes": 254,
+      "instruction_count": 97,
+      "sha256": "bec4cd64ce34453655ee7b0ebf832218930398e4aef12c2a574d92d022cfb0c4",
+      "ranges": [
+        [
+          "0x4200beb4",
+          "0x4200bf41"
+        ],
+        [
+          "0x4200bf42",
+          "0x4200bfb3"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2beb4",
+          "0x2bf41"
+        ],
+        [
+          "0x2bf42",
+          "0x2bfb3"
+        ]
+      ]
+    },
+    "0x4200bfb4": {
+      "name": "vendor_initialize_interface",
+      "source": "vendor.c",
+      "body_bytes": 1086,
+      "instruction_count": 411,
+      "sha256": "4af5ff432ab2a00ca6c77718e52345821afef864a92ff484994d6a239f5b618e",
+      "ranges": [
+        [
+          "0x4200bfb4",
+          "0x4200c023"
+        ],
+        [
+          "0x4200c025",
+          "0x4200c05e"
+        ],
+        [
+          "0x4200c061",
+          "0x4200c10b"
+        ],
+        [
+          "0x4200c10d",
+          "0x4200c17b"
+        ],
+        [
+          "0x4200c17e",
+          "0x4200c235"
+        ],
+        [
+          "0x4200c236",
+          "0x4200c277"
+        ],
+        [
+          "0x4200c278",
+          "0x4200c293"
+        ],
+        [
+          "0x4200c294",
+          "0x4200c30a"
+        ],
+        [
+          "0x4200c30d",
+          "0x4200c35b"
+        ],
+        [
+          "0x4200c35c",
+          "0x4200c39b"
+        ],
+        [
+          "0x4200c39d",
+          "0x4200c3b2"
+        ],
+        [
+          "0x4200c3b4",
+          "0x4200c407"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2bfb4",
+          "0x2c023"
+        ],
+        [
+          "0x2c025",
+          "0x2c05e"
+        ],
+        [
+          "0x2c061",
+          "0x2c10b"
+        ],
+        [
+          "0x2c10d",
+          "0x2c17b"
+        ],
+        [
+          "0x2c17e",
+          "0x2c235"
+        ],
+        [
+          "0x2c236",
+          "0x2c277"
+        ],
+        [
+          "0x2c278",
+          "0x2c293"
+        ],
+        [
+          "0x2c294",
+          "0x2c30a"
+        ],
+        [
+          "0x2c30d",
+          "0x2c35b"
+        ],
+        [
+          "0x2c35c",
+          "0x2c39b"
+        ],
+        [
+          "0x2c39d",
+          "0x2c3b2"
+        ],
+        [
+          "0x2c3b4",
+          "0x2c407"
+        ]
+      ]
+    },
+    "0x4200c408": {
+      "name": "vendor_claim_interface",
+      "source": "vendor.c",
+      "body_bytes": 36,
+      "instruction_count": 14,
+      "sha256": "1d77f16a1adef5698ea4ef51129d759cc7949b6d56cb60d1eb7a42baf55a832e",
+      "ranges": [
+        [
+          "0x4200c408",
+          "0x4200c42c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c408",
+          "0x2c42c"
+        ]
+      ]
+    },
+    "0x4200c42c": {
+      "name": "vendor_initialize_hid_remainder",
+      "source": "vendor.c",
+      "body_bytes": 24,
+      "instruction_count": 9,
+      "sha256": "d0bc559908fa5938882ac5f4c10d7f69d80debdce66a6fcaafd941b19482a9b6",
+      "ranges": [
+        [
+          "0x4200c42c",
+          "0x4200c444"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c42c",
+          "0x2c444"
+        ]
+      ]
+    },
+    "0x4200c444": {
+      "name": "vendor_rebuild_hid_remainder",
+      "source": "vendor.c",
+      "body_bytes": 71,
+      "instruction_count": 26,
+      "sha256": "22c1383338707654d8725245e506bdc70f4ebe29ca948599b4757ebbcdd0550c",
+      "ranges": [
+        [
+          "0x4200c444",
+          "0x4200c464"
+        ],
+        [
+          "0x4200c465",
+          "0x4200c48c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c444",
+          "0x2c464"
+        ],
+        [
+          "0x2c465",
+          "0x2c48c"
+        ]
+      ]
+    },
+    "0x4200c48c": {
+      "name": "vendor_restore_alternate",
+      "source": "vendor.c",
+      "body_bytes": 229,
+      "instruction_count": 85,
+      "sha256": "b4f7d151bf80e268b0c48ce0deb154f00ab78932cc3572af85e315b7bfb34b63",
+      "ranges": [
+        [
+          "0x4200c48c",
+          "0x4200c51d"
+        ],
+        [
+          "0x4200c520",
+          "0x4200c537"
+        ],
+        [
+          "0x4200c538",
+          "0x4200c56b"
+        ],
+        [
+          "0x4200c56d",
+          "0x4200c577"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c48c",
+          "0x2c51d"
+        ],
+        [
+          "0x2c520",
+          "0x2c537"
+        ],
+        [
+          "0x2c538",
+          "0x2c56b"
+        ],
+        [
+          "0x2c56d",
+          "0x2c577"
+        ]
+      ]
+    },
+    "0x4200c578": {
+      "name": "vendor_restore_configuration",
+      "source": "vendor.c",
+      "body_bytes": 162,
+      "instruction_count": 59,
+      "sha256": "8c6ffe9484fb02f5afa9da01d8691f81c5a001373a24dc4586c9b8011e4bcda4",
+      "ranges": [
+        [
+          "0x4200c578",
+          "0x4200c60e"
+        ],
+        [
+          "0x4200c611",
+          "0x4200c61d"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c578",
+          "0x2c60e"
+        ],
+        [
+          "0x2c611",
+          "0x2c61d"
+        ]
+      ]
+    },
+    "0x4200c620": {
+      "name": "vendor_first_active",
+      "source": "vendor.c",
+      "body_bytes": 50,
+      "instruction_count": 18,
+      "sha256": "61ad198a859c55fcfa9d15e05d68ef5f0c0cbffee2be6844d5909ed932f3766b",
+      "ranges": [
+        [
+          "0x4200c620",
+          "0x4200c652"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c620",
+          "0x2c652"
+        ]
+      ]
+    },
+    "0x4200c654": {
+      "name": "vendor_reset_selection_state",
+      "source": "vendor.c",
+      "body_bytes": 22,
+      "instruction_count": 8,
+      "sha256": "cffcf7c1d99dda072f91c97098ea2ea17c8363babecf4dfcdd10770e64da3192",
+      "ranges": [
+        [
+          "0x4200c654",
+          "0x4200c66a"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c654",
+          "0x2c66a"
+        ]
+      ]
+    },
+    "0x4200c66c": {
+      "name": "vendor_release_hid_remainders",
+      "source": "vendor.c",
+      "body_bytes": 211,
+      "instruction_count": 77,
+      "sha256": "40aa08f232d2a8774048a2597daa66c57686281ce01b0a3dbab823c68d032736",
+      "ranges": [
+        [
+          "0x4200c66c",
+          "0x4200c711"
+        ],
+        [
+          "0x4200c712",
+          "0x4200c740"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c66c",
+          "0x2c711"
+        ],
+        [
+          "0x2c712",
+          "0x2c740"
+        ]
+      ]
+    },
+    "0x4200c740": {
+      "name": "out_submit",
+      "source": "outbound.c",
+      "body_bytes": 313,
+      "instruction_count": 117,
+      "sha256": "9387e313073d25739c1475b704af89927973e801ac42977e4429437d39bf5dbe",
+      "ranges": [
+        [
+          "0x4200c740",
+          "0x4200c807"
+        ],
+        [
+          "0x4200c808",
+          "0x4200c87a"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c740",
+          "0x2c807"
+        ],
+        [
+          "0x2c808",
+          "0x2c87a"
+        ]
+      ]
+    },
+    "0x4200c87c": {
+      "name": "out_ack_head",
+      "source": "outbound.c",
+      "body_bytes": 110,
+      "instruction_count": 39,
+      "sha256": "55cf5bd34d1cceaa3700f2edfc310336a52aad7cb92bb08fe0e60b306e8dc4c8",
+      "ranges": [
+        [
+          "0x4200c87c",
+          "0x4200c8ea"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c87c",
+          "0x2c8ea"
+        ]
+      ]
+    },
+    "0x4200c8ec": {
+      "name": "out_drop_stalled",
+      "source": "outbound.c",
+      "body_bytes": 211,
+      "instruction_count": 77,
+      "sha256": "605fe42b1f7a9f567fa426be463e00df65a237295c5811f6df116752a49df675",
+      "ranges": [
+        [
+          "0x4200c8ec",
+          "0x4200c918"
+        ],
+        [
+          "0x4200c919",
+          "0x4200c9c0"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c8ec",
+          "0x2c918"
+        ],
+        [
+          "0x2c919",
+          "0x2c9c0"
+        ]
+      ]
+    },
+    "0x4200c9c0": {
+      "name": "out_try_submit",
+      "source": "outbound.c",
+      "body_bytes": 327,
+      "instruction_count": 116,
+      "sha256": "d7f0817ce89c86e64b2c6005cb7e69be8f46a853c737cfdabc961c0c6c73f58e",
+      "ranges": [
+        [
+          "0x4200c9c0",
+          "0x4200ca97"
+        ],
+        [
+          "0x4200ca99",
+          "0x4200cb05"
+        ],
+        [
+          "0x4200cb06",
+          "0x4200cb0a"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2c9c0",
+          "0x2ca97"
+        ],
+        [
+          "0x2ca99",
+          "0x2cb05"
+        ],
+        [
+          "0x2cb06",
+          "0x2cb0a"
+        ]
+      ]
+    },
+    "0x4200cb0c": {
+      "name": "out_discard_through",
+      "source": "outbound.c",
+      "body_bytes": 282,
+      "instruction_count": 100,
+      "sha256": "a668fa83a76a1e2cc0ec7e2401266c6e55c94ae3487e839adb62fe475870fb66",
+      "ranges": [
+        [
+          "0x4200cb0c",
+          "0x4200cc26"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2cb0c",
+          "0x2cc26"
+        ]
+      ]
+    },
+    "0x4200cc28": {
+      "name": "out_enqueue",
+      "source": "outbound.c",
+      "body_bytes": 558,
+      "instruction_count": 207,
+      "sha256": "5c40ed667314475e0a89bd61113b4fc872f13590dbd332ac9e01b1de024289ce",
+      "ranges": [
+        [
+          "0x4200cc28",
+          "0x4200cc87"
+        ],
+        [
+          "0x4200cc88",
+          "0x4200ccaf"
+        ],
+        [
+          "0x4200ccb0",
+          "0x4200cccb"
+        ],
+        [
+          "0x4200cccc",
+          "0x4200cd82"
+        ],
+        [
+          "0x4200cd85",
+          "0x4200ce5c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2cc28",
+          "0x2cc87"
+        ],
+        [
+          "0x2cc88",
+          "0x2ccaf"
+        ],
+        [
+          "0x2ccb0",
+          "0x2cccb"
+        ],
+        [
+          "0x2cccc",
+          "0x2cd82"
+        ],
+        [
+          "0x2cd85",
+          "0x2ce5c"
+        ]
+      ]
+    },
+    "0x4200ce5c": {
+      "name": "out_consume_completion",
+      "source": "outbound.c",
+      "body_bytes": 387,
+      "instruction_count": 144,
+      "sha256": "55fc17d7f68a8ed9cde38d945a8f37c9e1be7b44e7f8f2be52e46defcba85b7d",
+      "ranges": [
+        [
+          "0x4200ce5c",
+          "0x4200ceeb"
+        ],
+        [
+          "0x4200ceed",
+          "0x4200cf12"
+        ],
+        [
+          "0x4200cf15",
+          "0x4200cf3f"
+        ],
+        [
+          "0x4200cf40",
+          "0x4200cf6e"
+        ],
+        [
+          "0x4200cf70",
+          "0x4200cf7f"
+        ],
+        [
+          "0x4200cf82",
+          "0x4200cf97"
+        ],
+        [
+          "0x4200cf98",
+          "0x4200cfeb"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2ce5c",
+          "0x2ceeb"
+        ],
+        [
+          "0x2ceed",
+          "0x2cf12"
+        ],
+        [
+          "0x2cf15",
+          "0x2cf3f"
+        ],
+        [
+          "0x2cf40",
+          "0x2cf6e"
+        ],
+        [
+          "0x2cf70",
+          "0x2cf7f"
+        ],
+        [
+          "0x2cf82",
+          "0x2cf97"
+        ],
+        [
+          "0x2cf98",
+          "0x2cfeb"
+        ]
+      ]
+    },
+    "0x4200cfec": {
+      "name": "out_worker",
+      "source": "outbound.c",
+      "body_bytes": 417,
+      "instruction_count": 156,
+      "sha256": "633c0ed889a3b566c5ca8666731870600b109176a801016afc7cb61abefe9be9",
+      "ranges": [
+        [
+          "0x4200cfec",
+          "0x4200d18d"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2cfec",
+          "0x2d18d"
+        ]
+      ]
+    },
+    "0x4200d190": {
+      "name": "out_cancel",
+      "source": "outbound.c",
+      "body_bytes": 197,
+      "instruction_count": 72,
+      "sha256": "836a15b7b0e5f6d97cab3bf5bf44b263d68958d892ef8996e6f953602e621f7e",
+      "ranges": [
+        [
+          "0x4200d190",
+          "0x4200d207"
+        ],
+        [
+          "0x4200d208",
+          "0x4200d256"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2d190",
+          "0x2d207"
+        ],
+        [
+          "0x2d208",
+          "0x2d256"
+        ]
+      ]
+    },
+    "0x4200d258": {
+      "name": "out_quiesce",
+      "source": "outbound.c",
+      "body_bytes": 295,
+      "instruction_count": 111,
+      "sha256": "b244fcbab8ae06bb88b828cbd0524db6539bb2d318b13c7fbec6383d9775039f",
+      "ranges": [
+        [
+          "0x4200d258",
+          "0x4200d2a3"
+        ],
+        [
+          "0x4200d2a4",
+          "0x4200d380"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2d258",
+          "0x2d2a3"
+        ],
+        [
+          "0x2d2a4",
+          "0x2d380"
+        ]
+      ]
+    },
+    "0x4200d380": {
+      "name": "out_complete",
+      "source": "outbound.c",
+      "body_bytes": 917,
+      "instruction_count": 339,
+      "sha256": "726139083cff4662b8bdb5121cc361090052f57b5838cfa2a875664164f26adf",
+      "ranges": [
+        [
+          "0x4200d380",
+          "0x4200d457"
+        ],
+        [
+          "0x4200d459",
+          "0x4200d4ef"
+        ],
+        [
+          "0x4200d4f1",
+          "0x4200d59b"
+        ],
+        [
+          "0x4200d59d",
+          "0x4200d5ba"
+        ],
+        [
+          "0x4200d5bd",
+          "0x4200d673"
+        ],
+        [
+          "0x4200d674",
+          "0x4200d6af"
+        ],
+        [
+          "0x4200d6b0",
+          "0x4200d6ca"
+        ],
+        [
+          "0x4200d6cc",
+          "0x4200d6f7"
+        ],
+        [
+          "0x4200d6f8",
+          "0x4200d723"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2d380",
+          "0x2d457"
+        ],
+        [
+          "0x2d459",
+          "0x2d4ef"
+        ],
+        [
+          "0x2d4f1",
+          "0x2d59b"
+        ],
+        [
+          "0x2d59d",
+          "0x2d5ba"
+        ],
+        [
+          "0x2d5bd",
+          "0x2d673"
+        ],
+        [
+          "0x2d674",
+          "0x2d6af"
+        ],
+        [
+          "0x2d6b0",
+          "0x2d6ca"
+        ],
+        [
+          "0x2d6cc",
+          "0x2d6f7"
+        ],
+        [
+          "0x2d6f8",
+          "0x2d723"
+        ]
+      ]
+    },
+    "0x4200d724": {
+      "name": "out_init",
+      "source": "outbound.c",
+      "body_bytes": 64,
+      "instruction_count": 25,
+      "sha256": "721f746f9d37c1faa151004f4a183c9d85721aadd9f16fbd0407fa49419d16bb",
+      "ranges": [
+        [
+          "0x4200d724",
+          "0x4200d764"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2d724",
+          "0x2d764"
+        ]
+      ]
+    },
+    "0x4200d764": {
+      "name": "out_register",
+      "source": "outbound.c",
+      "body_bytes": 345,
+      "instruction_count": 132,
+      "sha256": "3928fb55f98395e22692f532f49e6870b9fe177cbacc2d98759768d8b1ce24a3",
+      "ranges": [
+        [
+          "0x4200d764",
+          "0x4200d853"
+        ],
+        [
+          "0x4200d854",
+          "0x4200d87b"
+        ],
+        [
+          "0x4200d87c",
+          "0x4200d8bf"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2d764",
+          "0x2d853"
+        ],
+        [
+          "0x2d854",
+          "0x2d87b"
+        ],
+        [
+          "0x2d87c",
+          "0x2d8bf"
+        ]
+      ]
+    },
+    "0x4200d8c0": {
+      "name": "out_unregister",
+      "source": "outbound.c",
+      "body_bytes": 191,
+      "instruction_count": 72,
+      "sha256": "2b1726988952882ebda163e0f5c4237ed804f9861120c8f972de647441f4574c",
+      "ranges": [
+        [
+          "0x4200d8c0",
+          "0x4200d97f"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2d8c0",
+          "0x2d97f"
+        ]
+      ]
+    },
+    "0x4200d980": {
+      "name": "out_handle_short",
+      "source": "outbound.c",
+      "body_bytes": 38,
+      "instruction_count": 13,
+      "sha256": "754dcf954eaae3d06490a3ac96a184b04073b12701a8735c2956592777fc094f",
+      "ranges": [
+        [
+          "0x4200d980",
+          "0x4200d9a6"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2d980",
+          "0x2d9a6"
+        ]
+      ]
+    },
+    "0x4200d9a8": {
+      "name": "out_handle_extended",
+      "source": "outbound.c",
+      "body_bytes": 38,
+      "instruction_count": 13,
+      "sha256": "68e2cf678e21dee70337c0f90ce89651d20524dd00aecadd04e02df0058807bc",
+      "ranges": [
+        [
+          "0x4200d9a8",
+          "0x4200d9ce"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2d9a8",
+          "0x2d9ce"
+        ]
+      ]
+    },
+    "0x4200d9d0": {
+      "name": "out_handle_query",
+      "source": "outbound.c",
+      "body_bytes": 279,
+      "instruction_count": 104,
+      "sha256": "fbcf0fc9e11453c47bac3ac587be134d4202ba3ae0094a8aa55561b522f489e0",
+      "ranges": [
+        [
+          "0x4200d9d0",
+          "0x4200dae7"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2d9d0",
+          "0x2dae7"
+        ]
+      ]
+    },
+    "0x4200dae8": {
+      "name": "out_pending_through",
+      "source": "outbound.c",
+      "body_bytes": 193,
+      "instruction_count": 69,
+      "sha256": "bf6d1ee50e107efa8ecf87e6c71b47a6f8b393424f21fbea28aabb46743475b5",
+      "ranges": [
+        [
+          "0x4200dae8",
+          "0x4200dba7"
+        ],
+        [
+          "0x4200dba8",
+          "0x4200dbaa"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2dae8",
+          "0x2dba7"
+        ],
+        [
+          "0x2dba8",
+          "0x2dbaa"
+        ]
+      ]
+    },
+    "0x4200dbac": {
+      "name": "out_pending",
+      "source": "outbound.c",
+      "body_bytes": 80,
+      "instruction_count": 31,
+      "sha256": "b4e2744cb68cce8cc2f5347151884f3baa03a56c8a709a960f24b565d951ef20",
+      "ranges": [
+        [
+          "0x4200dbac",
+          "0x4200dbef"
+        ],
+        [
+          "0x4200dbf2",
+          "0x4200dbff"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2dbac",
+          "0x2dbef"
+        ],
+        [
+          "0x2dbf2",
+          "0x2dbff"
+        ]
+      ]
+    },
+    "0x4200dc00": {
+      "name": "out_mark_through_serial",
+      "source": "outbound.c",
+      "body_bytes": 116,
+      "instruction_count": 41,
+      "sha256": "fad724be241a27c0975c6ba02fbeb72c66eee3e66461fba1df9b23f4545561f8",
+      "ranges": [
+        [
+          "0x4200dc00",
+          "0x4200dc74"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2dc00",
+          "0x2dc74"
+        ]
+      ]
+    },
+    "0x4200dc74": {
+      "name": "out_pause_discard",
+      "source": "outbound.c",
+      "body_bytes": 20,
+      "instruction_count": 7,
+      "sha256": "7260adcfe95d6989aef85d21334422bd8aea1b4d7bc106bba70ca5e1f00deda8",
+      "ranges": [
+        [
+          "0x4200dc74",
+          "0x4200dc88"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2dc74",
+          "0x2dc88"
+        ]
+      ]
+    },
+    "0x4200dc88": {
+      "name": "out_pause_keep",
+      "source": "outbound.c",
+      "body_bytes": 20,
+      "instruction_count": 7,
+      "sha256": "85aabe45bab8b05d90e0d5741bedc6663be8c307dd4ad05a98c308df8ef95f87",
+      "ranges": [
+        [
+          "0x4200dc88",
+          "0x4200dc9c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2dc88",
+          "0x2dc9c"
+        ]
+      ]
+    },
+    "0x4200dc9c": {
+      "name": "out_resume",
+      "source": "outbound.c",
+      "body_bytes": 40,
+      "instruction_count": 16,
+      "sha256": "b0b4fb552462d7190cb4ec0691be42444af4616f3501426a2d5ae9bb74918b49",
+      "ranges": [
+        [
+          "0x4200dc9c",
+          "0x4200dcc4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2dc9c",
+          "0x2dcc4"
+        ]
+      ]
+    },
+    "0x4200dcc4": {
+      "name": "out_reset_toggles_resume",
+      "source": "lifecycle.c",
+      "body_bytes": 119,
+      "instruction_count": 44,
+      "sha256": "df1c5a7194ab8f4c4310bff8cdd527e100fa9d71dea67db1f83560e1513abd0d",
+      "ranges": [
+        [
+          "0x4200dcc4",
+          "0x4200dd3b"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2dcc4",
+          "0x2dd3b"
+        ]
+      ]
+    },
+    "0x4200dd3c": {
+      "name": "out_set_halt",
+      "source": "outbound.c",
+      "body_bytes": 193,
+      "instruction_count": 74,
+      "sha256": "5fb7a8c9c1ea8e5859d8d4b1268e199bfc59a1c3018fc7ac8d61bb97cd58943d",
+      "ranges": [
+        [
+          "0x4200dd3c",
+          "0x4200dd7b"
+        ],
+        [
+          "0x4200dd7d",
+          "0x4200ddff"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2dd3c",
+          "0x2dd7b"
+        ],
+        [
+          "0x2dd7d",
+          "0x2ddff"
+        ]
+      ]
+    },
+    "0x4200de00": {
+      "name": "out_flush_endpoint",
+      "source": "outbound.c",
+      "body_bytes": 463,
+      "instruction_count": 174,
+      "sha256": "b7848732c94308e7edca36497e8c3630715a74b14d82929109726b62fc0f1b23",
+      "ranges": [
+        [
+          "0x4200de00",
+          "0x4200def0"
+        ],
+        [
+          "0x4200def1",
+          "0x4200df63"
+        ],
+        [
+          "0x4200df64",
+          "0x4200df6e"
+        ],
+        [
+          "0x4200df71",
+          "0x4200dfd4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2de00",
+          "0x2def0"
+        ],
+        [
+          "0x2def1",
+          "0x2df63"
+        ],
+        [
+          "0x2df64",
+          "0x2df6e"
+        ],
+        [
+          "0x2df71",
+          "0x2dfd4"
+        ]
+      ]
+    },
+    "0x4200dfd4": {
+      "name": "out_wake_worker",
+      "source": "outbound.c",
+      "body_bytes": 24,
+      "instruction_count": 10,
+      "sha256": "28aad30a866ae00daba7a58f7430ec041c8f1b085c6515fa19ff56a23605b92c",
+      "ranges": [
+        [
+          "0x4200dfd4",
+          "0x4200dfec"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2dfd4",
+          "0x2dfec"
+        ]
+      ]
+    },
+    "0x4200e094": {
+      "name": "host_has_vendor_47d0",
+      "source": "lifecycle.c",
+      "body_bytes": 50,
+      "instruction_count": 19,
+      "sha256": "36dee5e9ae210692f36cf6d41b75052b4f42803f8d47c89fe776466b53a22847",
+      "ranges": [
+        [
+          "0x4200e094",
+          "0x4200e0c6"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x2e094",
+          "0x2e0c6"
+        ]
+      ]
+    },
+    "0x42026290": {
+      "name": "usbh_default_event_handler",
+      "source": "enumeration.c",
+      "body_bytes": 5,
+      "instruction_count": 2,
+      "sha256": "a50f595a12cc6e7e90d28fa2424790fbfac53a684610d6fe5637b2112f16f23d",
+      "ranges": [
+        [
+          "0x42026290",
+          "0x42026295"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x46290",
+          "0x46295"
+        ]
+      ]
+    },
+    "0x42026298": {
+      "name": "host_find_vendor_47d0",
+      "source": "lifecycle.c",
+      "body_bytes": 253,
+      "instruction_count": 95,
+      "sha256": "f114196c769c6ed5e73b03db0e2d921e4695d8cf2864450aa091378e31d3f225",
+      "ranges": [
+        [
+          "0x42026298",
+          "0x420262c3"
+        ],
+        [
+          "0x420262c4",
+          "0x42026386"
+        ],
+        [
+          "0x42026388",
+          "0x42026398"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x46298",
+          "0x462c3"
+        ],
+        [
+          "0x462c4",
+          "0x46386"
+        ],
+        [
+          "0x46388",
+          "0x46398"
+        ]
+      ]
+    },
+    "0x42026978": {
+      "name": "usbh_cancel_urb",
+      "source": "dwc2.c",
+      "body_bytes": 546,
+      "instruction_count": 212,
+      "sha256": "eaf55eeeb92d8d55b2c67afd9251ae3caa7ec4ec0e1d662e0392635126388035",
+      "ranges": [
+        [
+          "0x42026978",
+          "0x42026acf"
+        ],
+        [
+          "0x42026ad1",
+          "0x42026b07"
+        ],
+        [
+          "0x42026b08",
+          "0x42026b9d"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x46978",
+          "0x46acf"
+        ],
+        [
+          "0x46ad1",
+          "0x46b07"
+        ],
+        [
+          "0x46b08",
+          "0x46b9d"
+        ]
+      ]
+    },
+    "0x42026ba0": {
+      "name": "dwc2_host_start_control",
+      "source": "dwc2.c",
+      "body_bytes": 1585,
+      "instruction_count": 592,
+      "sha256": "09bcaf821948e3bd2631d656199e3f61ba1f3eb737f1179399b3f87bfbef51b4",
+      "ranges": [
+        [
+          "0x42026ba0",
+          "0x42026c04"
+        ],
+        [
+          "0x42026c05",
+          "0x42026cb7"
+        ],
+        [
+          "0x42026cb9",
+          "0x42026d1b"
+        ],
+        [
+          "0x42026d1c",
+          "0x42026d55"
+        ],
+        [
+          "0x42026d56",
+          "0x42026dfc"
+        ],
+        [
+          "0x42026dfd",
+          "0x42026e5f"
+        ],
+        [
+          "0x42026e60",
+          "0x42026f98"
+        ],
+        [
+          "0x42026f99",
+          "0x42026ffb"
+        ],
+        [
+          "0x42026ffc",
+          "0x420270cb"
+        ],
+        [
+          "0x420270cc",
+          "0x420271d3"
+        ],
+        [
+          "0x420271d4",
+          "0x420271dc"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x46ba0",
+          "0x46c04"
+        ],
+        [
+          "0x46c05",
+          "0x46cb7"
+        ],
+        [
+          "0x46cb9",
+          "0x46d1b"
+        ],
+        [
+          "0x46d1c",
+          "0x46d55"
+        ],
+        [
+          "0x46d56",
+          "0x46dfc"
+        ],
+        [
+          "0x46dfd",
+          "0x46e5f"
+        ],
+        [
+          "0x46e60",
+          "0x46f98"
+        ],
+        [
+          "0x46f99",
+          "0x46ffb"
+        ],
+        [
+          "0x46ffc",
+          "0x470cb"
+        ],
+        [
+          "0x470cc",
+          "0x471d3"
+        ],
+        [
+          "0x471d4",
+          "0x471dc"
+        ]
+      ]
+    },
+    "0x42027290": {
+      "name": "dwc2_host_split_fifos",
+      "source": "dwc2.c",
+      "body_bytes": 417,
+      "instruction_count": 154,
+      "sha256": "630ecbe1e60b09bf6f49f28e27b97e35fd9f7801569022de5e0a99f74a91445d",
+      "ranges": [
+        [
+          "0x42027290",
+          "0x4202734c"
+        ],
+        [
+          "0x4202734d",
+          "0x420273e2"
+        ],
+        [
+          "0x420273e5",
+          "0x420273ff"
+        ],
+        [
+          "0x42027400",
+          "0x42027436"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x47290",
+          "0x4734c"
+        ],
+        [
+          "0x4734d",
+          "0x473e2"
+        ],
+        [
+          "0x473e5",
+          "0x473ff"
+        ],
+        [
+          "0x47400",
+          "0x47436"
+        ]
+      ]
+    },
+    "0x42027438": {
+      "name": "dwc2_host_close_periodic",
+      "source": "dwc2.c",
+      "body_bytes": 154,
+      "instruction_count": 57,
+      "sha256": "8d171d841ad5f763feba5690a3b8d634ce165ca8472fd5e18f89b7fe08442e33",
+      "ranges": [
+        [
+          "0x42027438",
+          "0x420274d2"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x47438",
+          "0x474d2"
+        ]
+      ]
+    },
+    "0x42027d80": {
+      "name": "dwc2_host_suspend",
+      "source": "dwc2.c",
+      "body_bytes": 100,
+      "instruction_count": 37,
+      "sha256": "85b6abbbf72eb07ddd29fcb2ad1d3199f3c3833ac8a048df3f6f214462f4a011",
+      "ranges": [
+        [
+          "0x42027d80",
+          "0x42027de4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x47d80",
+          "0x47de4"
+        ]
+      ]
+    },
+    "0x42027de4": {
+      "name": "dwc2_host_resume_control",
+      "source": "dwc2.c",
+      "body_bytes": 164,
+      "instruction_count": 63,
+      "sha256": "bf37ab32724700f1491abae2ad3683af197b261ad2177b8cba7dfd930edceb3e",
+      "ranges": [
+        [
+          "0x42027de4",
+          "0x42027e88"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x47de4",
+          "0x47e88"
+        ]
+      ]
+    },
+    "0x42027e88": {
+      "name": "dwc2_host_port_raw",
+      "source": "dwc2.c",
+      "body_bytes": 31,
+      "instruction_count": 12,
+      "sha256": "a09e44eb66014ab5368b24a40822b9b7ae6003b7307684233fbbace9ca66ed80",
+      "ranges": [
+        [
+          "0x42027e88",
+          "0x42027ea7"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x47e88",
+          "0x47ea7"
+        ]
+      ]
+    },
+    "0x42027ea8": {
+      "name": "dwc2_host_gate_suspended_clock",
+      "source": "dwc2.c",
+      "body_bytes": 97,
+      "instruction_count": 36,
+      "sha256": "76f62720f68eb8876367525a4fc1a566de75ecf23f45c665dbab759e8ddf93f3",
+      "ranges": [
+        [
+          "0x42027ea8",
+          "0x42027ec7"
+        ],
+        [
+          "0x42027ec8",
+          "0x42027f0a"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x47ea8",
+          "0x47ec7"
+        ],
+        [
+          "0x47ec8",
+          "0x47f0a"
+        ]
+      ]
+    },
+    "0x42027f0c": {
+      "name": "usbh_roothub_control",
+      "source": "dwc2.c",
+      "body_bytes": 946,
+      "instruction_count": 353,
+      "sha256": "3ff116f5929e7b71a38125386557358e1bb6fdf878b87784a93e44d171858984",
+      "ranges": [
+        [
+          "0x42027f0c",
+          "0x42027f9f"
+        ],
+        [
+          "0x42027fa0",
+          "0x42028022"
+        ],
+        [
+          "0x42028024",
+          "0x42028064"
+        ],
+        [
+          "0x42028065",
+          "0x420282ab"
+        ],
+        [
+          "0x420282ac",
+          "0x420282c3"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x47f0c",
+          "0x47f9f"
+        ],
+        [
+          "0x47fa0",
+          "0x48022"
+        ],
+        [
+          "0x48024",
+          "0x48064"
+        ],
+        [
+          "0x48065",
+          "0x482ab"
+        ],
+        [
+          "0x482ac",
+          "0x482c3"
+        ]
+      ]
+    },
+    "0x420282c4": {
+      "name": "usbh_kill_urb",
+      "source": "usb_osal.c",
+      "body_bytes": 17,
+      "instruction_count": 6,
+      "sha256": "e10a0ddd8c6bbb0237a8a84d38da2ec1c04ea4fc516e95c69a9d4302a38fe7cf",
+      "ranges": [
+        [
+          "0x420282c4",
+          "0x420282d5"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x482c4",
+          "0x482d5"
+        ]
+      ]
+    },
+    "0x420282d8": {
+      "name": "usbh_kill_urb_with_actual",
+      "source": "vendor_streams.c",
+      "body_bytes": 21,
+      "instruction_count": 8,
+      "sha256": "38284b14ac92b48589bf4d03e76b382c31ccc68e2e1e6e0ca29067630bfeddcf",
+      "ranges": [
+        [
+          "0x420282d8",
+          "0x420282ed"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x482d8",
+          "0x482ed"
+        ]
+      ]
+    },
+    "0x420282f0": {
+      "name": "dwc2_host_clock_gate",
+      "source": "dwc2.c",
+      "body_bytes": 86,
+      "instruction_count": 34,
+      "sha256": "2684c806353bf936647e1a85cd6d96293d2d7fdae4eb715b76d59faac6f981e6",
+      "ranges": [
+        [
+          "0x420282f0",
+          "0x42028346"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x482f0",
+          "0x48346"
+        ]
+      ]
+    },
+    "0x42028348": {
+      "name": "usb_osal_thread_create",
+      "source": "usb_osal.c",
+      "body_bytes": 78,
+      "instruction_count": 31,
+      "sha256": "b8c61403d2c639a103e18bf4e123cdcfc2d2d9f6a7754311f2b8b8fe9450e91e",
+      "ranges": [
+        [
+          "0x42028348",
+          "0x42028396"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x48348",
+          "0x48396"
+        ]
+      ]
+    },
+    "0x42028398": {
+      "name": "usb_osal_thread_delete",
+      "source": "usb_osal.c",
+      "body_bytes": 14,
+      "instruction_count": 5,
+      "sha256": "af2eb8abf4e779afece655f81043d8a8b2b74e88ab12a43239fac2a5e213929b",
+      "ranges": [
+        [
+          "0x42028398",
+          "0x420283a6"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x48398",
+          "0x483a6"
+        ]
+      ]
+    },
+    "0x420283a8": {
+      "name": "usb_osal_thread_schedule_other",
+      "source": "usb_osal.c",
+      "body_bytes": 47,
+      "instruction_count": 18,
+      "sha256": "c5061a9c147d6b6ea5b389ac9beef382b2f14f354d7aca7660101513d59d5154",
+      "ranges": [
+        [
+          "0x420283a8",
+          "0x420283d7"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x483a8",
+          "0x483d7"
+        ]
+      ]
+    },
+    "0x420283d8": {
+      "name": "usb_osal_sem_create",
+      "source": "usb_osal.c",
+      "body_bytes": 17,
+      "instruction_count": 7,
+      "sha256": "995f39072d81e4411634a59943877c98225079316920e550505e50469d41bd23",
+      "ranges": [
+        [
+          "0x420283d8",
+          "0x420283e9"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x483d8",
+          "0x483e9"
+        ]
+      ]
+    },
+    "0x420283ec": {
+      "name": "usb_osal_sem_delete",
+      "source": "usb_osal.c",
+      "body_bytes": 14,
+      "instruction_count": 5,
+      "sha256": "eb097267faf8d9c1558e56b21a70c590c1a5497beece890276589840390430bb",
+      "ranges": [
+        [
+          "0x420283ec",
+          "0x420283fa"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x483ec",
+          "0x483fa"
+        ]
+      ]
+    },
+    "0x420283fc": {
+      "name": "usb_osal_sem_take",
+      "source": "usb_osal.c",
+      "body_bytes": 64,
+      "instruction_count": 23,
+      "sha256": "3508c5389f89e8d5718f28e7ba85d0207bb7294ded615d5ed7e6b74a29ce6df9",
+      "ranges": [
+        [
+          "0x420283fc",
+          "0x4202843c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x483fc",
+          "0x4843c"
+        ]
+      ]
+    },
+    "0x4202843c": {
+      "name": "usb_osal_sem_give",
+      "source": "usb_osal.c",
+      "body_bytes": 108,
+      "instruction_count": 41,
+      "sha256": "e5a9d2daefec2070e39895d97f722431481d6ddb367eecc51be72b43003e1ede",
+      "ranges": [
+        [
+          "0x4202843c",
+          "0x4202847f"
+        ],
+        [
+          "0x42028481",
+          "0x420284aa"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4843c",
+          "0x4847f"
+        ],
+        [
+          "0x48481",
+          "0x484aa"
+        ]
+      ]
+    },
+    "0x420284ac": {
+      "name": "usb_osal_mutex_create",
+      "source": "usb_osal.c",
+      "body_bytes": 16,
+      "instruction_count": 6,
+      "sha256": "892789890e72c3f92d25bc82c0f002aa5199c622c20639a0965e3bb6c38e91b0",
+      "ranges": [
+        [
+          "0x420284ac",
+          "0x420284bc"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x484ac",
+          "0x484bc"
+        ]
+      ]
+    },
+    "0x420284bc": {
+      "name": "usb_osal_mutex_delete",
+      "source": "usb_osal.c",
+      "body_bytes": 14,
+      "instruction_count": 5,
+      "sha256": "5b5211babf363e204beab72c35426da2de961bc0484403f39f116f04aac3fe1f",
+      "ranges": [
+        [
+          "0x420284bc",
+          "0x420284ca"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x484bc",
+          "0x484ca"
+        ]
+      ]
+    },
+    "0x420284cc": {
+      "name": "usb_osal_mutex_take",
+      "source": "usb_osal.c",
+      "body_bytes": 24,
+      "instruction_count": 10,
+      "sha256": "89384307a0728a8e75de4c385cfe8ecc947d1fa468dd8bd5bbb43dbb98acd1a4",
+      "ranges": [
+        [
+          "0x420284cc",
+          "0x420284e4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x484cc",
+          "0x484e4"
+        ]
+      ]
+    },
+    "0x420284e4": {
+      "name": "usb_osal_mutex_give",
+      "source": "usb_osal.c",
+      "body_bytes": 28,
+      "instruction_count": 12,
+      "sha256": "e1e8b926f614034cd3329724bb1ef18e3b0a602dfc83ffa7633492e4740912b0",
+      "ranges": [
+        [
+          "0x420284e4",
+          "0x42028500"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x484e4",
+          "0x48500"
+        ]
+      ]
+    },
+    "0x42028500": {
+      "name": "usb_osal_mq_create",
+      "source": "usb_osal.c",
+      "body_bytes": 20,
+      "instruction_count": 8,
+      "sha256": "3a3bd24b1e7e09d10867d293e72f218df122aea10cb01026633b87f986c2947a",
+      "ranges": [
+        [
+          "0x42028500",
+          "0x42028514"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x48500",
+          "0x48514"
+        ]
+      ]
+    },
+    "0x42028514": {
+      "name": "usb_osal_mq_delete",
+      "source": "usb_osal.c",
+      "body_bytes": 14,
+      "instruction_count": 5,
+      "sha256": "63e81840e9466df7f2213eb93471a68c8fc05d8c49a1d67453941823fef59840",
+      "ranges": [
+        [
+          "0x42028514",
+          "0x42028522"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x48514",
+          "0x48522"
+        ]
+      ]
+    },
+    "0x42028524": {
+      "name": "usbh_queue_send_value",
+      "source": "usb_osal.c",
+      "body_bytes": 116,
+      "instruction_count": 43,
+      "sha256": "1d753960504d0ea79fd7d1a11fbebebcb53716b5e1ed6f4d41e62e584781f182",
+      "ranges": [
+        [
+          "0x42028524",
+          "0x4202856f"
+        ],
+        [
+          "0x42028571",
+          "0x4202859a"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x48524",
+          "0x4856f"
+        ],
+        [
+          "0x48571",
+          "0x4859a"
+        ]
+      ]
+    },
+    "0x4202859c": {
+      "name": "usb_osal_mq_recv",
+      "source": "usb_osal.c",
+      "body_bytes": 150,
+      "instruction_count": 54,
+      "sha256": "38c5b95ce8695c5a0a8703977235005eb11280e868039abb0662512e21c6cd7f",
+      "ranges": [
+        [
+          "0x4202859c",
+          "0x42028632"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4859c",
+          "0x48632"
+        ]
+      ]
+    },
+    "0x42028634": {
+      "name": "usb_osal_timer_start",
+      "source": "usb_osal.c",
+      "body_bytes": 47,
+      "instruction_count": 17,
+      "sha256": "3b2272c510c70d1c80472436495b5db368e4a70070554174703aeb45a79a0d41",
+      "ranges": [
+        [
+          "0x42028634",
+          "0x4202865b"
+        ],
+        [
+          "0x4202865c",
+          "0x42028664"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x48634",
+          "0x4865b"
+        ],
+        [
+          "0x4865c",
+          "0x48664"
+        ]
+      ]
+    },
+    "0x42028664": {
+      "name": "usb_osal_msleep",
+      "source": "usb_osal.c",
+      "body_bytes": 32,
+      "instruction_count": 11,
+      "sha256": "922b44d299cbdf2e8c75dfab2390e21111fe51c6cb86d9747811b2878f73e6f3",
+      "ranges": [
+        [
+          "0x42028664",
+          "0x42028684"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x48664",
+          "0x48684"
+        ]
+      ]
+    },
+    "0x42028684": {
+      "name": "usb_osal_malloc",
+      "source": "usb_osal.c",
+      "body_bytes": 16,
+      "instruction_count": 6,
+      "sha256": "bc76e2e0089333f673950d8c3bfb84144fbf0841ff8449b4dc58b1b90c6b3833",
+      "ranges": [
+        [
+          "0x42028684",
+          "0x42028694"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x48684",
+          "0x48694"
+        ]
+      ]
+    },
+    "0x42028694": {
+      "name": "usb_osal_free",
+      "source": "usb_osal.c",
+      "body_bytes": 14,
+      "instruction_count": 5,
+      "sha256": "133e8385d4a8a232ad23c5ae34c68b9104fbac492ee59db38e6e74a1db720093",
+      "ranges": [
+        [
+          "0x42028694",
+          "0x420286a2"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x48694",
+          "0x486a2"
+        ]
+      ]
+    },
+    "0x420293a4": {
+      "name": "host_create_iso_link_queue",
+      "source": "periodic.c",
+      "body_bytes": 32,
+      "instruction_count": 13,
+      "sha256": "9c9c69f6972f7febd3318321515120bcd64dcc10023b23402364e8a439bf9ccc",
+      "ranges": [
+        [
+          "0x420293a4",
+          "0x420293c4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x493a4",
+          "0x493c4"
+        ]
+      ]
+    },
+    "0x4202dddc": {
+      "name": "host_stop_mode_worker",
+      "source": "lifecycle.c",
+      "body_bytes": 139,
+      "instruction_count": 53,
+      "sha256": "3ff8e491dc3ca17f9eb490188c8d1ed7c19f1172027c109818bbd1f3e57ed2cf",
+      "ranges": [
+        [
+          "0x4202dddc",
+          "0x4202de67"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4dddc",
+          "0x4de67"
+        ]
+      ]
+    },
+    "0x4202e330": {
+      "name": "out_notify_mode_task",
+      "source": "outbound.c",
+      "body_bytes": 42,
+      "instruction_count": 16,
+      "sha256": "33bea8b3e9cb7f41f3505ed4cbfdd65825a9053d89a5430ae948a92f1201fbe4",
+      "ranges": [
+        [
+          "0x4202e330",
+          "0x4202e35a"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4e330",
+          "0x4e35a"
+        ]
+      ]
+    },
+    "0x4202e35c": {
+      "name": "out_notify_mode_isr",
+      "source": "outbound.c",
+      "body_bytes": 43,
+      "instruction_count": 17,
+      "sha256": "97f4277680ba1abe3f2db72fbaf70a2446b21d773d65e7644145213804aaef92",
+      "ranges": [
+        [
+          "0x4202e35c",
+          "0x4202e387"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4e35c",
+          "0x4e387"
+        ]
+      ]
+    },
+    "0x4202e388": {
+      "name": "vendor_update_frame_participation",
+      "source": "vendor_streams.c",
+      "body_bytes": 101,
+      "instruction_count": 34,
+      "sha256": "4ece6aa72c9770b6ec99724e095740ab6d0546f226a9110bfae4b6dccb723ae5",
+      "ranges": [
+        [
+          "0x4202e388",
+          "0x4202e3c7"
+        ],
+        [
+          "0x4202e3c9",
+          "0x4202e3ef"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4e388",
+          "0x4e3c7"
+        ],
+        [
+          "0x4e3c9",
+          "0x4e3ef"
+        ]
+      ]
+    },
+    "0x4202e3f0": {
+      "name": "vendor_claim_arm",
+      "source": "vendor_streams.c",
+      "body_bytes": 62,
+      "instruction_count": 22,
+      "sha256": "7a7a3240718c6089e1d76083d0a6b2e2638e5cb9fb4fe8d3e048140abd6b2bc3",
+      "ranges": [
+        [
+          "0x4202e3f0",
+          "0x4202e42e"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4e3f0",
+          "0x4e42e"
+        ]
+      ]
+    },
+    "0x4202e570": {
+      "name": "vendor_wait_activity",
+      "source": "vendor_streams.c",
+      "body_bytes": 93,
+      "instruction_count": 35,
+      "sha256": "931d7282b0cf8ed26139180a2d637c38162e320638a4322dc07c5739785cae2c",
+      "ranges": [
+        [
+          "0x4202e570",
+          "0x4202e58c"
+        ],
+        [
+          "0x4202e58d",
+          "0x4202e5ce"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4e570",
+          "0x4e58c"
+        ],
+        [
+          "0x4e58d",
+          "0x4e5ce"
+        ]
+      ]
+    },
+    "0x4202e5d0": {
+      "name": "host_stream_initial_halt",
+      "source": "streams.c",
+      "body_bytes": 279,
+      "instruction_count": 104,
+      "sha256": "d23e0a7342fedc752769f019ae8b18c55348961090bea155995c24744c344d97",
+      "ranges": [
+        [
+          "0x4202e5d0",
+          "0x4202e69b"
+        ],
+        [
+          "0x4202e69c",
+          "0x4202e6e8"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4e5d0",
+          "0x4e69b"
+        ],
+        [
+          "0x4e69c",
+          "0x4e6e8"
+        ]
+      ]
+    },
+    "0x4202e6e8": {
+      "name": "vendor_queue_partial",
+      "source": "vendor_streams.c",
+      "body_bytes": 176,
+      "instruction_count": 65,
+      "sha256": "7a3907c12286b30f41112c4eda397629934ebd1c4c2182355429fd8791479eb9",
+      "ranges": [
+        [
+          "0x4202e6e8",
+          "0x4202e75e"
+        ],
+        [
+          "0x4202e760",
+          "0x4202e79a"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4e6e8",
+          "0x4e75e"
+        ],
+        [
+          "0x4e760",
+          "0x4e79a"
+        ]
+      ]
+    },
+    "0x4202f50c": {
+      "name": "host_get_stream_retry",
+      "source": "streams.c",
+      "body_bytes": 17,
+      "instruction_count": 6,
+      "sha256": "da986abcf739762a187e848e0bba927f540f73a7b054ddff3622f91c73e00349",
+      "ranges": [
+        [
+          "0x4202f50c",
+          "0x4202f51d"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4f50c",
+          "0x4f51d"
+        ]
+      ]
+    },
+    "0x4202fea4": {
+      "name": "vendor_take_relay",
+      "source": "vendor_streams.c",
+      "body_bytes": 51,
+      "instruction_count": 19,
+      "sha256": "fc8f3962d1a5391a8d0b95adf375eb5bfa0bb87461841eefc2f3218bc88b11e6",
+      "ranges": [
+        [
+          "0x4202fea4",
+          "0x4202fed7"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4fea4",
+          "0x4fed7"
+        ]
+      ]
+    },
+    "0x4202fed8": {
+      "name": "vendor_give_relay",
+      "source": "vendor_streams.c",
+      "body_bytes": 22,
+      "instruction_count": 9,
+      "sha256": "9960c8dc82443a12e8c96787e9e4937d85338aba484b4fdeca0816ca847efcd0",
+      "ranges": [
+        [
+          "0x4202fed8",
+          "0x4202feee"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4fed8",
+          "0x4feee"
+        ]
+      ]
+    },
+    "0x4202fef0": {
+      "name": "vendor_allocate_stream",
+      "source": "vendor_streams.c",
+      "body_bytes": 970,
+      "instruction_count": 365,
+      "sha256": "0de27115204311610aa519cffa574beefaa4bce507962e4bb89157e8368dd32a",
+      "ranges": [
+        [
+          "0x4202fef0",
+          "0x4202ff43"
+        ],
+        [
+          "0x4202ff45",
+          "0x4202ffd3"
+        ],
+        [
+          "0x4202ffd4",
+          "0x420300bf"
+        ],
+        [
+          "0x420300c0",
+          "0x420300ef"
+        ],
+        [
+          "0x420300f1",
+          "0x42030133"
+        ],
+        [
+          "0x42030135",
+          "0x420302c2"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x4fef0",
+          "0x4ff43"
+        ],
+        [
+          "0x4ff45",
+          "0x4ffd3"
+        ],
+        [
+          "0x4ffd4",
+          "0x500bf"
+        ],
+        [
+          "0x500c0",
+          "0x500ef"
+        ],
+        [
+          "0x500f1",
+          "0x50133"
+        ],
+        [
+          "0x50135",
+          "0x502c2"
+        ]
+      ]
+    },
+    "0x420302c4": {
+      "name": "vendor_start_streams",
+      "source": "vendor_streams.c",
+      "body_bytes": 151,
+      "instruction_count": 55,
+      "sha256": "ffe22a79cfaee569888d4b1d3788f6fbf5058239df1c6fc96fd87b75da8054a3",
+      "ranges": [
+        [
+          "0x420302c4",
+          "0x4203035b"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x502c4",
+          "0x5035b"
+        ]
+      ]
+    },
+    "0x4203035c": {
+      "name": "vendor_release_streams",
+      "source": "vendor_streams.c",
+      "body_bytes": 400,
+      "instruction_count": 147,
+      "sha256": "a9f7fd73347a72242fbebf495d445dbb888227d6496b53cf2a178516512419e8",
+      "ranges": [
+        [
+          "0x4203035c",
+          "0x420304ec"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5035c",
+          "0x504ec"
+        ]
+      ]
+    },
+    "0x420304ec": {
+      "name": "host_configure_stream",
+      "source": "streams.c",
+      "body_bytes": 499,
+      "instruction_count": 178,
+      "sha256": "f3772b1fa551035b9e8c30847851f05d5ac707221b2043d9cbb10f1f6bcff4ab",
+      "ranges": [
+        [
+          "0x420304ec",
+          "0x420305a3"
+        ],
+        [
+          "0x420305a5",
+          "0x42030683"
+        ],
+        [
+          "0x42030684",
+          "0x420306a3"
+        ],
+        [
+          "0x420306a5",
+          "0x420306e4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x504ec",
+          "0x505a3"
+        ],
+        [
+          "0x505a5",
+          "0x50683"
+        ],
+        [
+          "0x50684",
+          "0x506a3"
+        ],
+        [
+          "0x506a5",
+          "0x506e4"
+        ]
+      ]
+    },
+    "0x420306e4": {
+      "name": "hid_allocate_stream",
+      "source": "streams.c",
+      "body_bytes": 190,
+      "instruction_count": 71,
+      "sha256": "1814195a55b99dd1779d73cbc69be1066c2560b81148ef7a35a62b122acb655f",
+      "ranges": [
+        [
+          "0x420306e4",
+          "0x42030723"
+        ],
+        [
+          "0x42030725",
+          "0x420307a4"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x506e4",
+          "0x50723"
+        ],
+        [
+          "0x50725",
+          "0x507a4"
+        ]
+      ]
+    },
+    "0x420307a4": {
+      "name": "hid_start_stream",
+      "source": "streams.c",
+      "body_bytes": 38,
+      "instruction_count": 14,
+      "sha256": "b42839551016ba016b9243d38d8de784fb1f5cf4ec5414b1ce5066344fcc6ff7",
+      "ranges": [
+        [
+          "0x420307a4",
+          "0x420307ca"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x507a4",
+          "0x507ca"
+        ]
+      ]
+    },
+    "0x42030b48": {
+      "name": "hid_release_all_streams",
+      "source": "streams.c",
+      "body_bytes": 332,
+      "instruction_count": 123,
+      "sha256": "7208e43bae5a18953d05ce388193ff5b6cc625c0cfc2bf066c3acc29a1e6780c",
+      "ranges": [
+        [
+          "0x42030b48",
+          "0x42030bae"
+        ],
+        [
+          "0x42030bb0",
+          "0x42030c07"
+        ],
+        [
+          "0x42030c08",
+          "0x42030c5a"
+        ],
+        [
+          "0x42030c5c",
+          "0x42030c6e"
+        ],
+        [
+          "0x42030c70",
+          "0x42030c9b"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x50b48",
+          "0x50bae"
+        ],
+        [
+          "0x50bb0",
+          "0x50c07"
+        ],
+        [
+          "0x50c08",
+          "0x50c5a"
+        ],
+        [
+          "0x50c5c",
+          "0x50c6e"
+        ],
+        [
+          "0x50c70",
+          "0x50c9b"
+        ]
+      ]
+    },
+    "0x42030d3c": {
+      "name": "vendor_discard_saved_endpoint_state",
+      "source": "vendor_streams.c",
+      "body_bytes": 59,
+      "instruction_count": 21,
+      "sha256": "8a979e3ad51e472a607108a69dd49ae92e88e961765f554ef4f90cec6125a255",
+      "ranges": [
+        [
+          "0x42030d3c",
+          "0x42030d77"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x50d3c",
+          "0x50d77"
+        ]
+      ]
+    },
+    "0x4203153c": {
+      "name": "vendor_clear_pause",
+      "source": "vendor_streams.c",
+      "body_bytes": 16,
+      "instruction_count": 6,
+      "sha256": "c3331aeabf960f20582a331523427d2dc47049949c4b897db0cd0cf44138b7c2",
+      "ranges": [
+        [
+          "0x4203153c",
+          "0x4203154c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5153c",
+          "0x5154c"
+        ]
+      ]
+    },
+    "0x4203154c": {
+      "name": "vendor_resume_port_streams",
+      "source": "vendor_streams.c",
+      "body_bytes": 312,
+      "instruction_count": 113,
+      "sha256": "dae6ef1feec5fa9344441551d2be43e1c1fe06b015c9b722a299096abe82d27b",
+      "ranges": [
+        [
+          "0x4203154c",
+          "0x42031684"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5154c",
+          "0x51684"
+        ]
+      ]
+    },
+    "0x42031684": {
+      "name": "vendor_reset_saved_state",
+      "source": "vendor_streams.c",
+      "body_bytes": 68,
+      "instruction_count": 25,
+      "sha256": "0d06f1a3bbc74f5317202a3e6ab9107f718fdca5d057265d2125c8a31068d43f",
+      "ranges": [
+        [
+          "0x42031684",
+          "0x420316c8"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x51684",
+          "0x516c8"
+        ]
+      ]
+    },
+    "0x420318d0": {
+      "name": "host_reserved_input_slots",
+      "source": "outbound.c",
+      "body_bytes": 167,
+      "instruction_count": 63,
+      "sha256": "82e3f4377a8da2ab25b87d9ca3c0e59f94bba965fb7b9794ea977954229cda03",
+      "ranges": [
+        [
+          "0x420318d0",
+          "0x4203193b"
+        ],
+        [
+          "0x4203193c",
+          "0x4203195f"
+        ],
+        [
+          "0x42031961",
+          "0x4203197a"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x518d0",
+          "0x5193b"
+        ],
+        [
+          "0x5193c",
+          "0x5195f"
+        ],
+        [
+          "0x51961",
+          "0x5197a"
+        ]
+      ]
+    },
+    "0x42031988": {
+      "name": "host_count_endpoint_channels",
+      "source": "periodic.c",
+      "body_bytes": 249,
+      "instruction_count": 96,
+      "sha256": "c860c97987eb61a5831679b759289cda2f9521b8619a2d9732e32ec8d57a86c9",
+      "ranges": [
+        [
+          "0x42031988",
+          "0x420319c3"
+        ],
+        [
+          "0x420319c4",
+          "0x420319e7"
+        ],
+        [
+          "0x420319e8",
+          "0x42031a83"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x51988",
+          "0x519c3"
+        ],
+        [
+          "0x519c4",
+          "0x519e7"
+        ],
+        [
+          "0x519e8",
+          "0x51a83"
+        ]
+      ]
+    },
+    "0x42031a84": {
+      "name": "host_iso_wait_idle",
+      "source": "periodic.c",
+      "body_bytes": 87,
+      "instruction_count": 31,
+      "sha256": "530e2105b1a105210c5f0404f67e851cb3eb5ccf8e1c4393a2da6e9011ceb0f9",
+      "ranges": [
+        [
+          "0x42031a84",
+          "0x42031a9f"
+        ],
+        [
+          "0x42031aa0",
+          "0x42031adc"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x51a84",
+          "0x51a9f"
+        ],
+        [
+          "0x51aa0",
+          "0x51adc"
+        ]
+      ]
+    },
+    "0x42031adc": {
+      "name": "host_allocate_iso_packet_memory",
+      "source": "periodic.c",
+      "body_bytes": 1174,
+      "instruction_count": 455,
+      "sha256": "b5f9f0bc231e9ab3dd93b2383d7b67f6a332ea5ad84a6152793dfa7103f3ef91",
+      "ranges": [
+        [
+          "0x42031adc",
+          "0x42031b1f"
+        ],
+        [
+          "0x42031b21",
+          "0x42031b63"
+        ],
+        [
+          "0x42031b64",
+          "0x42031bb7"
+        ],
+        [
+          "0x42031bb8",
+          "0x42031c36"
+        ],
+        [
+          "0x42031c38",
+          "0x42031c99"
+        ],
+        [
+          "0x42031c9a",
+          "0x42031d83"
+        ],
+        [
+          "0x42031d84",
+          "0x42031da2"
+        ],
+        [
+          "0x42031da4",
+          "0x42031f2b"
+        ],
+        [
+          "0x42031f2c",
+          "0x42031f64"
+        ],
+        [
+          "0x42031f65",
+          "0x42031f7e"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x51adc",
+          "0x51b1f"
+        ],
+        [
+          "0x51b21",
+          "0x51b63"
+        ],
+        [
+          "0x51b64",
+          "0x51bb7"
+        ],
+        [
+          "0x51bb8",
+          "0x51c36"
+        ],
+        [
+          "0x51c38",
+          "0x51c99"
+        ],
+        [
+          "0x51c9a",
+          "0x51d83"
+        ],
+        [
+          "0x51d84",
+          "0x51da2"
+        ],
+        [
+          "0x51da4",
+          "0x51f2b"
+        ],
+        [
+          "0x51f2c",
+          "0x51f64"
+        ],
+        [
+          "0x51f65",
+          "0x51f7e"
+        ]
+      ]
+    },
+    "0x42031f80": {
+      "name": "host_iso_endpoint_setup",
+      "source": "periodic.c",
+      "body_bytes": 435,
+      "instruction_count": 172,
+      "sha256": "02bbf0f15c68b07a6aa17d6c883eba154258d2eb27611a455feeaa5afabf1bbe",
+      "ranges": [
+        [
+          "0x42031f80",
+          "0x42031fd7"
+        ],
+        [
+          "0x42031fd8",
+          "0x42032006"
+        ],
+        [
+          "0x42032008",
+          "0x4203202c"
+        ],
+        [
+          "0x4203202d",
+          "0x42032137"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x51f80",
+          "0x51fd7"
+        ],
+        [
+          "0x51fd8",
+          "0x52006"
+        ],
+        [
+          "0x52008",
+          "0x5202c"
+        ],
+        [
+          "0x5202d",
+          "0x52137"
+        ]
+      ]
+    },
+    "0x42032138": {
+      "name": "host_release_periodic_channels",
+      "source": "periodic.c",
+      "body_bytes": 314,
+      "instruction_count": 118,
+      "sha256": "5167d58d79689a9fda3f58fc793990d340f0e6666990f715f2e09df6f5d66d3f",
+      "ranges": [
+        [
+          "0x42032138",
+          "0x4203215f"
+        ],
+        [
+          "0x42032160",
+          "0x4203219e"
+        ],
+        [
+          "0x420321a0",
+          "0x420321d8"
+        ],
+        [
+          "0x420321db",
+          "0x420321fa"
+        ],
+        [
+          "0x420321fc",
+          "0x42032257"
+        ],
+        [
+          "0x42032258",
+          "0x4203227b"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x52138",
+          "0x5215f"
+        ],
+        [
+          "0x52160",
+          "0x5219e"
+        ],
+        [
+          "0x521a0",
+          "0x521d8"
+        ],
+        [
+          "0x521db",
+          "0x521fa"
+        ],
+        [
+          "0x521fc",
+          "0x52257"
+        ],
+        [
+          "0x52258",
+          "0x5227b"
+        ]
+      ]
+    },
+    "0x4203227c": {
+      "name": "host_pause_iso",
+      "source": "periodic.c",
+      "body_bytes": 131,
+      "instruction_count": 48,
+      "sha256": "cd45ba1394bd8815c67984f0c695f806458265200c707ebee92632fe0df0a1b9",
+      "ranges": [
+        [
+          "0x4203227c",
+          "0x420322ff"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5227c",
+          "0x522ff"
+        ]
+      ]
+    },
+    "0x4203457c": {
+      "name": "host_set_frame_clock_blocked",
+      "source": "lifecycle.c",
+      "body_bytes": 78,
+      "instruction_count": 30,
+      "sha256": "d0c69c4bdf25802f9cbcdf1d6535d715213f7a4ca1cd2022ba4712e9c2fdc943",
+      "ranges": [
+        [
+          "0x4203457c",
+          "0x420345ca"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5457c",
+          "0x545ca"
+        ]
+      ]
+    },
+    "0x420345cc": {
+      "name": "host_set_sof_interrupt",
+      "source": "streams.c",
+      "body_bytes": 68,
+      "instruction_count": 25,
+      "sha256": "b88e5117162b767eb2593d587439d46cafa69eaf69c8501a551c665db6319a15",
+      "ranges": [
+        [
+          "0x420345cc",
+          "0x42034610"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x545cc",
+          "0x54610"
+        ]
+      ]
+    },
+    "0x42034b28": {
+      "name": "hid_fetch_report_descriptor",
+      "source": "hid.c",
+      "body_bytes": 127,
+      "instruction_count": 49,
+      "sha256": "a2fc1b13e3ee7771550b504d213c93d77612592dedc36ebd9a1bdeabdd1d8f25",
+      "ranges": [
+        [
+          "0x42034b28",
+          "0x42034ba3"
+        ],
+        [
+          "0x42034ba4",
+          "0x42034ba8"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x54b28",
+          "0x54ba3"
+        ],
+        [
+          "0x54ba4",
+          "0x54ba8"
+        ]
+      ]
+    },
+    "0x42034ea8": {
+      "name": "hid_max_input_report_size",
+      "source": "hid.c",
+      "body_bytes": 427,
+      "instruction_count": 164,
+      "sha256": "1c4bbce589348299d4a41e3ff8484594f4118f096b71a5b4a758f3fc1944e62a",
+      "ranges": [
+        [
+          "0x42034ea8",
+          "0x42034ff9"
+        ],
+        [
+          "0x42034ffa",
+          "0x42035054"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x54ea8",
+          "0x54ff9"
+        ],
+        [
+          "0x54ffa",
+          "0x55054"
+        ]
+      ]
+    },
+    "0x420355f8": {
+      "name": "pick_interrupt_endpoints",
+      "source": "hid.c",
+      "body_bytes": 160,
+      "instruction_count": 60,
+      "sha256": "edb551b95979857c9b5ab078414263cb8e7a67d31619d6df715cb667c3678f96",
+      "ranges": [
+        [
+          "0x420355f8",
+          "0x42035648"
+        ],
+        [
+          "0x4203564a",
+          "0x42035683"
+        ],
+        [
+          "0x42035684",
+          "0x42035693"
+        ],
+        [
+          "0x42035694",
+          "0x4203569c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x555f8",
+          "0x55648"
+        ],
+        [
+          "0x5564a",
+          "0x55683"
+        ],
+        [
+          "0x55684",
+          "0x55693"
+        ],
+        [
+          "0x55694",
+          "0x5569c"
+        ]
+      ]
+    },
+    "0x420362d0": {
+      "name": "select_enumeration_configuration",
+      "source": "enumeration.c",
+      "body_bytes": 72,
+      "instruction_count": 26,
+      "sha256": "bb6d9302bba4e37a70283f54a16896f40caa926c388c84c9b7da517a2168407e",
+      "ranges": [
+        [
+          "0x420362d0",
+          "0x42036318"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x562d0",
+          "0x56318"
+        ]
+      ]
+    },
+    "0x42036318": {
+      "name": "host_get_control_generation",
+      "source": "outbound.c",
+      "body_bytes": 30,
+      "instruction_count": 11,
+      "sha256": "15f70565c5976987c09f8d4528ad1ccfe8d34ab6fc92c6df329d615b86a21f25",
+      "ranges": [
+        [
+          "0x42036318",
+          "0x42036336"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x56318",
+          "0x56336"
+        ]
+      ]
+    },
+    "0x42036338": {
+      "name": "host_get_current_generation",
+      "source": "streams.c",
+      "body_bytes": 13,
+      "instruction_count": 5,
+      "sha256": "51549b766a8389379e0017b9f97f2059f459257d2d26b2c1927e7bd6d58032f5",
+      "ranges": [
+        [
+          "0x42036338",
+          "0x42036345"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x56338",
+          "0x56345"
+        ]
+      ]
+    },
+    "0x42036a14": {
+      "name": "hid_store_report_descriptor",
+      "source": "hid.c",
+      "body_bytes": 238,
+      "instruction_count": 88,
+      "sha256": "ed17e7975f22eb2a49d792ea7f6553bf85e1cc395ded32b3563584ace6f33737",
+      "ranges": [
+        [
+          "0x42036a14",
+          "0x42036a8b"
+        ],
+        [
+          "0x42036a8d",
+          "0x42036a98"
+        ],
+        [
+          "0x42036a99",
+          "0x42036ae3"
+        ],
+        [
+          "0x42036ae5",
+          "0x42036b07"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x56a14",
+          "0x56a8b"
+        ],
+        [
+          "0x56a8d",
+          "0x56a98"
+        ],
+        [
+          "0x56a99",
+          "0x56ae3"
+        ],
+        [
+          "0x56ae5",
+          "0x56b07"
+        ]
+      ]
+    },
+    "0x42039104": {
+      "name": "host_teardown_interfaces",
+      "source": "lifecycle.c",
+      "body_bytes": 557,
+      "instruction_count": 201,
+      "sha256": "a6e159306ed3b0a3ff3c7bc4d0b7e2d8064d402a86659e8a65304d7741b8580c",
+      "ranges": [
+        [
+          "0x42039104",
+          "0x42039120"
+        ],
+        [
+          "0x42039122",
+          "0x420392eb"
+        ],
+        [
+          "0x420392ec",
+          "0x42039334"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x59104",
+          "0x59120"
+        ],
+        [
+          "0x59122",
+          "0x592eb"
+        ],
+        [
+          "0x592ec",
+          "0x59334"
+        ]
+      ]
+    },
+    "0x42039b38": {
+      "name": "hid_initialize_endpoint",
+      "source": "streams.c",
+      "body_bytes": 98,
+      "instruction_count": 38,
+      "sha256": "b2bc7f075673bb8082e585424718a672685f2f83ed8c4a22c58ef67594318758",
+      "ranges": [
+        [
+          "0x42039b38",
+          "0x42039b53"
+        ],
+        [
+          "0x42039b54",
+          "0x42039b9b"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x59b38",
+          "0x59b53"
+        ],
+        [
+          "0x59b54",
+          "0x59b9b"
+        ]
+      ]
+    },
+    "0x4203c980": {
+      "name": "usb_host_event_callback",
+      "source": "lifecycle.c",
+      "body_bytes": 219,
+      "instruction_count": 77,
+      "sha256": "f8f1a071f80fb4f0965e06806c0246a4141fa5cf2c5dbd2b17fb91ee4d4aef32",
+      "ranges": [
+        [
+          "0x4203c980",
+          "0x4203c9ca"
+        ],
+        [
+          "0x4203c9cc",
+          "0x4203c9fb"
+        ],
+        [
+          "0x4203c9fd",
+          "0x4203ca5f"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5c980",
+          "0x5c9ca"
+        ],
+        [
+          "0x5c9cc",
+          "0x5c9fb"
+        ],
+        [
+          "0x5c9fd",
+          "0x5ca5f"
+        ]
+      ]
+    },
+    "0x4203ca60": {
+      "name": "host_forwarding_indicator",
+      "source": "lifecycle.c",
+      "body_bytes": 50,
+      "instruction_count": 18,
+      "sha256": "2b7cf58d5c8ffeb81f540c2b282f631c5275e1873b263eded052591ad3e6564a",
+      "ranges": [
+        [
+          "0x4203ca60",
+          "0x4203ca7f"
+        ],
+        [
+          "0x4203ca82",
+          "0x4203ca95"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5ca60",
+          "0x5ca7f"
+        ],
+        [
+          "0x5ca82",
+          "0x5ca95"
+        ]
+      ]
+    },
+    "0x4203d614": {
+      "name": "host_prepare_enumeration",
+      "source": "lifecycle.c",
+      "body_bytes": 104,
+      "instruction_count": 38,
+      "sha256": "baba5e5e022439f4cc5f72abdca08a11164b3f91be03aebd7428b1ea5afa7996",
+      "ranges": [
+        [
+          "0x4203d614",
+          "0x4203d67c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5d614",
+          "0x5d67c"
+        ]
+      ]
+    },
+    "0x4203d67c": {
+      "name": "hid_attach_interface",
+      "source": "hid.c",
+      "body_bytes": 546,
+      "instruction_count": 202,
+      "sha256": "44f1bfe4118c465a2a08e31d0f27f6f4df8eafade9476fbcc1ccb432f66d20f8",
+      "ranges": [
+        [
+          "0x4203d67c",
+          "0x4203d6da"
+        ],
+        [
+          "0x4203d6dc",
+          "0x4203d762"
+        ],
+        [
+          "0x4203d764",
+          "0x4203d795"
+        ],
+        [
+          "0x4203d796",
+          "0x4203d828"
+        ],
+        [
+          "0x4203d829",
+          "0x4203d88b"
+        ],
+        [
+          "0x4203d88c",
+          "0x4203d8a3"
+        ],
+        [
+          "0x4203d8a4",
+          "0x4203d8a6"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5d67c",
+          "0x5d6da"
+        ],
+        [
+          "0x5d6dc",
+          "0x5d762"
+        ],
+        [
+          "0x5d764",
+          "0x5d795"
+        ],
+        [
+          "0x5d796",
+          "0x5d828"
+        ],
+        [
+          "0x5d829",
+          "0x5d88b"
+        ],
+        [
+          "0x5d88c",
+          "0x5d8a3"
+        ],
+        [
+          "0x5d8a4",
+          "0x5d8a6"
+        ]
+      ]
+    },
+    "0x4203d8a8": {
+      "name": "host_report_enumeration_limit",
+      "source": "enumeration.c",
+      "body_bytes": 116,
+      "instruction_count": 43,
+      "sha256": "818f7a6f14e7ed65930fdbd1d509e7410440ed990568148237e177a7cb13e877",
+      "ranges": [
+        [
+          "0x4203d8a8",
+          "0x4203d8dc"
+        ],
+        [
+          "0x4203d8de",
+          "0x4203d91e"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5d8a8",
+          "0x5d8dc"
+        ],
+        [
+          "0x5d8de",
+          "0x5d91e"
+        ]
+      ]
+    },
+    "0x4203d920": {
+      "name": "host_enumeration_timer_restart",
+      "source": "enumeration.c",
+      "body_bytes": 67,
+      "instruction_count": 25,
+      "sha256": "731064dc7004e0268765d3fbc44d5990869051fc15ba65b5cce7a13b8bfd8870",
+      "ranges": [
+        [
+          "0x4203d920",
+          "0x4203d963"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5d920",
+          "0x5d963"
+        ]
+      ]
+    },
+    "0x4203d964": {
+      "name": "hid_on_class_removed",
+      "source": "hid.c",
+      "body_bytes": 8,
+      "instruction_count": 3,
+      "sha256": "1f12fba46c677afea8b1bc53d7bdb040ba762e87963d2b869f775e8e1120ae75",
+      "ranges": [
+        [
+          "0x4203d964",
+          "0x4203d96c"
+        ]
+      ],
+      "file_ranges": [
+        [
+          "0x5d964",
+          "0x5d96c"
+        ]
+      ]
+    }
+  }
+}

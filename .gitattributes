@@ -1,0 +1,10 @@
+# Keep inputs consistent across Windows, Linux and WSL.
+/firmware/** text eol=lf
+/tools/** text eol=lf
+/tests/** text eol=lf
+/CMakeLists.txt text eol=lf
+/Medius.code-workspace text eol=lf
+/*.cmd text eol=crlf
+/.gitignore text eol=lf
+/.gitattributes text eol=lf
+/README.md text eol=lf

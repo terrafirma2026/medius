@@ -1,0 +1,161 @@
+#include "registers.h"
+
+/* 0x403a6a14  link_report_try_consume */
+void fn_link_report_try_consume(void)
+{
+    frame_allocate(208);
+    r8 = r6;
+    r6 = (r2 >> 0) & 0xffu;
+    r2 = r8;
+    r8 = 156;
+    r8 = r8 + 16;
+    r7 = (r5 >> 0) & 0xffffu;
+    r5 = r8 + sp;
+    r8 = literal_40374428;  /* 0x3fcc68c8 */
+    memory_barrier();
+    r8 = *(volatile u32 *)r8;
+    memory_barrier();
+    *(volatile u32 *)r5 = r8;
+    r8 = literal_40374710;  /* 0x3fcc9a58 */
+    memory_barrier();
+    r8 = *(volatile u8 *)r8;
+    r8 = (r8 >> 0) & 0xffu;
+    if (r8 != 0) goto block_403a6a5c;
+block_403a6a44: ;
+    r2 = 0;
+block_403a6a46: ;
+    r8 = literal_40374428;  /* 0x3fcc68c8 */
+    memory_barrier();
+    r9 = *(volatile u32 *)r5;
+    memory_barrier();
+    r8 = *(volatile u32 *)r8;
+    if (r9 != r8) goto block_403a6a59;
+    goto block_403a6b83;
+block_403a6a59: ;
+    fn___stack_chk_fail();
+block_403a6a5c: ;
+    r10 = 0;
+    fn_usb_device_is_configured();
+    if (r10 == 0) goto block_403a6a44;
+    r8 = 4;
+    r8 = r2 & r8;
+    r11 = r8 >> 2;
+    r10 = r6;
+    *(volatile u32 *)(sp + 20) = r8;
+    fn_sub_40377b20();
+    r2 = r10;
+    if (r10 == 0) goto block_403a6a44;
+    r8 = *(volatile u32 *)(sp + 20);
+    if (r8 == 0) goto block_403a6a97;
+    if (r7 != 0) goto block_403a6a86;
+block_403a6a7e: ;
+    r10 = r6;
+    fn_sub_403a1840();
+    goto block_403a6a46;
+block_403a6a86: ;
+    r11 = *(volatile u8 *)r4;
+    r10 = r6;
+    r8 = literal_4037597c;  /* sub_4203dbf8 */
+    invoke(r8);
+    if (r10 != 0) goto block_403a6a7e;
+    goto block_403a6a46;
+block_403a6a97: ;
+    r8 = sp + 37;
+    *(volatile u32 *)(sp + 8) = r8;
+    r8 = sp + 38;
+    *(volatile u32 *)(sp + 4) = r8;
+    r8 = sp + 40;
+    r14 = r7;
+    *(volatile u32 *)sp = r8;
+    r15 = sp + 44;
+    r13 = r4;
+    r12 = 1;
+    r11 = r6;
+    r10 = 6;
+    r8 = literal_40375980;  /* sub_4203e864 */
+    invoke(r8);
+    r14 = r10;
+    if (r10 != 0) goto block_403a6a46;
+    r8 = literal_40374744;  /* 0x3fcb854c */
+    r9 = (r6 >> 0) & 0xfu;
+    memory_barrier();
+    r10 = *(volatile u16 *)r8;
+    r7 = *(volatile u32 *)(sp + 40);
+    r10 = (r10 >> 0) & 0xffffu;
+    r12 = *(volatile u16 *)(sp + 38);
+    r8 = *(volatile u8 *)(sp + 37);
+    if ((r10 & (1u << (r9 & 31u))) != 0) goto block_403a6adb;
+    goto block_403a6b6e;
+block_403a6adb: ;
+    r10 = 64;
+    r4 = unsigned_min(r12, r10);
+    r12 = r4;
+    r11 = r7;
+    r10 = sp + 108;
+    *(volatile u32 *)(sp + 20) = r8;
+    *(volatile u32 *)(sp + 24) = r9;
+    *(volatile u32 *)(sp + 28) = r14;
+    r8 = literal_40374574;  /* rom_memcpy */
+    invoke(r8);
+    fn_input_state_lock();
+    fn_sub_4037cd5c();
+    r13 = r3;
+    r12 = r4;
+    r11 = sp + 108;
+    r10 = r6;
+    fn_sub_40389e3c();
+    r8 = *(volatile u32 *)(sp + 20);
+    r9 = *(volatile u32 *)(sp + 24);
+    r14 = *(volatile u32 *)(sp + 28);
+    if (r10 != 2) goto block_403a6b58;
+    *(volatile u32 *)(sp + 8) = r14;
+    *(volatile u32 *)(sp + 4) = r4;
+    *(volatile u32 *)sp = r7;
+    r15 = 0;
+    r14 = r3;
+    r13 = r8;
+    r12 = 1;
+    r11 = r9;
+    r10 = 6;
+    fn_sub_4037ce4c();
+block_403a6b23: ;
+    fn_sub_4038a514();
+    r8 = literal_40375978;  /* sub_42044580 */
+    invoke(r8);
+    fn_esp_timer_get_time();
+    r12 = 24;
+    fn_sub_4037e3cc();
+    r6 = r10;
+    fn_sub_40379210();
+    if (r10 != 0) goto block_403a6b44;
+    r8 = literal_40375944;  /* 0x3fccac69 */
+    memory_barrier();
+    r10 = *(volatile u8 *)r8;
+block_403a6b44: ;
+    r6 = r10 | r6;
+    r6 = (r6 >> 0) & 0xffu;
+    fn_input_state_unlock();
+    if (r6 == 0) goto block_403a6a46;
+    fn_sub_4037a110();
+    goto block_403a6a46;
+block_403a6b58: ;
+    r15 = r8 | r8;
+    r14 = r3 | r3;
+    r13 = r7 | r7;
+    r12 = r4;
+    r11 = sp + 108;
+    r10 = r6;
+    fn_app_403a18c8_send_to_buffer();
+    goto block_403a6b23;
+block_403a6b6e: ;
+    *(volatile u32 *)sp = r8;
+    r15 = 0;
+    r14 = r3 | r3;
+    r13 = 0;
+    r11 = r7;
+    r10 = r6;
+    fn_app_403a18a4_send_in_place();
+    goto block_403a6a46;
+block_403a6b83: ;
+    return;
+}

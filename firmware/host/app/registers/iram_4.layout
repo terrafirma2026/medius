@@ -1,0 +1,5198 @@
+/* Host app, iram_4, 0x40374000..0x40395acf. */
+.section .source.iram_4,"ax",@progbits
+
+/* Native entry 0x40374000 | 15 bytes in recovered ranges
+ * SHA-256 53d68da35c568259ca6a855e79f467c1f9b962694ddc9e10682c6889926e0750 */
+.global _WindowOverflow4
+.type _WindowOverflow4,@function
+_WindowOverflow4:
+@xtensa _WindowOverflow4
+    .zero 49
+
+/* Native entry 0x40374040 | 15 bytes in recovered ranges
+ * SHA-256 100b10498fd552079b7cb30544a6848a585637835cbe7cf0cd92b21dc8d95195 */
+.global _WindowUnderflow4
+.type _WindowUnderflow4,@function
+_WindowUnderflow4:
+@xtensa _WindowUnderflow4
+    .zero 1
+
+/* Native entry 0x40374050 | 45 bytes in recovered ranges
+ * SHA-256 19aef14362bbe59351cfd39070702a3206ca8b3afe84080cf339f68560426237 */
+.global _xt_alloca_exc
+.type _xt_alloca_exc,@function
+_xt_alloca_exc:
+@xtensa _xt_alloca_exc
+    .zero 3
+
+/* Native entry 0x40374080 | 30 bytes in recovered ranges
+ * SHA-256 6e84a7c3dbdf1bb497f2d01659863009e770720decc9bd73d66fa01576a424e3 */
+.global _WindowOverflow8
+.type _WindowOverflow8,@function
+_WindowOverflow8:
+@xtensa _WindowOverflow8
+    .zero 34
+
+/* Native entry 0x403740c0 | 30 bytes in recovered ranges
+ * SHA-256 53270d96e97fe2723bc9d237a5b2489d236a75d30b63a4d69f2e5ea234bd8de6 */
+.global _WindowUnderflow8
+.type _WindowUnderflow8,@function
+_WindowUnderflow8:
+@xtensa _WindowUnderflow8
+    .zero 34
+
+/* Native entry 0x40374100 | 42 bytes in recovered ranges
+ * SHA-256 344f6e3567b5cbe32a7b0d9dae7f8c61fd14b2709485748f86f23cc4fef9f864 */
+.global _WindowOverflow12
+.type _WindowOverflow12,@function
+_WindowOverflow12:
+@xtensa _WindowOverflow12
+    .zero 22
+
+/* Native entry 0x40374140 | 42 bytes in recovered ranges
+ * SHA-256 4dfb444134c75d4e86c4926b681db3bedf8ce35a96cf058a6fdb4fc721864dcc */
+.global _WindowUnderflow12
+.type _WindowUnderflow12,@function
+_WindowUnderflow12:
+@xtensa _WindowUnderflow12
+    .zero 22
+
+/* Native entry 0x40374180 | 6 bytes in recovered ranges
+ * SHA-256 48b2017b64d9784ee2d14d9b6b18b001591927fdf38dcc7a883c45d6b9ed5cd3 */
+.global _Level2Vector
+.type _Level2Vector,@function
+_Level2Vector:
+@xtensa _Level2Vector
+    .zero 58
+
+/* Native entry 0x403741c0 | 6 bytes in recovered ranges
+ * SHA-256 a065b0144dc9e5c426d046a02b42866cac6916563ae9ce4d2f0268287bd68c47 */
+.global _Level3Vector
+.type _Level3Vector,@function
+_Level3Vector:
+@xtensa _Level3Vector
+    .zero 58
+
+/* Native entry 0x40374200 | 6 bytes in recovered ranges
+ * SHA-256 518bffa7be03c6527ed9ec1c4f84b74cfe6287104d7d800ab4d5ffdb1731fd6d */
+.global _Level4Vector
+.type _Level4Vector,@function
+_Level4Vector:
+@xtensa _Level4Vector
+    .zero 58
+
+/* Native entry 0x40374240 | 6 bytes in recovered ranges
+ * SHA-256 ca793a237f1cf833eccce3396f6750ebd3c424fcdc42a55dc826c5245fc8cc31 */
+.global _Level5Vector
+.type _Level5Vector,@function
+_Level5Vector:
+@xtensa _Level5Vector
+    .zero 58
+
+/* Native entry 0x40374280 | 6 bytes in recovered ranges
+ * SHA-256 dc02aea08ca6490633cdcb038b6255b530e4d5b1c9a1529b9a129a64d0af5518 */
+.global _DebugExceptionVector
+.type _DebugExceptionVector,@function
+_DebugExceptionVector:
+@xtensa _DebugExceptionVector
+    .zero 58
+
+/* Native entry 0x403742c0 | 6 bytes in recovered ranges
+ * SHA-256 412ab32ee4609946ed4b601141ee63aff08e11ee6151666c484eae57cdf0b35e */
+.global _NMIExceptionVector
+.type _NMIExceptionVector,@function
+_NMIExceptionVector:
+@xtensa _NMIExceptionVector
+    .zero 58
+
+/* Native entry 0x40374300 | 6 bytes in recovered ranges
+ * SHA-256 40409634b85c640586072b25e170629d2a92c1be9959fdf5c565d5e5bb3ddfb8 */
+.global _KernelExceptionVector
+.type _KernelExceptionVector,@function
+_KernelExceptionVector:
+@xtensa _KernelExceptionVector
+    .zero 58
+
+/* Native entry 0x40374340 | 6 bytes in recovered ranges
+ * SHA-256 321fb00c88a638423a9392a04e510740e4871049aecd090c66c8bb59b73edaa3 */
+.global _UserExceptionVector
+.type _UserExceptionVector,@function
+_UserExceptionVector:
+@xtensa _UserExceptionVector
+    .zero 122
+
+/* Native entry 0x403743c0 | 11 bytes in recovered ranges
+ * SHA-256 eb89ce5d8906de9e18338e7118d39c45627cd48b82c7a8b901be6fb21cec9dec */
+.global _DoubleExceptionVector
+.type _DoubleExceptionVector,@function
+_DoubleExceptionVector:
+@xtensa _DoubleExceptionVector
+    .zero 50
+
+/* Native entry 0x40374400 | 3 bytes in recovered ranges
+ * SHA-256 3b3da6a4fb23369f5992a60290d5fdd9f5f3003e55d7f3599a76246ec2ffc2b7 */
+.global _invalid_pc_placeholder
+.type _invalid_pc_placeholder,@function
+_invalid_pc_placeholder:
+@xtensa _invalid_pc_placeholder
+    .zero 1
+.Lword_40374404:
+    .long flash_mmap_lock_freeze
+.Lword_40374408:
+    .long flash_mmap_lock_unfreeze
+.Lword_4037440c:
+    .long 0x3fcb30ee
+.Lword_40374410:
+    .long 0x3fcb30ef
+.Lword_40374414:
+    .long 0x3fca5b48
+.Lword_40374418:
+    .long spi_flash_op_block_func
+.Lword_4037441c:
+    .long spi_flash_op_lock
+.Lword_40374420:
+    .long esp_ipc_call_nonblocking
+.Lword_40374424:
+    .long spi_flash_op_unlock
+.Lword_40374428:
+    .long 0x3fcb3174
+.Lword_4037442c:
+    .long 0x0000ffff
+.Lword_40374430:
+    .long 0x3fceffe4
+.Lword_40374434:
+    .long 0x00010000
+.global pool_40374438
+pool_40374438:
+.Lword_40374438:
+    .long 0x3fcb3110
+.Lword_4037443c:
+    .long rom_esp_rom_opiflash_pin_config
+.Lword_40374440:
+    .long 0x00006003
+.Lword_40374444:
+    .long 0x3fca688c
+.Lword_40374448:
+    .long 0x3fcb3124
+.Lword_4037444c:
+    .long 0x3fcb3128
+.Lword_40374450:
+    .long 0x3fcb311c
+.Lword_40374454:
+    .long 0x3fcb3140
+.Lword_40374458:
+    .long 0x3fcb3138
+.Lword_4037445c:
+    .long 0x3fcb3130
+.Lword_40374460:
+    .long 0x3fcb3148
+.Lword_40374464:
+    .long esp_ipc_isr_init
+.Lword_40374468:
+    .long 0x3fcb317c
+.Lword_4037446c:
+    .long _WindowOverflow4
+.Lword_40374470:
+    .long 0x600ce0d8
+.Lword_40374474:
+    .long 0x600ce0dc
+.Lword_40374478:
+    .long 0x3fcb3188
+.Lword_4037447c:
+    .long 0x3fcb3184
+.Lword_40374480:
+    .long 0x3fcb3180
+.Lword_40374484:
+    .long 0x3c046300
+.Lword_40374488:
+    .long rom_ets_set_appcpu_boot_addr
+.Lword_4037448c:
+    .long bootloader_init_mem
+.Lword_40374490:
+    .long rom_uart_tx_switch
+.Lword_40374494:
+    .long rom_intr_matrix_set
+.Lword_40374498:
+    .long esp_cache_err_int_init
+.global pool_4037449c
+pool_4037449c:
+.Lword_4037449c:
+    .long rom_ets_delay_us
+.Lword_403744a0:
+    .long 0x600c4064
+.Lword_403744a4:
+    .long 0x600c4004
+.Lword_403744a8:
+    .long 0x3fcd5ea0
+.Lword_403744ac:
+    .long 0x3fcb30d0
+.Lword_403744b0:
+    .long 0x50000000
+.Lword_403744b4:
+    .long 0x50000000
+.Lword_403744b8:
+    .long 0x3fcb3178
+.Lword_403744bc:
+    .long 0x00004000
+.Lword_403744c0:
+    .long 0x00008000
+.Lword_403744c4:
+    .long 0x42000020
+.Lword_403744c8:
+    .long 0x4204f777
+.Lword_403744cc:
+    .long rom_rtc_get_reset_reason
+.Lword_403744d0:
+    .long rom_memset
+.Lword_403744d4:
+    .long rom_rom_config_instruction_cache_mode
+.Lword_403744d8:
+    .long rom_rom_config_data_cache_mode
+.Lword_403744dc:
+    .long rom_Cache_Resume_DCache
+.Lword_403744e0:
+    .long rom_Cache_Set_IDROM_MMU_Size
+.Lword_403744e4:
+    .long startup_init_early_clock
+.Lword_403744e8:
+    .long startup_init_external_memory
+.Lword_403744ec:
+    .long startup_init_hardware
+.global pool_403744f0
+pool_403744f0:
+.Lword_403744f0:
+    .long 0x3fcb318c
+.Lword_403744f4:
+    .long 0xfdffffff
+.Lword_403744f8:
+    .long 0x3fcb31c0
+.Lword_403744fc:
+    .long 0x00040025
+.Lword_40374500:
+    .long 0x40375d04
+.Lword_40374504:
+    .long 0x3fca5b8c
+.Lword_40374508:
+    .long 0x3fcb31ad
+.Lword_4037450c:
+    .long do_system_init_fn
+.Lword_40374510:
+    .long esp_startup_start_app_other_cores
+.Lword_40374514:
+    .long 0x3fcb31c4
+.Lword_40374518:
+    .long rom_wdt_hal_write_protect_disable
+.Lword_4037451c:
+    .long rom_wdt_hal_config_stage
+.Lword_40374520:
+    .long rom_wdt_hal_feed
+.Lword_40374524:
+    .long rom_wdt_hal_write_protect_enable
+.Lword_40374528:
+    .long esp_cache_err_acs_save_and_clr
+.Lword_4037452c:
+    .long panic_handler
+.Lword_40374530:
+    .long 0x3fca5ba0
+.Lword_40374534:
+    .long 0x10000000
+.Lword_40374538:
+    .long 0x600c003c
+.Lword_4037453c:
+    .long 0x600c0038
+.Lword_40374540:
+    .long 0x3fcb3198
+.Lword_40374544:
+    .long 0x3fcb3194
+.Lword_40374548:
+    .long 0x3fcb3190
+.Lword_4037454c:
+    .long 0x3fca5b88
+.Lword_40374550:
+    .long 0xc0377ff0
+.Lword_40374554:
+    .long 0x00077fe0
+.Lword_40374558:
+    .long 0x9ff02000
+.Lword_4037455c:
+    .long 0x00001fff
+.Lword_40374560:
+    .long 0x40000000
+.Lword_40374564:
+    .long 0x3c040fe8
+.Lword_40374568:
+    .long 0x3c040b48
+.Lword_4037456c:
+    .long 0x3c040ff8
+.Lword_40374570:
+    .long 0x3c040ffc
+.Lword_40374574:
+    .long 0x3c041010
+.Lword_40374578:
+    .long 0x3c041020
+.Lword_4037457c:
+    .long 0x3c041030
+.Lword_40374580:
+    .long rom_memcpy
+.Lword_40374584:
+    .long panic_print_str
+.Lword_40374588:
+    .long rom_ets_printf
+.Lword_4037458c:
+    .long panic_print_hex
+.global pool_40374590
+pool_40374590:
+.Lword_40374590:
+    .long 0x60007000
+.Lword_40374594:
+    .long 0x3fcb3370
+.Lword_40374598:
+    .long 0x3c046498
+.Lword_4037459c:
+    .long 0x3fca5bc4
+.Lword_403745a0:
+    .long 0x00001800
+.Lword_403745a4:
+    .long 0x00001400
+.Lword_403745a8:
+    .long 0x00001000
+.Lword_403745ac:
+    .long 0x3c04647c
+.Lword_403745b0:
+    .long 0x3c04644c
+.Lword_403745b4:
+    .long 0x3c046460
+.Lword_403745b8:
+    .long 0x3c046438
+.Lword_403745bc:
+    .long 0xbfc88000
+.Lword_403745c0:
+    .long 0x00067fff
+.Lword_403745c4:
+    .long 0x3fcb3374
+.Lword_403745c8:
+    .long 0x01ffffff
+.Lword_403745cc:
+    .long 0x02000000
+.Lword_403745d0:
+    .long 0x000f4240
+.Lword_403745d4:
+    .long rom_ets_get_cpu_frequency
+.Lword_403745d8:
+    .long 0x04c4b400
+.Lword_403745dc:
+    .long 0x3fcb3378
+.Lword_403745e0:
+    .long 0x6003507c
+.Lword_403745e4:
+    .long 0x6000800c
+.global pool_403745e8
+pool_403745e8:
+.Lword_403745e8:
+    .long 0x80000000
+.Lword_403745ec:
+    .long 0x60008010
+.Lword_403745f0:
+    .long 0x60008014
+.Lword_403745f4:
+    .long 0x3fca5bd4
+.Lword_403745f8:
+    .long 0x3fcb3388
+.Lword_403745fc:
+    .long 0x3fcb337c
+.Lword_40374600:
+    .long 0x3fcb3380
+.Lword_40374604:
+    .long 0x60008048
+.Lword_40374608:
+    .long 0x3fca6a24
+.Lword_4037460c:
+    .long 0x3fca6a2c
+.Lword_40374610:
+    .long 0x6000804c
+.Lword_40374614:
+    .long 0x3fca6a30
+.Lword_40374618:
+    .long 0x60008000
+.Lword_4037461c:
+    .long 0x3fca6a34
+.Lword_40374620:
+    .long 0x3fca6a38
+.Lword_40374624:
+    .long 0x001e0008
+.Lword_40374628:
+    .long 0xfff9ffff
+.Lword_4037462c:
+    .long 0xfff7ffff
+.Lword_40374630:
+    .long 0x3fcb33c8
+.Lword_40374634:
+    .long 0x3fca5bc0
+.Lword_40374638:
+    .long 0x3fca6a68
+.Lword_4037463c:
+    .long 0x3fca6a3c
+.Lword_40374640:
+    .long 0x600c0020
+.Lword_40374644:
+    .long 0x600c0018
+.Lword_40374648:
+    .long 0x600c0024
+.Lword_4037464c:
+    .long 0x600c001c
+.Lword_40374650:
+    .long rom_uart_tx_wait_idle
+.Lword_40374654:
+    .long rom_software_reset
+.Lword_40374658:
+    .long 0x600080c0
+.Lword_4037465c:
+    .long 0x3fcb2a28
+.Lword_40374660:
+    .long 0x3fcb2a30
+.Lword_40374664:
+    .long 0x600c0060
+.Lword_40374668:
+    .long 0x600c0010
+.global pool_4037466c
+pool_4037466c:
+.Lword_4037466c:
+    .long 0x3fcb33d0
+.Lword_40374670:
+    .long 0xfffff3ff
+.Lword_40374674:
+    .long 0x3fca5bf0
+.Lword_40374678:
+    .long 0x3fca5bf4
+.Lword_4037467c:
+    .long 0x600081fc
+.Lword_40374680:
+    .long 0xfff81fff
+.Lword_40374684:
+    .long 0x0000e000
+.Lword_40374688:
+    .long rom_ets_update_cpu_frequency
+.Lword_4037468c:
+    .long 0x3fca5cd8
+.Lword_40374690:
+    .long 0xbb10c433
+.Lword_40374694:
+    .long 0x3fcb3728
+.Lword_40374698:
+    .long 0x3fcb36d4
+.Lword_4037469c:
+    .long 0x3fcb3980
+.Lword_403746a0:
+    .long 0x3fcb3988
+.Lword_403746a4:
+    .long 0x3fcb3994
+.Lword_403746a8:
+    .long 0x3fca5e90
+.Lword_403746ac:
+    .long 0x3fca5e80
+.global pool_403746b0
+pool_403746b0:
+.Lword_403746b0:
+    .long 0x3fcb49ac
+.Lword_403746b4:
+    .long 0x3fcb49a8
+.global pool_403746b8
+pool_403746b8:
+.Lword_403746b8:
+    .long 0x3fcb49a0
+.global pool_403746bc
+pool_403746bc:
+.Lword_403746bc:
+    .long 0x3fcbb8ea
+.global pool_403746c0
+pool_403746c0:
+.Lword_403746c0:
+    .long 0x3fcb49b3
+.global pool_403746c4
+pool_403746c4:
+.Lword_403746c4:
+    .long 0x3fcb49a2
+.Lword_403746c8:
+    .long 0x3fcabf94
+.Lword_403746cc:
+    .long sub_4038e0d0
+.global pool_403746d0
+pool_403746d0:
+.Lword_403746d0:
+    .long 0x60080400
+.Lword_403746d4:
+    .long 0x3fcbd370
+.Lword_403746d8:
+    .long 0x3fca60d8
+.Lword_403746dc:
+    .long sub_4038e450
+.Lword_403746e0:
+    .long 0x3fcbca8b
+.Lword_403746e4:
+    .long 0x3fcbc1be
+.Lword_403746e8:
+    .long 0x3fca60c4
+.Lword_403746ec:
+    .long 0x3fcabcfc
+.Lword_403746f0:
+    .long 0x3fcabd00
+.Lword_403746f4:
+    .long 0x3fcbc1b8
+.global pool_403746f8
+pool_403746f8:
+.Lword_403746f8:
+    .long 0x3fcbc1e4
+.Lword_403746fc:
+    .long 0x3fcabf4c
+.Lword_40374700:
+    .long 0x3fcabf52
+.Lword_40374704:
+    .long 0x3fcabd40
+.global pool_40374708
+pool_40374708:
+.Lword_40374708:
+    .long 0x3fcbdf28
+.Lword_4037470c:
+    .long 0x3fcbe1a8
+.Lword_40374710:
+    .long 0x3fca60e0
+.Lword_40374714:
+    .long 0x38e38e39
+.Lword_40374718:
+    .long 0x3fcbe4a9
+.Lword_4037471c:
+    .long 0x3fcc07f0
+.Lword_40374720:
+    .long 0x3fcc07ec
+.Lword_40374724:
+    .long 0x3fcc07e8
+.Lword_40374728:
+    .long 0x3fca60e8
+.Lword_4037472c:
+    .long 0x3fcaca14
+.Lword_40374730:
+    .long 0x3fcacbac
+.Lword_40374734:
+    .long 0x3fca60f4
+.Lword_40374738:
+    .long 0x3fcc2ad0
+.Lword_4037473c:
+    .long 0x3fcc0aac
+.Lword_40374740:
+    .long 0x3fcaea00
+.Lword_40374744:
+    .long 0x3fcc0a98
+.Lword_40374748:
+    .long 0x3fcc0a94
+.Lword_4037474c:
+    .long 0x3fcc0a90
+.Lword_40374750:
+    .long 0x3fcc0a9c
+.Lword_40374754:
+    .long dwc2_host_close_periodic
+.Lword_40374758:
+    .long 0x3fcace00
+.Lword_4037475c:
+    .long 0x3fcacc40
+.Lword_40374760:
+    .long 0x3fcc0ab0
+.Lword_40374764:
+    .long 0x3fcc2ac0
+.Lword_40374768:
+    .long 0x3fcc2ac8
+.Lword_4037476c:
+    .long 0x3fcc0aa4
+.Lword_40374770:
+    .long 0xaaaaaaab
+.Lword_40374774:
+    .long 0x3fcc0a88
+.Lword_40374778:
+    .long 0x3fcacbfc
+.Lword_4037477c:
+    .long 0x3fcacc00
+.Lword_40374780:
+    .long 0x3fcc2b26
+.Lword_40374784:
+    .long sub_40378134
+.Lword_40374788:
+    .long 0x3fcc2ad8
+.Lword_4037478c:
+    .long 0x3fcc2ad4
+.Lword_40374790:
+    .long 0x3fcc2b6c
+.Lword_40374794:
+    .long 0x3fcc1fb0
+.Lword_40374798:
+    .long sub_4202cfe4
+.Lword_4037479c:
+    .long sub_4202d764
+.Lword_403747a0:
+    .long sub_4202d1e0
+.Lword_403747a4:
+    .long sub_4202d630
+.Lword_403747a8:
+    .long sub_4202d080
+.Lword_403747ac:
+    .long 0x3fcc0aa8
+.Lword_403747b0:
+    .long 0x3fcc0a84
+.Lword_403747b4:
+    .long sub_4202dbd8
+.Lword_403747b8:
+    .long 0x3fcc3744
+.Lword_403747bc:
+    .long 0x3fcc37d8
+.Lword_403747c0:
+    .long 0x3fcc37cc
+.Lword_403747c4:
+    .long 0x3fcaea38
+.Lword_403747c8:
+    .long 0x3fcc37bc
+.Lword_403747cc:
+    .long 0x3fcc37ac
+.Lword_403747d0:
+    .long 0x3fcc37a4
+.Lword_403747d4:
+    .long 0x3fcc37a8
+.Lword_403747d8:
+    .long 0x3fcc37ba
+.Lword_403747dc:
+    .long gptimer_get_raw_count
+.Lword_403747e0:
+    .long gptimer_set_alarm_action
+.Lword_403747e4:
+    .long 0x3fcc3741
+.Lword_403747e8:
+    .long 0x3fcafb20
+.Lword_403747ec:
+    .long 0x3fcaf720
+.Lword_403747f0:
+    .long 0x3fcc37ce
+.Lword_403747f4:
+    .long 0x3fcc37d4
+.Lword_403747f8:
+    .long 0x3fcc3788
+.Lword_403747fc:
+    .long 0x3fcc37dc
+.Lword_40374800:
+    .long 0x3fca6130
+.Lword_40374804:
+    .long 0x3fcc37c4
+.Lword_40374808:
+    .long 0x3fcc37c0
+.Lword_4037480c:
+    .long 0x3fcc37d0
+.Lword_40374810:
+    .long 0x3fcc3774
+.Lword_40374814:
+    .long 0x3fcc378a
+.Lword_40374818:
+    .long 0x3fcc37a0
+.Lword_4037481c:
+    .long 0x3fcc3789
+.Lword_40374820:
+    .long 0x3fcc377c
+.Lword_40374824:
+    .long 0x3fcc3778
+.Lword_40374828:
+    .long 0x3fcc378c
+.Lword_4037482c:
+    .long 0x3fcc378b
+.Lword_40374830:
+    .long 0x3fcaeb38
+.Lword_40374834:
+    .long 0x3fcc37e0
+.Lword_40374838:
+    .long 0x3fcaf760
+.Lword_4037483c:
+    .long 0x3fcc37ca
+.Lword_40374840:
+    .long 0x3fcc37bb
+.Lword_40374844:
+    .long 0x3fcc37c8
+.Lword_40374848:
+    .long 0x3fcc37dd
+.Lword_4037484c:
+    .long 0x3fcaf540
+.Lword_40374850:
+    .long 0x3fcaf500
+.Lword_40374854:
+    .long 0x3fcaf4c0
+.Lword_40374858:
+    .long 0x3fcaeb40
+.Lword_4037485c:
+    .long 0x3fcc3798
+.Lword_40374860:
+    .long 0x3fcc3790
+.Lword_40374864:
+    .long 0x3fcaf708
+.Lword_40374868:
+    .long 0x3fcaf714
+.Lword_4037486c:
+    .long 0x3fcc3742
+.Lword_40374870:
+    .long 0x3fcc3a20
+.Lword_40374874:
+    .long 0x3fcc43fc
+.Lword_40374878:
+    .long 0x3fcc7ad0
+.Lword_4037487c:
+    .long 0x3fcc42ca
+.Lword_40374880:
+    .long 0x3fcc4408
+.Lword_40374884:
+    .long 0x00001240
+.Lword_40374888:
+    .long 0x3fcc4404
+.Lword_4037488c:
+    .long 0x3fcc4402
+.Lword_40374890:
+    .long 0x3fcc4400
+.Lword_40374894:
+    .long 0x3fcc5650
+.global pool_40374898
+pool_40374898:
+.Lword_40374898:
+    .long 0x3fcc5648
+.Lword_4037489c:
+    .long 0x3fcc8d10
+.Lword_403748a0:
+    .long sub_42019b3c
+.Lword_403748a4:
+    .long 0x00007fff
+.Lword_403748a8:
+    .long 0xffff8000
+.Lword_403748ac:
+    .long 0x3fcc43d8
+.Lword_403748b0:
+    .long 0x3fcc3a6c
+.Lword_403748b4:
+    .long 0x3fcc3a70
+.Lword_403748b8:
+    .long 0x3fcc3a74
+.Lword_403748bc:
+    .long 0x88888889
+.Lword_403748c0:
+    .long 0x46fffe00
+.Lword_403748c4:
+    .long 0x40800000
+.Lword_403748c8:
+    .long 0xc7000000
+.Lword_403748cc:
+    .long 0xc0800000
+.Lword_403748d0:
+    .long 0x3e800000
+.Lword_403748d4:
+    .long 0x3f800000
+.Lword_403748d8:
+    .long 0x40400000
+.Lword_403748dc:
+    .long 0xc0400000
+.Lword_403748e0:
+    .long 0x3089705f
+.Lword_403748e4:
+    .long 0xbf800000
+.Lword_403748e8:
+    .long sqrtf
+.Lword_403748ec:
+    .long rom___divsf3
+.Lword_403748f0:
+    .long log1pf
+.Lword_403748f4:
+    .long 0x00000b5a
+.Lword_403748f8:
+    .long 0x00000808
+.Lword_403748fc:
+    .long 0x00000e0c
+.Lword_40374900:
+    .long 0x00000a0c
+.Lword_40374904:
+    .long 0x00000908
+.Lword_40374908:
+    .long 0x00000a88
+.Lword_4037490c:
+    .long 0x00000a40
+.Lword_40374910:
+    .long 0x00000b50
+.Lword_40374914:
+    .long 0x3f31f145
+.Lword_40374918:
+    .long sub_42018fd0
+.Lword_4037491c:
+    .long 0xffff8001
+.Lword_40374920:
+    .long 0x3fffffff
+.Lword_40374924:
+    .long rom___udivdi3
+.Lword_40374928:
+    .long rom___umoddi3
+.Lword_4037492c:
+    .long 0xfffc0000
+.Lword_40374930:
+    .long 0xff000000
+.Lword_40374934:
+    .long 0x00002c5d
+.Lword_40374938:
+    .long 0x00000c80
+.Lword_4037493c:
+    .long 0x3fca614c
+.Lword_40374940:
+    .long 0x3fcc9850
+.Lword_40374944:
+    .long 0x3fcc9870
+.Lword_40374948:
+    .long 0x3fcc97b0
+.Lword_4037494c:
+    .long 0x3fcc9800
+.Lword_40374950:
+    .long 0x3fcc93f0
+.Lword_40374954:
+    .long 0x3fcd2da0
+.Lword_40374958:
+    .long 0x3fccb8b8
+.Lword_4037495c:
+    .long 0x3fcc9030
+.Lword_40374960:
+    .long 0x3fcce2a0
+.Lword_40374964:
+    .long 0x3fccb4f8
+.global pool_40374968
+pool_40374968:
+.Lword_40374968:
+    .long 0x00020000
+.Lword_4037496c:
+    .long 0xfffe0000
+.Lword_40374970:
+    .long 0x000044c0
+.Lword_40374974:
+    .long 0xfffff380
+.Lword_40374978:
+    .long 0x000012c0
+.Lword_4037497c:
+    .long 0x00005e10
+.Lword_40374980:
+    .long 0x00030000
+.Lword_40374984:
+    .long 0xfffd0000
+.Lword_40374988:
+    .long 0x00400000
+.Lword_4037498c:
+    .long 0x3fcc8f90
+.Lword_40374990:
+    .long 0x3fcc8fe0
+.Lword_40374994:
+    .long 0x3fccbc80
+.Lword_40374998:
+    .long 0x3fccb310
+.Lword_4037499c:
+    .long 0x7fffffff
+.Lword_403749a0:
+    .long 0x00005dc0
+.Lword_403749a4:
+    .long 0xfe94f82a
+.Lword_403749a8:
+    .long 0x3c6ef372
+.Lword_403749ac:
+    .long 0x1ce4e5b9
+.Lword_403749b0:
+    .long 0xbf58476d
+.Lword_403749b4:
+    .long 0x133111eb
+.Lword_403749b8:
+    .long 0x94d049bb
+.Lword_403749bc:
+    .long 0x3fcc8da8
+.Lword_403749c0:
+    .long 0x3fccbcd0
+.Lword_403749c4:
+    .long 0x3fccb314
+.Lword_403749c8:
+    .long 0x000083e0
+.Lword_403749cc:
+    .long 0x3c046ed8
+.Lword_403749d0:
+    .long 0x3c046ed0
+.Lword_403749d4:
+    .long 0xba2e8ba3
+.Lword_403749d8:
+    .long 0x7f4a7c15
+.Lword_403749dc:
+    .long 0x9e3779b9
+.Lword_403749e0:
+    .long 0x3c046ed6
+.Lword_403749e4:
+    .long 0x3e4ccccd
+.Lword_403749e8:
+    .long 0x42340000
+.Lword_403749ec:
+    .long 0x40a00000
+.Lword_403749f0:
+    .long 0x40c00000
+.Lword_403749f4:
+    .long 0x40e00000
+.Lword_403749f8:
+    .long 0x41000000
+.Lword_403749fc:
+    .long 0x41100000
+.Lword_40374a00:
+    .long 0xffffbfff
+.Lword_40374a04:
+    .long 0x60010000
+.Lword_40374a08:
+    .long 0x00004002
+.Lword_40374a0c:
+    .long 0x3fca6164
+.Lword_40374a10:
+    .long 0x3fcd5bc8
+.Lword_40374a14:
+    .long 0x3fcd5bc4
+.Lword_40374a18:
+    .long 0x3fcafb28
+.Lword_40374a1c:
+    .long 0x3fcd5970
+.Lword_40374a20:
+    .long 0x3fcd5964
+.Lword_40374a24:
+    .long 0x3fcd5950
+.Lword_40374a28:
+    .long 0x3fcd5100
+.Lword_40374a2c:
+    .long 0x3fcd5954
+.Lword_40374a30:
+    .long 0x3fcd5940
+.Lword_40374a34:
+    .long 0x3fcd4e5c
+.Lword_40374a38:
+    .long 0x3fcd5980
+.global pool_40374a3c
+pool_40374a3c:
+.Lword_40374a3c:
+    .long 0xfffdffff
+.global pool_40374a40
+pool_40374a40:
+.Lword_40374a40:
+    .long 0x3fcd5bf4
+.Lword_40374a44:
+    .long 0x3fcd5bb1
+.Lword_40374a48:
+    .long 0x3fcd5bb4
+.Lword_40374a4c:
+    .long 0x0016e360
+.global pool_40374a50
+pool_40374a50:
+.Lword_40374a50:
+    .long 0x3fcd5bf0
+.Lword_40374a54:
+    .long 0x3fca6168
+.Lword_40374a58:
+    .long 0x3fcd5bbe
+.Lword_40374a5c:
+    .long 0x3fcd5bc0
+.Lword_40374a60:
+    .long 0x3fcd5bbc
+.Lword_40374a64:
+    .long 0x3fcd5110
+.Lword_40374a68:
+    .long 0x3fcd5112
+.Lword_40374a6c:
+    .long 0x3fcd5bb8
+.Lword_40374a70:
+    .long 0xcccccccd
+.Lword_40374a74:
+    .long 0xffffbffd
+.Lword_40374a78:
+    .long 0x3fcb2b04
+.Lword_40374a7c:
+    .long 0x3c0438e4
+.Lword_40374a80:
+    .long 0x3fcafc58
+.Lword_40374a84:
+    .long 0x3fcd5bd8
+.Lword_40374a88:
+    .long 0x3fcafc9c
+.Lword_40374a8c:
+    .long 0x3fca6170
+.Lword_40374a90:
+    .long 0x3fcd5bdc
+.Lword_40374a94:
+    .long 0x3fcd5bd0
+.Lword_40374a98:
+    .long 0x3fcafca0
+.Lword_40374a9c:
+    .long 0x3fcd5be8
+.Lword_40374aa0:
+    .long 0x3fcafbf0
+.Lword_40374aa4:
+    .long 0x3fcafbf5
+.global pool_40374aa8
+pool_40374aa8:
+.Lword_40374aa8:
+    .long 0x3fcd5bfc
+.global pool_40374aac
+pool_40374aac:
+.Lword_40374aac:
+    .long 0x3fcd5bf8
+.Lword_40374ab0:
+    .long 0x3fcd5be4
+.Lword_40374ab4:
+    .long rom_xthal_set_intclear
+.Lword_40374ab8:
+    .long 0x3fcafea0
+.Lword_40374abc:
+    .long 0x3fcafe9c
+.Lword_40374ac0:
+    .long 0x3fcd5bec
+.Lword_40374ac4:
+    .long 0x3fcafc7c
+.Lword_40374ac8:
+    .long 0x3fcafe58
+.Lword_40374acc:
+    .long 0x3fcd5be0
+.Lword_40374ad0:
+    .long 0x3fcafdd0
+.Lword_40374ad4:
+    .long 0x3fcafc5c
+.Lword_40374ad8:
+    .long 0x3fcafdd5
+.Lword_40374adc:
+    .long 0x3fcd5c0c
+.Lword_40374ae0:
+    .long 0x3fcd5c08
+.Lword_40374ae4:
+    .long 0x3fcd5c04
+.Lword_40374ae8:
+    .long 0x3fcd5c00
+.Lword_40374aec:
+    .long 0x00002000
+.Lword_40374af0:
+    .long 0x3fcb04a8
+.Lword_40374af4:
+    .long 0x3fcafea8
+.Lword_40374af8:
+    .long 0x3fcafe78
+.Lword_40374afc:
+    .long 0x3fcafe7c
+.Lword_40374b00:
+    .long 0x3fcafe36
+.Lword_40374b04:
+    .long 0x3fcafe38
+.Lword_40374b08:
+    .long 0x3fcafea4
+.Lword_40374b0c:
+    .long 0x3fcd5104
+.Lword_40374b10:
+    .long 0x3fcd4e12
+.Lword_40374b14:
+    .long 0x3fcd4e10
+.Lword_40374b18:
+    .long 0x3fcd50ec
+.Lword_40374b1c:
+    .long 0x3fca615c
+.Lword_40374b20:
+    .long 0x3fcd50f0
+.Lword_40374b24:
+    .long 0x3fcd50ed
+.Lword_40374b28:
+    .long 0x3fcd510c
+.Lword_40374b2c:
+    .long 0x3fcd5108
+.Lword_40374b30:
+    .long 0x3fcd5968
+.Lword_40374b34:
+    .long 0x3fcd596c
+.Lword_40374b38:
+    .long 0x3fcd593c
+.Lword_40374b3c:
+    .long 0x3fcb24a8
+.Lword_40374b40:
+    .long 0x3fcd5d3c
+.Lword_40374b44:
+    .long 0x3c044044
+.Lword_40374b48:
+    .long 0x00040024
+.Lword_40374b4c:
+    .long 0xc0000000
+.Lword_40374b50:
+    .long 0x3fca6398
+.Lword_40374b54:
+    .long _xt_user_exit
+.Lword_40374b58:
+    .long 0x3c051e90
+.Lword_40374b5c:
+    .long 0x3fca65a0
+.Lword_40374b60:
+    .long 0x3fca65c0
+.Lword_40374b64:
+    .long 0x3c051e70
+.Lword_40374b68:
+    .long 0x00040021
+.Lword_40374b6c:
+    .long 0x000637ff
+.Lword_40374b70:
+    .long 0x3fca6198
+.Lword_40374b74:
+    .long 0x4038136c
+.Lword_40374b78:
+    .long 0x00040022
+.Lword_40374b7c:
+    .long 0x00380000
+.Lword_40374b80:
+    .long 0x4038141c
+.Lword_40374b84:
+    .long 0x00040023
+.Lword_40374b88:
+    .long 0x28c08800
+.Lword_40374b8c:
+    .long 0x41ffffff
+.Lword_40374b90:
+    .long 0x43ffffff
+.Lword_40374b94:
+    .long 0x3bffffff
+.Lword_40374b98:
+    .long 0x3dffffff
+.Lword_40374b9c:
+    .long 0x3fcd5d58
+.Lword_40374ba0:
+    .long 0x60002000
+.Lword_40374ba4:
+    .long 0x00200000
+.Lword_40374ba8:
+    .long 0x70000000
+.Lword_40374bac:
+    .long 0xbfffffff
+.Lword_40374bb0:
+    .long 0xdfffffff
+.Lword_40374bb4:
+    .long 0xf7ffffff
+.Lword_40374bb8:
+    .long 0xefffffff
+.global pool_40374bbc
+pool_40374bbc:
+.Lword_40374bbc:
+    .long 0x00040000
+.Lword_40374bc0:
+    .long 0x60002058
+.Lword_40374bc4:
+    .long 0x60003000
+.Lword_40374bc8:
+    .long 0x600c0030
+.Lword_40374bcc:
+    .long 0x600c0034
+.Lword_40374bd0:
+    .long 0x3fca6608
+.Lword_40374bd4:
+    .long task_wdt_timeout_abort
+.Lword_40374bd8:
+    .long 0x3fcd5d90
+.Lword_40374bdc:
+    .long 0x3fcd5db8
+.Lword_40374be0:
+    .long 0x3fcd5db4
+.Lword_40374be4:
+    .long 0x3fca6620
+.Lword_40374be8:
+    .long 0x3fcb41f0
+.Lword_40374bec:
+    .long 0x3fcb3db4
+.Lword_40374bf0:
+    .long 0x20000000
+.Lword_40374bf4:
+    .long 0x3fca828c
+.global pool_40374bf8
+pool_40374bf8:
+.Lword_40374bf8:
+    .long 0xfffeffff
+.Lword_40374bfc:
+    .long 0x3fcb3db0
+.Lword_40374c00:
+    .long usbh_notify_hub
+.Lword_40374c04:
+    .long dwc2_calc_frame_interval
+.Lword_40374c08:
+    .long sub_4202690c
+.Lword_40374c0c:
+    .long dwc2_host_start_control
+.Lword_40374c10:
+    .long usb_osal_sem_give
+.Lword_40374c14:
+    .long dwc2_host_clock_gate
+.Lword_40374c18:
+    .long sub_4203cc18
+.Lword_40374c1c:
+    .long 0x00080000
+.Lword_40374c20:
+    .long 0x3fcb3e1a
+.Lword_40374c24:
+    .long 0x000c0000
+.Lword_40374c28:
+    .long 0x3fcb3dca
+.Lword_40374c2c:
+    .long 0x3fcb3dcc
+.Lword_40374c30:
+    .long usb_osal_sem_take
+.Lword_40374c34:
+    .long usbh_cancel_urb
+.Lword_40374c38:
+    .long 0x3fca60a0
+.Lword_40374c3c:
+    .long 0x3fcd5b9c
+.Lword_40374c40:
+    .long 0x3fcd531c
+.Lword_40374c44:
+    .long 0x3fcb2b0c
+.Lword_40374c48:
+    .long 0x3fcd50f8
+.Lword_40374c4c:
+    .long 0x3fcd4e78
+.Lword_40374c50:
+    .long 0x3fcd5bac
+.Lword_40374c54:
+    .long 0x3fcd5ba8
+.Lword_40374c58:
+    .long 0x3fcd4da8
+.Lword_40374c5c:
+    .long 0x3fcd4dad
+.Lword_40374c60:
+    .long 0x3fca5e98
+.Lword_40374c64:
+    .long 0x3fcb39a8
+.Lword_40374c68:
+    .long 0x3fcb39ac
+.Lword_40374c6c:
+    .long 0x00800000
+.Lword_40374c70:
+    .long 0x00100000
+.Lword_40374c74:
+    .long 0x0007ffff
+.Lword_40374c78:
+    .long 0xc00fffff
+.Lword_40374c7c:
+    .long 0xfff003ff
+.global pool_40374c80
+pool_40374c80:
+.Lword_40374c80:
+    .long 0x600c004c
+.global pool_40374c84
+pool_40374c84:
+.Lword_40374c84:
+    .long 0x600cc044
+.Lword_40374c88:
+    .long 0x600cc040
+.Lword_40374c8c:
+    .long 0x600cc048
+.Lword_40374c90:
+    .long 0x600cc000
+.Lword_40374c94:
+    .long 0x600cc04c
+.Lword_40374c98:
+    .long 0x600cc058
+.Lword_40374c9c:
+    .long 0x600cc050
+.global pool_40374ca0
+pool_40374ca0:
+.Lword_40374ca0:
+    .long 0x600cc054
+.global pool_40374ca4
+pool_40374ca4:
+.Lword_40374ca4:
+    .long 0xfffbffff
+.Lword_40374ca8:
+    .long 0xf83fffff
+.Lword_40374cac:
+    .long 0xffc1ffff
+.Lword_40374cb0:
+    .long 0xf0000000
+.Lword_40374cb4:
+    .long 0xffff3c9f
+.Lword_40374cb8:
+    .long 0xffffcfff
+.Lword_40374cbc:
+    .long 0x01000000
+.Lword_40374cc0:
+    .long 0xfe6fbd8f
+.Lword_40374cc4:
+    .long 0xffffdfff
+.Lword_40374cc8:
+    .long 0x00060000
+.Lword_40374ccc:
+    .long 0x5c000000
+.Lword_40374cd0:
+    .long 0xfffe01ff
+.Lword_40374cd4:
+    .long 0xffff03ff
+.Lword_40374cd8:
+    .long 0xfffff003
+.Lword_40374cdc:
+    .long 0x81ffffff
+.Lword_40374ce0:
+    .long 0x00000800
+.Lword_40374ce4:
+    .long 0xfffff7ff
+.global pool_40374ce8
+pool_40374ce8:
+.Lword_40374ce8:
+    .long 0x60023000
+.Lword_40374cec:
+    .long 0x03ffffff
+.Lword_40374cf0:
+    .long 0x84000000
+.Lword_40374cf4:
+    .long 0x02100000
+.Lword_40374cf8:
+    .long 0xfc0fffff
+.Lword_40374cfc:
+    .long 0x60008000
+.Lword_40374d00:
+    .long 0x600080bc
+.Lword_40374d04:
+    .long 0x3fcb33a4
+.Lword_40374d08:
+    .long 0x3c04131c
+.Lword_40374d0c:
+    .long 0x3fcb29ec
+.Lword_40374d10:
+    .long 0xbe000000
+.Lword_40374d14:
+    .long 0xbfc90000
+.Lword_40374d18:
+    .long 0x0006ffff
+.Lword_40374d1c:
+    .long 0x0005ffff
+.Lword_40374d20:
+    .long 0xc0378000
+.Lword_40374d24:
+    .long 0x00077fff
+.Lword_40374d28:
+    .long 0x600030ec
+.Lword_40374d2c:
+    .long 0x60003014
+.Lword_40374d30:
+    .long 0x60002014
+.Lword_40374d34:
+    .long 0x60003050
+.Lword_40374d38:
+    .long 0x600033fc
+.Lword_40374d3c:
+    .long 0x3fcb26e0
+.Lword_40374d40:
+    .long 0x00000c00
+.Lword_40374d44:
+    .long 0x3fca5bdc
+.Lword_40374d48:
+    .long 0x3fcb3394
+.Lword_40374d4c:
+    .long 0x3fca5c18
+.Lword_40374d50:
+    .long rom__regi2c_impl_read_mask
+.Lword_40374d54:
+    .long rom__regi2c_impl_write
+.Lword_40374d58:
+    .long rom__regi2c_impl_write_mask
+.Lword_40374d5c:
+    .long 0x600084c0
+.Lword_40374d60:
+    .long 0x600084c4
+.global pool_40374d64
+pool_40374d64:
+.Lword_40374d64:
+    .long 0x60008060
+.Lword_40374d68:
+    .long 0xff7fffff
+.Lword_40374d6c:
+    .long 0xfff1ffff
+.Lword_40374d70:
+    .long 0xffff1fff
+.Lword_40374d74:
+    .long 0x00006000
+.Lword_40374d78:
+    .long 0xffffe3ff
+.global pool_40374d7c
+pool_40374d7c:
+.Lword_40374d7c:
+    .long 0x60009040
+.global pool_40374d80
+pool_40374d80:
+.Lword_40374d80:
+    .long 0x600080d8
+.global pool_40374d84
+pool_40374d84:
+.Lword_40374d84:
+    .long 0xffff7fff
+.global pool_40374d88
+pool_40374d88:
+.Lword_40374d88:
+    .long 0x60008074
+.Lword_40374d8c:
+    .long 0x6000801c
+.Lword_40374d90:
+    .long 0xffffc03f
+.Lword_40374d94:
+    .long esp_sleep_sub_mode_dump_config
+.Lword_40374d98:
+    .long esp_sleep_sub_mode_config
+.Lword_40374d9c:
+    .long esp_sleep_sub_mode_force_disable
+.Lword_40374da0:
+    .long 0x00021340
+.Lword_40374da4:
+    .long 0x00010b07
+.Lword_40374da8:
+    .long 0x66666667
+.Lword_40374dac:
+    .long 0x3fca5bf8
+.Lword_40374db0:
+    .long 0x3fca5bfc
+.Lword_40374db4:
+    .long 0x3fcb33cc
+.Lword_40374db8:
+    .long 0x3fcb33d4
+.Lword_40374dbc:
+    .long 0x6000e040
+.Lword_40374dc0:
+    .long 0x60008090
+.Lword_40374dc4:
+    .long 0x60008088
+.Lword_40374dc8:
+    .long 0x6002609c
+.Lword_40374dcc:
+    .long 0x6001d054
+.Lword_40374dd0:
+    .long 0x6001ccd4
+.Lword_40374dd4:
+    .long 0x60006090
+.Lword_40374dd8:
+    .long 0x600050f0
+.Lword_40374ddc:
+    .long 0x600260b0
+.Lword_40374de0:
+    .long 0x00003ff8
+.Lword_40374de4:
+    .long 0xffffc007
+.Lword_40374de8:
+    .long 0x6001f068
+.Lword_40374dec:
+    .long 0x6001f080
+.Lword_40374df0:
+    .long 0x6001f000
+.Lword_40374df4:
+    .long 0xffff9fff
+.Lword_40374df8:
+    .long 0xffffefff
+.Lword_40374dfc:
+    .long 0x8000ffff
+.Lword_40374e00:
+    .long 0x6001f06c
+.Lword_40374e04:
+    .long 0x12000000
+.Lword_40374e08:
+    .long 0x600c0000
+.Lword_40374e0c:
+    .long 0x40387105
+.Lword_40374e10:
+    .long 0x3fcb2a6c
+.Lword_40374e14:
+    .long 0x3fcb2a88
+.Lword_40374e18:
+    .long rom_itoa
+.Lword_40374e1c:
+    .long rom_strcat
+.Lword_40374e20:
+    .long 0x3fcb2704
+.Lword_40374e24:
+    .long __assert_func
+.Lword_40374e28:
+    .long rom_bzero
+.Lword_40374e2c:
+    .long 0x3fca5ce0
+.Lword_40374e30:
+    .long 0x3fca65ec
+.Lword_40374e34:
+    .long 0x3fcb2720
+.Lword_40374e38:
+    .long 0x3fcb2b3c
+.Lword_40374e3c:
+    .long 0x3fcb2b44
+.Lword_40374e40:
+    .long 0x3fca65f4
+.Lword_40374e44:
+    .long 0x600c4130
+.Lword_40374e48:
+    .long rom_rom_Cache_Suspend_ICache
+.Lword_40374e4c:
+    .long rom_rom_Cache_Suspend_DCache
+.Lword_40374e50:
+    .long rom_rom_Cache_Freeze_ICache_Enable
+.Lword_40374e54:
+    .long rom_rom_Cache_Freeze_DCache_Enable
+.Lword_40374e58:
+    .long 0x60003018
+.Lword_40374e5c:
+    .long 0x50000000
+.Lword_40374e60:
+    .long 0x6000301c
+.Lword_40374e64:
+    .long 0x60003020
+.Lword_40374e68:
+    .long 0x600030e0
+.Lword_40374e6c:
+    .long rom_esp_rom_spi_set_op_mode
+.Lword_40374e70:
+    .long rom_esp_rom_spi_set_address_bit_len
+.Lword_40374e74:
+    .long 0x3fca5bb8
+.Lword_40374e78:
+    .long 0x400006b4
+.Lword_40374e7c:
+    .long 0x3fceffb9
+.Lword_40374e80:
+    .long 0x3fceffb8
+.Lword_40374e84:
+    .long rom_ets_install_uart_printf
+.Lword_40374e88:
+    .long 0x3fcb31d4
+.Lword_40374e8c:
+    .long 0x3fcb31ac
+.Lword_40374e90:
+    .long 0x3fcb31a8
+.Lword_40374e94:
+    .long 0x600080c8
+.Lword_40374e98:
+    .long 0x3fca69fc
+.Lword_40374e9c:
+    .long 0x3c046270
+.Lword_40374ea0:
+    .long 0x3c046278
+.Lword_40374ea4:
+    .long 0x60004154
+.Lword_40374ea8:
+    .long 0x60004158
+.Lword_40374eac:
+    .long 0x6000415c
+.Lword_40374eb0:
+    .long 0x60004160
+.Lword_40374eb4:
+    .long 0x60004164
+.Lword_40374eb8:
+    .long 0x60004168
+.Lword_40374ebc:
+    .long 0x600c0004
+.Lword_40374ec0:
+    .long rom_wdt_hal_init
+.Lword_40374ec4:
+    .long rom_wdt_hal_set_flashboot_en
+.Lword_40374ec8:
+    .long rom_wdt_hal_disable
+.Lword_40374ecc:
+    .long rom_software_reset_cpu
+.Lword_40374ed0:
+    .long rom_Cache_Disable_ICache
+.Lword_40374ed4:
+    .long rom_Cache_Disable_DCache
+.Lword_40374ed8:
+    .long 0x60026018
+.Lword_40374edc:
+    .long 0x00003faf
+.Lword_40374ee0:
+    .long 0x20120007
+.Lword_40374ee4:
+    .long 0x600c0044
+.Lword_40374ee8:
+    .long 0xb33fffff
+.Lword_40374eec:
+    .long 0x3fcb3688
+.Lword_40374ef0:
+    .long 0x3fcb33d8
+.global pool_40374ef4
+pool_40374ef4:
+.Lword_40374ef4:
+    .long 0x3fcb3408
+.Lword_40374ef8:
+    .long 0x3fcb3428
+.Lword_40374efc:
+    .long 0x3fcb3410
+.Lword_40374f00:
+    .long 0x3fcb3464
+.Lword_40374f04:
+    .long 0x3fcb3468
+.Lword_40374f08:
+    .long 0x3fcb33e8
+.Lword_40374f0c:
+    .long 0x3fca5cd0
+.Lword_40374f10:
+    .long 0x3fcb340c
+.Lword_40374f14:
+    .long 0x3fcb3494
+.Lword_40374f18:
+    .long 0x3fcb3480
+.Lword_40374f1c:
+    .long 0x3fcb346c
+.Lword_40374f20:
+    .long 0x3fcb343c
+.Lword_40374f24:
+    .long 0x3fcb3450
+.Lword_40374f28:
+    .long 0x3fcb3400
+.Lword_40374f2c:
+    .long 0x3fcb33ec
+.Lword_40374f30:
+    .long 0x3fcb3404
+.Lword_40374f34:
+    .long 0x3fcb3424
+.Lword_40374f38:
+    .long 0x3fcb3430
+.Lword_40374f3c:
+    .long esp_vApplicationIdleHook
+.Lword_40374f40:
+    .long rom__xtos_set_intlevel
+.Lword_40374f44:
+    .long 0x3fcb33f0
+.Lword_40374f48:
+    .long 0x3fcb33f4
+.Lword_40374f4c:
+    .long 0x3fcb33fc
+.Lword_40374f50:
+    .long 0xa5a5a5a5
+.Lword_40374f54:
+    .long 0x3fcb33e0
+.Lword_40374f58:
+    .long 0x454c4449
+.Lword_40374f5c:
+    .long prvIdleTask
+.Lword_40374f60:
+    .long 0x3c046830
+.Lword_40374f64:
+    .long 0x3fcb36b8
+.Lword_40374f68:
+    .long 0x3fcb3698
+.Lword_40374f6c:
+    .long 0x3c053524
+.Lword_40374f70:
+    .long 0x3c053514
+.Lword_40374f74:
+    .long 0x3c053524
+.Lword_40374f78:
+    .long 0x3c053524
+.Lword_40374f7c:
+    .long 0x00000004
+.Lword_40374f80:
+    .long 0x00050030
+.Lword_40374f84:
+    .long 0x3fcb36b0
+.Lword_40374f88:
+    .long 0x00006666
+.Lword_40374f8c:
+    .long 0x3fcb36a8
+.Lword_40374f90:
+    .long 0x3fcb36a0
+.Lword_40374f94:
+    .long 0x3c041f80
+.Lword_40374f98:
+    .long 0x3c041fa8
+.Lword_40374f9c:
+    .long 0x3c041fbc
+.Lword_40374fa0:
+    .long 0x3c041fc8
+.Lword_40374fa4:
+    .long 0x3fcb3690
+.Lword_40374fa8:
+    .long 0x3fca7680
+.Lword_40374fac:
+    .long 0x3fca8288
+.Lword_40374fb0:
+    .long 0x3fca8284
+.Lword_40374fb4:
+    .long 0xfffbfff0
+.Lword_40374fb8:
+    .long 0x3fca8280
+.Lword_40374fbc:
+    .long 0x00000804
+.Lword_40374fc0:
+    .long 0x00757fff
+.Lword_40374fc4:
+    .long 0xb0000000
+.Lword_40374fc8:
+    .long 0x3fcb36cc
+.Lword_40374fcc:
+    .long 0x3fcb36c0
+.Lword_40374fd0:
+    .long SysTickIsrHandler
+.Lword_40374fd4:
+    .long 0x3c046834
+.Lword_40374fd8:
+    .long esp_intr_alloc
+.global pool_40374fdc
+pool_40374fdc:
+.Lword_40374fdc:
+    .long 0x600c404c
+.global pool_40374fe0
+pool_40374fe0:
+.Lword_40374fe0:
+    .long 0x3fcb3258
+.global pool_40374fe4
+pool_40374fe4:
+.Lword_40374fe4:
+    .long 0x600c40a0
+.Lword_40374fe8:
+    .long rom_Cache_Enable_ICache
+.Lword_40374fec:
+    .long rom_Cache_Enable_DCache
+.Lword_40374ff0:
+    .long rom_Cache_Resume_ICache
+.Lword_40374ff4:
+    .long 0x600c4000
+.Lword_40374ff8:
+    .long 0x600c4060
+.Lword_40374ffc:
+    .long 0xbdffffff
+.Lword_40375000:
+    .long 0xc4000000
+.Lword_40375004:
+    .long 0xc3ffffff
+.Lword_40375008:
+    .long rom_Cache_Invalidate_Addr
+.Lword_4037500c:
+    .long rom_Cache_Freeze_ICache_Disable
+.Lword_40375010:
+    .long rom_Cache_Freeze_DCache_Disable
+.Lword_40375014:
+    .long rom_Cache_Get_ICache_Line_Size
+.Lword_40375018:
+    .long rom_Cache_Get_DCache_Line_Size
+.global pool_4037501c
+pool_4037501c:
+.Lword_4037501c:
+    .long 0x3fcb3254
+.Lword_40375020:
+    .long 0x18031400
+.Lword_40375024:
+    .long 0x600c5000
+.Lword_40375028:
+    .long 0x3c000000
+.Lword_4037502c:
+    .long 0x42000000
+.Lword_40375030:
+    .long 0x00000000
+.Lword_40375034:
+    .long 0x3fca5bbc
+.Lword_40375038:
+    .long esp_log_is_tag_loggable
+.Lword_4037503c:
+    .long 0x3fcb336c
+.Lword_40375040:
+    .long 0x3fcb325c
+.Lword_40375044:
+    .long esp_log_cache_get_level
+.Lword_40375048:
+    .long esp_log_linked_list_get_level
+.Lword_4037504c:
+    .long esp_log_cache_add
+.global pool_40375050
+pool_40375050:
+.Lword_40375050:
+    .long 0x3fcb3260
+.Lword_40375054:
+    .long 0x10624dd3
+.Lword_40375058:
+    .long 0x3fcc0aa0
+.Lword_4037505c:
+    .long 0x3fcc0a89
+.Lword_40375060:
+    .long 0x3fcc2f68
+.Lword_40375064:
+    .long 0x3fca60fc
+.Lword_40375068:
+    .long 0xe02e4851
+.Lword_4037506c:
+    .long 0x3fcc2ac0
+.Lword_40375070:
+    .long 0x0000c350
+.Lword_40375074:
+    .long rom___divdi3
+.Lword_40375078:
+    .long sub_4202da18
+.Lword_4037507c:
+    .long sub_4202db24
+.Lword_40375080:
+    .long sub_4202d470
+.Lword_40375084:
+    .long sub_4202d19c
+.Lword_40375088:
+    .long sub_4203d038
+.Lword_4037508c:
+    .long sub_4202dab8
+.Lword_40375090:
+    .long 0xffff8ad0
+.Lword_40375094:
+    .long 0xffff15a1
+.Lword_40375098:
+    .long 0x3fcbc1c8
+.Lword_4037509c:
+    .long 0x3fcbca94
+.Lword_403750a0:
+    .long 0x0016e35f
+.Lword_403750a4:
+    .long 0x3fcbc2bc
+.Lword_403750a8:
+    .long 0x3fcbc2b8
+.Lword_403750ac:
+    .long 0x3fcbc2b0
+.Lword_403750b0:
+    .long 0x3fcbc2ac
+.Lword_403750b4:
+    .long 0x3fcbc1e8
+.Lword_403750b8:
+    .long 0x3fcbcaac
+.Lword_403750bc:
+    .long 0x000f423f
+.Lword_403750c0:
+    .long 0x000186a0
+.Lword_403750c4:
+    .long 0x002dc6c0
+.Lword_403750c8:
+    .long 0x0007a120
+.Lword_403750cc:
+    .long 0x3fcbc1d8
+.Lword_403750d0:
+    .long 0x3fca60d6
+.Lword_403750d4:
+    .long 0x3fcbc1d0
+.global pool_403750d8
+pool_403750d8:
+.Lword_403750d8:
+    .long 0x3fcbc1e0
+.Lword_403750dc:
+    .long 0x3fcbcf70
+.Lword_403750e0:
+    .long 0x3fcbcabc
+.Lword_403750e4:
+    .long 0x3fcabf54
+.Lword_403750e8:
+    .long 0x3fcbcac0
+.Lword_403750ec:
+    .long 0x3fcbc160
+.Lword_403750f0:
+    .long 0x3fcbcab4
+.Lword_403750f4:
+    .long 0x0001869f
+.Lword_403750f8:
+    .long 0x3fcbd37e
+.Lword_403750fc:
+    .long host_recovery_gate
+.Lword_40375100:
+    .long 0x3fca60cc
+.Lword_40375104:
+    .long 0x3fca60d4
+.Lword_40375108:
+    .long 0x3fcbc1bc
+.Lword_4037510c:
+    .long 0x3fcbc1c4
+.Lword_40375110:
+    .long 0x3fcbc1c0
+.Lword_40375114:
+    .long 0x3fcb2a94
+.Lword_40375118:
+    .long 0x3fcb2a9c
+.Lword_4037511c:
+    .long 0x3fcb2acc
+.Lword_40375120:
+    .long ota_confirm_image
+.Lword_40375124:
+    .long host_reboot_to_run
+.Lword_40375128:
+    .long host_reboot_to_download
+.Lword_4037512c:
+    .long out_handle_short
+.Lword_40375130:
+    .long out_handle_extended
+.Lword_40375134:
+    .long out_handle_query
+.Lword_40375138:
+    .long ordered_endpoint_halt_request
+.Lword_4037513c:
+    .long ordered_interface_request
+.Lword_40375140:
+    .long ordered_configuration_request
+.Lword_40375144:
+    .long ordered_generation_marker
+.Lword_40375148:
+    .long ordered_power_request
+.Lword_4037514c:
+    .long ordered_remote_wakeup_request
+.Lword_40375150:
+    .long ordered_request_4d
+.Lword_40375154:
+    .long ordered_request_4e
+.Lword_40375158:
+    .long host_accept_status_54
+.Lword_4037515c:
+    .long ordered_request_50
+.Lword_40375160:
+    .long host_enqueue_transfer_31
+.Lword_40375164:
+    .long host_enqueue_transfer_33
+.Lword_40375168:
+    .long clone_publish_request
+.Lword_4037516c:
+    .long host_receive_status_52
+.Lword_40375170:
+    .long hid_set_poll_override
+.Lword_40375174:
+    .long host_set_exact_polling_state
+.Lword_40375178:
+    .long hid_set_exact_polling
+.Lword_4037517c:
+    .long hid_get_report_enqueue
+.Lword_40375180:
+    .long motion_configuration_receive
+.Lword_40375184:
+    .long motion_samples_receive
+.Lword_40375188:
+    .long motion_cancel_requeue
+.Lword_4037518c:
+    .long host_update_frame_controller
+.Lword_40375190:
+    .long hid_apply_poll_phases
+.Lword_40375194:
+    .long host_led_override_set
+.Lword_40375198:
+    .long host_update_link_dispatch
+.Lword_4037519c:
+    .long 0x3fca6110
+.Lword_403751a0:
+    .long 0x3fcc3200
+.Lword_403751a4:
+    .long 0x3fcc3440
+.Lword_403751a8:
+    .long 0x3fcc34d0
+.Lword_403751ac:
+    .long 0x3fcc3208
+.Lword_403751b0:
+    .long 0x3fcc31c0
+.Lword_403751b4:
+    .long 0x3fcc31c8
+.Lword_403751b8:
+    .long 0x3fca6108
+.Lword_403751bc:
+    .long 0xffffadf9
+.Lword_403751c0:
+    .long 0x00005207
+.Lword_403751c4:
+    .long rom___moddi3
+.Lword_403751c8:
+    .long 0x3fcc3420
+.Lword_403751cc:
+    .long 0x3fcc3430
+.Lword_403751d0:
+    .long 0x3fcc3410
+.Lword_403751d4:
+    .long 0x3fcc3380
+.Lword_403751d8:
+    .long 0x3fcc3240
+.Lword_403751dc:
+    .long rom_memmove
+.Lword_403751e0:
+    .long 0x80000001
+.Lword_403751e4:
+    .long 0x3fcc3230
+.Lword_403751e8:
+    .long 0x3fcc3210
+.Lword_403751ec:
+    .long 0x3fcc348c
+.Lword_403751f0:
+    .long 0x00020005
+.Lword_403751f4:
+    .long 0xbfff7fff
+.Lword_403751f8:
+    .long 0xefffdfff
+.Lword_403751fc:
+    .long 0x3fcc3444
+.Lword_40375200:
+    .long 0x00002710
+.Lword_40375204:
+    .long 0x00001387
+.Lword_40375208:
+    .long 0xffffec78
+.Lword_4037520c:
+    .long 0x3fcc31f8
+.Lword_40375210:
+    .long 0x00007ffe
+.Lword_40375214:
+    .long 0x3fcc31e4
+.Lword_40375218:
+    .long 0x3fcc3538
+.Lword_4037521c:
+    .long 0x3fcc2fb0
+.Lword_40375220:
+    .long sub_420324b4
+.Lword_40375224:
+    .long 0x3fcc31e9
+.Lword_40375228:
+    .long 0x3fcc31e8
+.Lword_4037522c:
+    .long 0x3fcc31d0
+.Lword_40375230:
+    .long 0x3fcc31f4
+.Lword_40375234:
+    .long 0x3fcc31e0
+.Lword_40375238:
+    .long 0x3fcc3250
+.Lword_4037523c:
+    .long 0x51eb851f
+.Lword_40375240:
+    .long 0xc28f5c29
+.Lword_40375244:
+    .long 0x8f5c28f5
+.Lword_40375248:
+    .long 0x3fcc31f5
+.Lword_4037524c:
+    .long 0x3fcc31cc
+.Lword_40375250:
+    .long 0x3fcc31f6
+.Lword_40375254:
+    .long 0x3fcc31f0
+.Lword_40375258:
+    .long 0x3fcc31ec
+.Lword_4037525c:
+    .long 0x3fcc31d8
+.Lword_40375260:
+    .long 0x00004e20
+.Lword_40375264:
+    .long 0x3fca6128
+.Lword_40375268:
+    .long 0x3fca6124
+.Lword_4037526c:
+    .long 0x3fcc353c
+.Lword_40375270:
+    .long 0x3fcc353d
+.Lword_40375274:
+    .long 0x00061a80
+.Lword_40375278:
+    .long 0x3fca611c
+.Lword_4037527c:
+    .long 0x3fcc3548
+.Lword_40375280:
+    .long 0x3fcc3550
+.Lword_40375284:
+    .long 0x00030d3f
+.Lword_40375288:
+    .long 0x0001869e
+.Lword_4037528c:
+    .long 0x0000c34f
+.Lword_40375290:
+    .long 0x3fca6118
+.Lword_40375294:
+    .long 0x3fcbb8f0
+.Lword_40375298:
+    .long 0x3fcbb8ec
+.Lword_4037529c:
+    .long 0x3fcb4548
+.Lword_403752a0:
+    .long 0x3fcb9814
+.Lword_403752a4:
+    .long 0x0006ddcf
+.Lword_403752a8:
+    .long 0x3fcb454f
+.Lword_403752ac:
+    .long 0x3fcb454e
+.Lword_403752b0:
+    .long log_watchdog_subscription
+.Lword_403752b4:
+    .long worker_watchdog_feed
+.Lword_403752b8:
+    .long app_42033674_query_motion_state
+.Lword_403752bc:
+    .long app_42032494_increment_frame_counter
+.Lword_403752c0:
+    .long 0x3fcb4960
+.Lword_403752c4:
+    .long 0x3fca60a8
+.Lword_403752c8:
+    .long 0x3fcb4950
+.Lword_403752cc:
+    .long 0x3fcb495c
+.Lword_403752d0:
+    .long 0x3fcb4958
+.global pool_403752d4
+pool_403752d4:
+.Lword_403752d4:
+    .long 0x3fcb4954
+.Lword_403752d8:
+    .long 0x3fcb938c
+.Lword_403752dc:
+    .long 0x3fcb9380
+.Lword_403752e0:
+    .long 0x3fcc42b0
+.Lword_403752e4:
+    .long 0x3fcc42b4
+.Lword_403752e8:
+    .long 0x3fcc42a8
+.Lword_403752ec:
+    .long 0x3fcc42ac
+.Lword_403752f0:
+    .long 0xe0000000
+.Lword_403752f4:
+    .long 0x3fcc4298
+.Lword_403752f8:
+    .long 0x3fcc4288
+.Lword_403752fc:
+    .long 0x3fca6140
+.Lword_40375300:
+    .long 0x3fcc3a24
+.Lword_40375304:
+    .long 0x3fcc3a28
+.Lword_40375308:
+    .long 0x3fcc4278
+.Lword_4037530c:
+    .long 0x3fcc4274
+.Lword_40375310:
+    .long 0x3fcc42d0
+.Lword_40375314:
+    .long 0x3fcc3a2c
+.Lword_40375318:
+    .long 0x3fcc42ce
+.Lword_4037531c:
+    .long 0x3fcc42cd
+.Lword_40375320:
+    .long 0x3fcc42c9
+.Lword_40375324:
+    .long 0x3fcc42bc
+.Lword_40375328:
+    .long 0x3fcc3a78
+.Lword_4037532c:
+    .long 0x3fcc42b8
+.Lword_40375330:
+    .long 0x3fcb30e4
+.Lword_40375334:
+    .long 0x3fca5b20
+.Lword_40375338:
+    .long 0x3fca68a0
+.Lword_4037533c:
+    .long 0x3c045f6c
+.Lword_40375340:
+    .long 0x00006006
+.Lword_40375344:
+    .long 0x00006005
+.Lword_40375348:
+    .long 0x3c046108
+.Lword_4037534c:
+    .long 0x3c045f8c
+.Lword_40375350:
+    .long 0x3c046130
+.Lword_40375354:
+    .long 0x3c0461bc
+.Lword_40375358:
+    .long 0x3c0461a0
+.Lword_4037535c:
+    .long esp_flash_read_chip_id
+.Lword_40375360:
+    .long spi_flash_mmap
+.Lword_40375364:
+    .long spi_flash_munmap
+.Lword_40375368:
+    .long 0x3fca6870
+.Lword_4037536c:
+    .long 0x3fca6830
+.Lword_40375370:
+    .long 0x3fca67f4
+.Lword_40375374:
+    .long 0x3fca67d0
+.Lword_40375378:
+    .long 0x3fca67b4
+.Lword_4037537c:
+    .long 0x3fcb30ed
+.global pool_40375380
+pool_40375380:
+.Lword_40375380:
+    .long 0x3fcb30ec
+.Lword_40375384:
+    .long 0x00ffffff
+.Lword_40375388:
+    .long 0x3fcb2738
+.Lword_4037538c:
+    .long 0x3fcb2920
+.Lword_40375390:
+    .long 0x3fca6754
+.Lword_40375394:
+    .long 0x3fcb2740
+.Lword_40375398:
+    .long spi_flash_hal_init
+.Lword_4037539c:
+    .long 0x00684000
+.Lword_403753a0:
+    .long 0x007a7535
+.Lword_403753a4:
+    .long 0x0000df00
+.Lword_403753a8:
+    .long spi_flash_common_read_status_16b_rdsr_rdsr2
+.Lword_403753ac:
+    .long spi_flash_common_write_status_16b_wrsr
+.Lword_403753b0:
+    .long spi_flash_common_read_status_8b_rdsr2
+.Lword_403753b4:
+    .long spi_flash_common_write_status_8b_wrsr2
+.Lword_403753b8:
+    .long 0x3fca673c
+.Lword_403753bc:
+    .long 0x3fca6740
+.Lword_403753c0:
+    .long 0x00001801
+.Lword_403753c4:
+    .long 0x3fcb2dbc
+.Lword_403753c8:
+    .long 0x3fcb289c
+.Lword_403753cc:
+    .long 0x3fcb28d8
+.Lword_403753d0:
+    .long 0x3fca6724
+.Lword_403753d4:
+    .long 0xffffcf00
+.Lword_403753d8:
+    .long 0x009d4000
+.global pool_403753dc
+pool_403753dc:
+.Lword_403753dc:
+    .long spi_flash_common_read_status_8b_rdsr
+.global pool_403753e0
+pool_403753e0:
+.Lword_403753e0:
+    .long spi_flash_common_write_status_8b_wrsr
+.Lword_403753e4:
+    .long 0x0000fb04
+.Lword_403753e8:
+    .long 0x0000f906
+.Lword_403753ec:
+    .long 0xffff9f60
+.Lword_403753f0:
+    .long 0xffffde21
+.Lword_403753f4:
+    .long 0x000023dc
+.Lword_403753f8:
+    .long 0x000013ec
+.Lword_403753fc:
+    .long 0x000011ee
+.Lword_40375400:
+    .long 0xffffed12
+.Lword_40375404:
+    .long 0x3fcb2f50
+.Lword_40375408:
+    .long 0x3fcb2920
+.Lword_4037540c:
+    .long 0x0000609f
+.Lword_40375410:
+    .long 0xffff8e71
+.Lword_40375414:
+    .long 0x00cd6000
+.Lword_40375418:
+    .long 0x3fcb3060
+.Lword_4037541c:
+    .long 0x3fcb289c
+.Lword_40375420:
+    .long 0x3fcb293c
+.Lword_40375424:
+    .long 0x3fcb2948
+.Lword_40375428:
+    .long rom_esp_rom_spi_set_dtr_swap_mode
+.Lword_4037542c:
+    .long 0x3fcb3068
+.Lword_40375430:
+    .long 0x60009078
+.Lword_40375434:
+    .long 0x3fcefff4
+.Lword_40375438:
+    .long rom_esp_rom_opiflash_legacy_driver_init
+.Lword_4037543c:
+    .long rom_esp_rom_spiflash_wait_idle
+.Lword_40375440:
+    .long rom_esp_rom_opiflash_exec_cmd
+.Lword_40375444:
+    .long rom_SPI_write_enable
+.Lword_40375448:
+    .long rom_esp_rom_opiflash_wait_idle
+.Lword_4037544c:
+    .long 0x3fca5b80
+.Lword_40375450:
+    .long 0x3fcb3118
+.Lword_40375454:
+    .long 0x3fceffe8
+.Lword_40375458:
+    .long 0x3fca5b4c
+.Lword_4037545c:
+    .long 0x3fcb3114
+.Lword_40375460:
+    .long 0x3fcb2988
+.Lword_40375464:
+    .long heap_caps_get_largest_free_block
+.Lword_40375468:
+    .long esp_partition_is_flash_region_writable
+.Lword_4037546c:
+    .long esp_partition_main_flash_region_safe
+.Lword_40375470:
+    .long 0x00004e1f
+.global pool_40375474
+pool_40375474:
+.Lword_40375474:
+    .long 0x3fcb39c0
+.Lword_40375478:
+    .long get_vfs_for_index
+.Lword_4037547c:
+    .long 0x00040020
+
+/* 0x40375480  cache_disable from c/bindings_0.c. */
+.section .source.iram_4_40375480,"ax",@progbits
+
+/* 0x40375488  spi1_start from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_app.c. */
+.section .source.iram_4_40375488,"ax",@progbits
+
+/* 0x403754b0  cache_enable from c/bindings_0.c. */
+.section .source.iram_4_403754b0,"ax",@progbits
+
+/* 0x403754b8  spi1_end from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_app.c. */
+.section .source.iram_4_403754b8,"ax",@progbits
+
+/* 0x403754ec  end from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_noos.c. */
+.section .source.iram_4_403754ec,"ax",@progbits
+
+/* 0x40375500  start from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_noos.c. */
+.section .source.iram_4_40375500,"ax",@progbits
+
+/* 0x40375514  spi_flash_disable_cache_constprop_0 from c/bindings_0.c. */
+.section .source.iram_4_40375514,"ax",@progbits
+
+/* 0x4037551c  spi_flash_disable_cache from c/bindings_0.c. */
+.section .source.iram_4_4037551c,"ax",@progbits
+
+/* 0x40375524  spi_flash_restore_cache_constprop_0 from c/bindings_0.c. */
+.section .source.iram_4_40375524,"ax",@progbits
+
+/* 0x4037552c  spi_flash_restore_cache from c/bindings_0.c. */
+.section .source.iram_4_4037552c,"ax",@progbits
+
+/* 0x40375534  spi_flash_op_block_func from ../../shared/sdk/idf/components/spi_flash/cache_utils.c. */
+.section .source.iram_4_40375534,"ax",@progbits
+
+/* 0x40375570  spi_flash_disable_interrupts_caches_and_other_cpu from ../../shared/sdk/idf/components/spi_flash/cache_utils.c. */
+.section .source.iram_4_40375570,"ax",@progbits
+
+/* 0x403755f4  spi_flash_enable_interrupts_caches_and_other_cpu from ../../shared/sdk/idf/components/spi_flash/cache_utils.c. */
+.section .source.iram_4_403755f4,"ax",@progbits
+
+/* 0x4037565c  spi_flash_enable_cache from c/bindings_0.c. */
+.section .source.iram_4_4037565c,"ax",@progbits
+
+/* 0x40375664  spi_flash_cache_enabled from ../../shared/sdk/idf/components/spi_flash/cache_utils.c. */
+.section .source.iram_4_40375664,"ax",@progbits
+
+/* 0x40375678  is_page_mapped_in_cache from ../../shared/sdk/idf/components/spi_flash/flash_mmap.c. */
+.section .source.iram_4_40375678,"ax",@progbits
+
+/* 0x403756e0  spi_flash_check_and_flush_cache from ../../shared/sdk/idf/components/spi_flash/flash_mmap.c. */
+.section .source.iram_4_403756e0,"ax",@progbits
+
+/* 0x40375764  spi_flash_guard_set from c/bindings_0.c. */
+.section .source.iram_4_40375764,"ax",@progbits
+
+/* 0x40375770  esp_mspi_pin_init from ../../shared/sdk/idf/components/spi_flash/flash_ops.c. */
+.section .source.iram_4_40375770,"ax",@progbits
+
+/* 0x40375788  spi_flash_init_chip_state from ../../shared/sdk/idf/components/spi_flash/flash_ops.c. */
+.section .source.iram_4_40375788,"ax",@progbits
+
+/* 0x403757a8  read_id_core from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_403757a8,"ax",@progbits
+
+/* 0x40375838  ipc_task from ../../shared/sdk/idf/components/esp_system/esp_ipc.c. */
+.section .source.iram_4_40375838,"ax",@progbits
+
+/* 0x40375914  flash_init_state from ../../shared/sdk/idf/components/esp_system/port/cpu_start.c. */
+.section .source.iram_4_40375914,"ax",@progbits
+
+/* 0x40375920  call_start_cpu1 from ../../shared/sdk/idf/components/esp_system/port/cpu_start.c. */
+.section .source.iram_4_40375920,"ax",@progbits
+
+/* 0x403759cc  do_multicore_settings from ../../shared/sdk/idf/components/esp_system/port/cpu_start.c. */
+.section .source.iram_4_403759cc,"ax",@progbits
+
+/* 0x40375a30  firmware_entry from ../../shared/sdk/idf/components/esp_system/port/cpu_start.c. */
+.section .source.iram_4_40375a30,"ax",@progbits
+
+/* 0x40375b00  esp_ipc_isr_stall_abort from c/bindings_0.c. */
+.section .source.iram_4_40375b00,"ax",@progbits
+
+/* Native entry 0x40375b10 | 141 bytes in recovered ranges
+ * SHA-256 6f8269025f9a7b8947c01ee9c9141004a15eb4402b9a087565fcadd258b93439 */
+.global xt_highint4
+.type xt_highint4,@function
+xt_highint4:
+@xtensa xt_highint4
+    .zero 1
+
+/* 0x40375ba0  recalib_bbpll from ../../shared/sdk/idf/components/esp_system/port/soc/esp32s3/clk.c. */
+.section .source.iram_4_40375ba0,"ax",@progbits
+
+/* 0x40375be0  apb_backup_dma_unlock from ../src/legacy/drivers/apb_backup_dma_unlock.c. */
+.section .source.iram_4_40375be0,"ax",@progbits
+
+/* 0x40375bf0  apb_backup_dma_lock from ../../shared/sdk/idf/components/esp_system/port/soc/esp32s3/apb_backup_dma.c. */
+.section .source.iram_4_40375bf0,"ax",@progbits
+
+/* Native entry 0x40375c04 | 56 bytes in recovered ranges
+ * SHA-256 8a3236d99b0a57d26e7bec314cbb3f8ff2f794a42d6cd276f57724bfa7aaebab */
+.global start_cpu_other_cores_default
+.type start_cpu_other_cores_default,@function
+start_cpu_other_cores_default:
+@slot start_cpu_other_cores_default 56
+
+/* 0x40375c3c  tick_hook from ../../shared/sdk/idf/components/esp_system/int_wdt.c. */
+.section .source.iram_4_40375c3c,"ax",@progbits
+
+/* 0x40375cac  panicHandler from ../../shared/sdk/idf/components/esp_system/port/panic_handler.c. */
+.section .source.iram_4_40375cac,"ax",@progbits
+
+/* 0x40375cd8  xt_unhandled_exception from ../../shared/sdk/idf/components/esp_system/port/panic_handler.c. */
+.section .source.iram_4_40375cd8,"ax",@progbits
+@xtensa continuation_iram_4_2607
+    .zero 1
+
+/* 0x40375d68  esp_backtrace_get_next_frame from ../../shared/sdk/idf/components/esp_system/port/arch/xtensa/debug_helpers.c. */
+.section .source.iram_4_40375d68,"ax",@progbits
+
+/* 0x40375dbc  esp_backtrace_print_from_frame from ../../shared/sdk/idf/components/esp_system/port/arch/xtensa/debug_helpers.c. */
+.section .source.iram_4_40375dbc,"ax",@progbits
+
+/* 0x40375fa8  esp_backtrace_print from ../../shared/sdk/idf/components/esp_system/port/arch/xtensa/debug_helpers.c. */
+.section .source.iram_4_40375fa8,"ax",@progbits
+
+/* Native entry 0x40375ff4 | 29 bytes in recovered ranges
+ * SHA-256 2435611b06db1bd22fa9c496d344bc64a789b167f005d1bfa86e3d983dc62235 */
+.global esp_backtrace_get_start
+.type esp_backtrace_get_start,@function
+esp_backtrace_get_start:
+@xtensa esp_backtrace_get_start
+    .zero 3
+
+/* 0x40376014  efuse_hal_chip_revision from ../../shared/sdk/idf/components/hal/efuse_hal.c. */
+.section .source.iram_4_40376014,"ax",@progbits
+
+/* 0x4037602c  efuse_hal_blk_version from ../../shared/sdk/idf/components/hal/efuse_hal.c. */
+.section .source.iram_4_4037602c,"ax",@progbits
+
+/* 0x40376050  efuse_hal_get_disable_wafer_version_major from c/bindings_0.c. */
+.section .source.iram_4_40376050,"ax",@progbits
+
+/* 0x40376064  efuse_hal_get_disable_blk_version_major from c/bindings_0.c. */
+.section .source.iram_4_40376064,"ax",@progbits
+
+/* Native entry 0x40376078 | 39 bytes in recovered ranges
+ * SHA-256 dcb9ae05e97ec29134eb127101e61b7f92de85a3ad326253fbd5572770c5aac6 */
+.global efuse_hal_flash_encryption_enabled
+.type efuse_hal_flash_encryption_enabled,@function
+efuse_hal_flash_encryption_enabled:
+@slot efuse_hal_flash_encryption_enabled 40
+
+/* 0x403760a0  efuse_hal_get_major_chip_version from ../../shared/sdk/idf/components/hal/esp32s3/efuse_hal.c. */
+.section .source.iram_4_403760a0,"ax",@progbits
+
+/* 0x403760e0  efuse_hal_get_minor_chip_version from ../../shared/sdk/idf/components/hal/esp32s3/efuse_hal.c. */
+.section .source.iram_4_403760e0,"ax",@progbits
+
+/* 0x4037611c  heap_caps_alloc_failed from ../src/legacy/memory/heap_caps_alloc_failed.c. */
+.section .source.iram_4_4037611c,"ax",@progbits
+
+/* 0x40376134  heap_caps_malloc from ../../shared/sdk/idf/components/heap/heap_caps.c. */
+.section .source.iram_4_40376134,"ax",@progbits
+
+/* 0x40376158  heap_caps_malloc_default from ../../shared/sdk/idf/components/heap/heap_caps.c. */
+.section .source.iram_4_40376158,"ax",@progbits
+
+/* 0x403761d0  heap_caps_realloc_default from ../../shared/sdk/idf/components/heap/heap_caps.c. */
+.section .source.iram_4_403761d0,"ax",@progbits
+
+/* 0x40376240  heap_caps_realloc from ../../shared/sdk/idf/components/heap/heap_caps.c. */
+.section .source.iram_4_40376240,"ax",@progbits
+
+/* 0x40376260  heap_caps_calloc from ../../shared/sdk/idf/components/heap/heap_caps.c. */
+.section .source.iram_4_40376260,"ax",@progbits
+
+/* 0x40376284  heap_caps_free from ../../shared/sdk/idf/components/heap/heap_caps_base.c. */
+.section .source.iram_4_40376284,"ax",@progbits
+
+/* 0x403762cc  heap_caps_aligned_alloc_base from ../../shared/sdk/idf/components/heap/heap_caps_base.c. */
+.section .source.iram_4_403762cc,"ax",@progbits
+
+/* 0x40376358  heap_caps_malloc_base from c/bindings_0.c. */
+.section .source.iram_4_40376358,"ax",@progbits
+
+/* 0x40376368  heap_caps_realloc_base from ../../shared/sdk/idf/components/heap/heap_caps_base.c. */
+.section .source.iram_4_40376368,"ax",@progbits
+
+/* 0x403764c4  heap_caps_calloc_base from ../../shared/sdk/idf/components/heap/heap_caps_base.c. */
+.section .source.iram_4_403764c4,"ax",@progbits
+
+/* 0x403764f0  esp_clk_cpu_freq from ../src/legacy/platform/esp_clk_cpu_freq.c. */
+.section .source.iram_4_403764f0,"ax",@progbits
+
+/* 0x40376504  esp_clk_apb_freq from ../../shared/sdk/idf/components/esp_hw_support/esp_clk.c. */
+.section .source.iram_4_40376504,"ax",@progbits
+
+/* 0x4037651c  esp_clk_xtal_freq from ../src/legacy/platform/esp_clk_xtal_freq.c. */
+.section .source.iram_4_4037651c,"ax",@progbits
+
+/* 0x4037652c  esp_random from ../../shared/sdk/idf/components/esp_hw_support/hw_random.c. */
+.section .source.iram_4_4037652c,"ax",@progbits
+
+/* 0x403765a8  shared_intr_isr from ../../shared/sdk/idf/components/esp_hw_support/intr_alloc.c. */
+.section .source.iram_4_403765a8,"ax",@progbits
+
+/* 0x403765e4  esp_intr_enable from ../../shared/sdk/idf/components/esp_hw_support/intr_alloc.c. */
+.section .source.iram_4_403765e4,"ax",@progbits
+
+/* 0x40376660  esp_intr_disable from ../../shared/sdk/idf/components/esp_hw_support/intr_alloc.c. */
+.section .source.iram_4_40376660,"ax",@progbits
+
+/* 0x40376718  esp_intr_noniram_disable from ../../shared/sdk/idf/components/esp_hw_support/intr_alloc.c. */
+.section .source.iram_4_40376718,"ax",@progbits
+
+/* 0x4037676c  esp_intr_noniram_enable from ../../shared/sdk/idf/components/esp_hw_support/intr_alloc.c. */
+.section .source.iram_4_4037676c,"ax",@progbits
+
+/* 0x403767b0  esp_intr_enable_source from ../src/legacy/platform/esp_intr_enable_source.c. */
+.section .source.iram_4_403767b0,"ax",@progbits
+
+/* 0x403767c0  esp_intr_disable_source from ../src/legacy/platform/esp_intr_disable_source.c. */
+.section .source.iram_4_403767c0,"ax",@progbits
+
+/* 0x403767d0  rtc_isr from ../../shared/sdk/idf/components/esp_hw_support/rtc_module.c. */
+.section .source.iram_4_403767d0,"ax",@progbits
+
+/* 0x40376820  rtc_isr_noniram_disable from ../../shared/sdk/idf/components/esp_hw_support/rtc_module.c. */
+.section .source.iram_4_40376820,"ax",@progbits
+
+/* 0x4037685c  rtc_isr_noniram_enable from ../../shared/sdk/idf/components/esp_hw_support/rtc_module.c. */
+.section .source.iram_4_4037685c,"ax",@progbits
+
+/* 0x40376884  esp_heap_adjust_alignment_to_hw from ../../shared/sdk/idf/components/esp_hw_support/heap_align_hw.c. */
+.section .source.iram_4_40376884,"ax",@progbits
+
+/* 0x40376944  rtc_brownout_isr_handler from ../../shared/sdk/idf/components/esp_hw_support/power_supply/brownout.c. */
+.section .source.iram_4_40376944,"ax",@progbits
+
+/* 0x40376a14  rtc_clk_xtal_freq_get from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_40376a14,"ax",@progbits
+
+/* 0x40376a60  rtc_clk_cpu_freq_get_config from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_40376a60,"ax",@progbits
+
+/* 0x40376b14  rtc_clk_apb_freq_update from c/bindings_0.c. */
+.section .source.iram_4_40376b14,"ax",@progbits
+
+/* 0x40376b20  rtc_clk_cpu_freq_to_xtal from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_40376b20,"ax",@progbits
+
+/* 0x40376bf8  rtc_clk_cpu_set_to_default_config from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_40376bf8,"ax",@progbits
+
+/* 0x40376c08  lock_acquire_generic from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376c08,"ax",@progbits
+
+/* 0x40376ce4  lock_release_generic from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376ce4,"ax",@progbits
+
+/* 0x40376d5c  _lock_init from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376d5c,"ax",@progbits
+
+/* 0x40376d84  _lock_close from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376d84,"ax",@progbits
+
+/* 0x40376dc0  _lock_acquire from c/bindings_0.c. */
+.section .source.iram_4_40376dc0,"ax",@progbits
+
+/* 0x40376dd0  _lock_acquire_recursive from c/bindings_0.c. */
+.section .source.iram_4_40376dd0,"ax",@progbits
+
+/* 0x40376de0  _lock_release from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376de0,"ax",@progbits
+
+/* 0x40376e44  _lock_release_recursive from ../src/legacy/runtime/_lock_release_recursive.c. */
+.section .source.iram_4_40376e44,"ax",@progbits
+
+/* 0x40376e6c  __retarget_lock_init from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376e6c,"ax",@progbits
+
+/* 0x40376e94  __retarget_lock_init_recursive from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376e94,"ax",@progbits
+
+/* 0x40376ebc  __retarget_lock_close from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376ebc,"ax",@progbits
+
+/* 0x40376ecc  __retarget_lock_close_recursive from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376ecc,"ax",@progbits
+
+/* 0x40376edc  __retarget_lock_acquire from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376edc,"ax",@progbits
+
+/* 0x40376f08  __retarget_lock_acquire_recursive from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376f08,"ax",@progbits
+
+/* 0x40376f34  __retarget_lock_try_acquire from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376f34,"ax",@progbits
+
+/* 0x40376f60  __retarget_lock_try_acquire_recursive from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376f60,"ax",@progbits
+
+/* 0x40376f8c  __retarget_lock_release from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376f8c,"ax",@progbits
+
+/* 0x40376fac  __retarget_lock_release_recursive from ../../shared/sdk/idf/components/esp_libc/src/locks.c. */
+.section .source.iram_4_40376fac,"ax",@progbits
+
+/* 0x40376fcc  esp_system_get_time from ../../shared/sdk/idf/components/esp_timer/src/system_time.c. */
+.section .source.iram_4_40376fcc,"ax",@progbits
+
+/* 0x40376fe8  timer_alarm_isr from ../../shared/sdk/idf/components/esp_timer/src/esp_timer_impl_systimer.c. */
+.section .source.iram_4_40376fe8,"ax",@progbits
+
+/* 0x40377010  esp_timer_get_time from ../src/legacy/platform/esp_timer_get_time.c. */
+.section .source.iram_4_40377010,"ax",@progbits
+
+/* 0x40377028  esp_timer_impl_set_alarm_id from ../../shared/sdk/idf/components/esp_timer/src/esp_timer_impl_systimer.c. */
+.section .source.iram_4_40377028,"ax",@progbits
+
+/* 0x4037707c  host_get_queued_generation from c/bindings_0.c. */
+.section .source.iram_4_4037707c,"ax",@progbits
+
+/* 0x4037708c  host_generation_is_applied from ../src/legacy/usb/host_generation_is_applied.c. */
+.section .source.iram_4_4037708c,"ax",@progbits
+
+/* 0x403770a4  set_403770a4 from c/bindings_0.c. */
+.section .source.iram_4_403770a4,"ax",@progbits
+
+/* 0x403770b4  host_get_forwarding_inhibit from c/bindings_0.c. */
+.section .source.iram_4_403770b4,"ax",@progbits
+
+/* 0x403770c8  get_403770c8 from c/bindings_0.c. */
+.section .source.iram_4_403770c8,"ax",@progbits
+
+/* 0x403770dc  get_403770dc from c/bindings_0.c. */
+.section .source.iram_4_403770dc,"ax",@progbits
+
+/* Native entry 0x403770f0 | 185 bytes in recovered ranges
+ * SHA-256 afffbe09bf2e21fbd0e0a2218bea4c6b0f0bc34dc0ff94ab42fe0014d37022d0 */
+.global hid_submit_read
+.type hid_submit_read,@function
+hid_submit_read:
+@slot hid_submit_read 186
+    .zero 2
+
+/* Native entry 0x403771ac | 969 bytes in recovered ranges
+ * SHA-256 1c5b8c13ad4269cb49398b0ace76a7064e9ec989fa84385ec81bc131e9e0a29c */
+.global sub_403771ac
+.type sub_403771ac,@function
+sub_403771ac:
+@slot sub_403771ac 974
+    .zero 2
+
+/* Native entry 0x4037757c | 284 bytes in recovered ranges
+ * SHA-256 67113a80b2a22552f8961213e38a4788f43345cc711802cf84a417cc1b4a8dfc */
+.global sub_4037757c
+.type sub_4037757c,@function
+sub_4037757c:
+@slot sub_4037757c 285
+    .zero 3
+
+/* Native entry 0x4037769c | 267 bytes in recovered ranges
+ * SHA-256 88396d6a897bfd3db9cd62887f866a8ec9fd85299679b50e820c879be9d9e1c2 */
+.global credit_receive
+.type credit_receive,@function
+credit_receive:
+@slot credit_receive 277
+    .zero 3
+
+/* Native entry 0x403777b4 | 366 bytes in recovered ranges
+ * SHA-256 492121d53da2f551864cb01c550ffb8959e7a45ae1e555b19828c88c010812dd */
+.global vendor_forward_item
+.type vendor_forward_item,@function
+vendor_forward_item:
+@slot vendor_forward_item 370
+    .zero 2
+
+/* Native entry 0x40377928 | 84 bytes in recovered ranges
+ * SHA-256 3236a54c9509c67d70708b5f3f5fca06eead9cdee45978322297d26a2c881302 */
+.global sub_40377928
+.type sub_40377928,@function
+sub_40377928:
+@slot sub_40377928 84
+
+/* 0x4037797c  get_4037797c from c/bindings_0.c. */
+.section .source.iram_4_4037797c,"ax",@progbits
+
+/* Native entry 0x40377988 | 244 bytes in recovered ranges
+ * SHA-256 a5542966769e1455151fca6e8288e614b630f7394342ca78400d855dab50e835 */
+.global sub_40377988
+.type sub_40377988,@function
+sub_40377988:
+@slot sub_40377988 248
+
+/* Native entry 0x40377a80 | 213 bytes in recovered ranges
+ * SHA-256 609f29f068c08f1b0161b6433cfaad62b995ff242d7ceea494dab495680e6993 */
+.global host_iso_rearm
+.type host_iso_rearm,@function
+host_iso_rearm:
+@slot host_iso_rearm 216
+
+/* Native entry 0x40377b58 | 251 bytes in recovered ranges
+ * SHA-256 91286fb0b33ded08a81c25a0bedc66dc36a6502f9c913c7862ac9f5e8dd9980b */
+.global host_iso_complete
+.type host_iso_complete,@function
+host_iso_complete:
+@slot host_iso_complete 252
+
+/* Native entry 0x40377c54 | 307 bytes in recovered ranges
+ * SHA-256 e3175a5e673e4af31bdb70f899866a82e7e135bcbcbd78162442d45d5537ca83 */
+.global host_iso_receive_out
+.type host_iso_receive_out,@function
+host_iso_receive_out:
+@slot host_iso_receive_out 311
+    .zero 1
+
+/* Native entry 0x40377d8c | 272 bytes in recovered ranges
+ * SHA-256 beb230b410b1be7b824d90271f87d763c1a264fb118936d7d771dfa9085ac473 */
+.global sub_40377d8c
+.type sub_40377d8c,@function
+sub_40377d8c:
+@slot sub_40377d8c 272
+
+/* Native entry 0x40377e9c | 377 bytes in recovered ranges
+ * SHA-256 a087d759ad3bf7f1518291bc4a43996901147fdb73f24ac2031fe316d689c3e4 */
+.global sub_40377e9c
+.type sub_40377e9c,@function
+sub_40377e9c:
+@slot sub_40377e9c 381
+    .zero 3
+
+/* Native entry 0x4037801c | 116 bytes in recovered ranges
+ * SHA-256 80d375b16486bf950b6e4187c7ad63c317837c97bab866a9c739f3139b3d6109 */
+.global sub_4037801c
+.type sub_4037801c,@function
+sub_4037801c:
+@slot sub_4037801c 116
+
+/* Native entry 0x40378090 | 160 bytes in recovered ranges
+ * SHA-256 9ef6345e40701bd4c5459bc7178bb9ba184212e5fd078b37ee4bd44896e44b16 */
+.global sub_40378090
+.type sub_40378090,@function
+sub_40378090:
+@slot sub_40378090 162
+    .zero 2
+
+/* Native entry 0x40378134 | 5336 bytes in recovered ranges
+ * SHA-256 78ae0a3da253910fb3ce14f976ca2d1cc802cc0cf8a2194cdc1b2045b208718b */
+.global sub_40378134
+.type sub_40378134,@function
+sub_40378134:
+@slot sub_40378134 5378
+    .zero 2
+
+/* Native entry 0x40379638 | 589 bytes in recovered ranges
+ * SHA-256 46cb91178eda745cb00c9e6762ec9bb4d3e5695ce66fb851d9c2655788649cc1 */
+.global sub_40379638
+.type sub_40379638,@function
+sub_40379638:
+@slot sub_40379638 592
+
+/* Native entry 0x40379888 | 1352 bytes in recovered ranges
+ * SHA-256 ffef4b658954b05c2f580a5a2d7c32f47e07fff0c0d30788ec8ef1f837cfccc5 */
+.global sub_40379888
+.type sub_40379888,@function
+sub_40379888:
+@slot sub_40379888 1376
+
+/* Native entry 0x40379de8 | 702 bytes in recovered ranges
+ * SHA-256 bf2dec1d7f9d94445f0e44adff129f6d779cae056f00eefbba15a7e1716f36b7 */
+.global sub_40379de8
+.type sub_40379de8,@function
+sub_40379de8:
+@slot sub_40379de8 705
+    .zero 3
+
+/* 0x4037a0ac  host_mark_activity from ../src/matched/core/native/link_state.c. */
+.section .source.iram_4_4037a0ac,"ax",@progbits
+
+/* Native entry 0x4037a0c8 | 86 bytes in recovered ranges
+ * SHA-256 c4e0044f548ee86b69ace1b420e79abf885b1f8d765c8bb6e25ba6016b4dd2d9 */
+.global sub_4037a0c8
+.type sub_4037a0c8,@function
+sub_4037a0c8:
+@slot sub_4037a0c8 86
+    .zero 2
+
+/* Native entry 0x4037a120 | 190 bytes in recovered ranges
+ * SHA-256 31d417bc7583d71e64d7f370353abd6b8d14a4b1fc79dd1c0c21c2b1252bebee */
+.global sub_4037a120
+.type sub_4037a120,@function
+sub_4037a120:
+@slot sub_4037a120 190
+    .zero 2
+
+/* Native entry 0x4037a1e0 | 110 bytes in recovered ranges
+ * SHA-256 689f0c4f54a28a87ea45a89b24fb90161bcd97822c025d576ad2d3fd6a881fcb */
+.global sub_4037a1e0
+.type sub_4037a1e0,@function
+sub_4037a1e0:
+@slot sub_4037a1e0 110
+    .zero 2
+
+/* Native entry 0x4037a250 | 84 bytes in recovered ranges
+ * SHA-256 12632fc0db2da55a8f08c059efde13f2bb5d759103329c4423cd4ea7edebe959 */
+.global sub_4037a250
+.type sub_4037a250,@function
+sub_4037a250:
+@slot sub_4037a250 84
+
+/* Native entry 0x4037a2a4 | 119 bytes in recovered ranges
+ * SHA-256 aed11a9d45021c165c8358cd964883fae676b4a2f1e187b6ab1118229d0415f7 */
+.global sub_4037a2a4
+.type sub_4037a2a4,@function
+sub_4037a2a4:
+@slot sub_4037a2a4 119
+    .zero 1
+
+/* Native entry 0x4037a31c | 69 bytes in recovered ranges
+ * SHA-256 35a1a5fd31843193f1e2aca3eeb78b2a34f48efa7e33f6d36b59b20312700038 */
+.global sub_4037a31c
+.type sub_4037a31c,@function
+sub_4037a31c:
+@slot sub_4037a31c 69
+    .zero 3
+
+/* Native entry 0x4037a364 | 4791 bytes in recovered ranges
+ * SHA-256 58ac918620a00c1c2e46008ebcdc58f8f6e44043edf64eeb149bd3da063ce8d4 */
+.global sub_4037a364
+.type sub_4037a364,@function
+sub_4037a364:
+@slot sub_4037a364 4832
+
+/* Native entry 0x4037b644 | 108 bytes in recovered ranges
+ * SHA-256 6c88aeee0fdacc7c64a3b079776773ab75637a6eae4eb0ee834594f930f0398f */
+.global sub_4037b644
+.type sub_4037b644,@function
+sub_4037b644:
+@slot sub_4037b644 108
+
+/* Native entry 0x4037b6b0 | 237 bytes in recovered ranges
+ * SHA-256 dc31a9c3ec309f042816eacfdc337d626e64c1bcabd5a3a2843a53a921d88585 */
+.global sub_4037b6b0
+.type sub_4037b6b0,@function
+sub_4037b6b0:
+@slot sub_4037b6b0 238
+    .zero 2
+
+/* Native entry 0x4037b7a0 | 413 bytes in recovered ranges
+ * SHA-256 5b5e8e4e654c4888942d690776e1f8efa08f7c254dc592af677332f8022532de */
+.global sub_4037b7a0
+.type sub_4037b7a0,@function
+sub_4037b7a0:
+@slot sub_4037b7a0 419
+    .zero 1
+
+/* Native entry 0x4037b944 | 435 bytes in recovered ranges
+ * SHA-256 2559c7a1694c1d8c16de9309d204709cfb389bf64bcbfd38cc9e7113694d9e59 */
+.global sub_4037b944
+.type sub_4037b944,@function
+sub_4037b944:
+@slot sub_4037b944 444
+
+/* Native entry 0x4037bb00 | 1492 bytes in recovered ranges
+ * SHA-256 3bd04f89b598ffe121f0ccb81b8f22b511f2fb256a01af2c1b3e8565fb1154b4 */
+.global sub_4037bb00
+.type sub_4037bb00,@function
+sub_4037bb00:
+@slot sub_4037bb00 1517
+    .zero 3
+
+/* Native entry 0x4037c0f0 | 1572 bytes in recovered ranges
+ * SHA-256 8d824b5695997580450bf7a286445c1a1c62693dd60889f2171e8a3266a950c2 */
+.global sub_4037c0f0
+.type sub_4037c0f0,@function
+sub_4037c0f0:
+@slot sub_4037c0f0 1585
+    .zero 3
+
+/* 0x4037c724  motion_processing_render_step from ../src/legacy/app/motion_processing_render_step.c. */
+.section .source.iram_4_4037c724,"ax",@progbits
+
+/* Native entry 0x4037c744 | 792 bytes in recovered ranges
+ * SHA-256 16ea5057c727400b954969bb72d697f70b56439e9f348bc6c7eae4e71a4f64e1 */
+.global sub_4037c744
+.type sub_4037c744,@function
+sub_4037c744:
+@slot sub_4037c744 805
+    .zero 3
+
+/* Native entry 0x4037ca6c | 272 bytes in recovered ranges
+ * SHA-256 829c7fd771edecbe9ea55c4f6bfa8b32d1a6753404beeb54361b2b423003c1d8 */
+.global sub_4037ca6c
+.type sub_4037ca6c,@function
+sub_4037ca6c:
+@slot sub_4037ca6c 273
+    .zero 3
+
+/* Native entry 0x4037cb80 | 3264 bytes in recovered ranges
+ * SHA-256 3cb1701419729779195fc56d1f80805ef20489b1af44b2ff25b3f3be6a5dce9c */
+.global sub_4037cb80
+.type sub_4037cb80,@function
+sub_4037cb80:
+@slot sub_4037cb80 3280
+
+/* Native entry 0x4037d850 | 70 bytes in recovered ranges
+ * SHA-256 b9c1c7cbc34fd8a20616af51c8388ba4a6bf58851f06b67f15fa9d1344cf485b */
+.global sub_4037d850
+.type sub_4037d850,@function
+sub_4037d850:
+@slot sub_4037d850 70
+    .zero 2
+
+/* Native entry 0x4037d898 | 6777 bytes in recovered ranges
+ * SHA-256 4c86cd7b953bcb28b27b65ca668781477ffa6bd1b5bccd799462986bdc8577a4 */
+.global sub_4037d898
+.type sub_4037d898,@function
+sub_4037d898:
+@slot sub_4037d898 6812
+
+/* 0x4037f334  motion_core_render_step from ../src/legacy/app/motion_core_render_step.c. */
+.section .source.iram_4_4037f334,"ax",@progbits
+
+/* Native entry 0x4037f350 | 216 bytes in recovered ranges
+ * SHA-256 a02bd0c716b871ba7dffef1c3fddac3729ff8b3c6576c94675bec664998dcd86 */
+.global sub_4037f350
+.type sub_4037f350,@function
+sub_4037f350:
+@slot sub_4037f350 218
+    .zero 2
+
+/* Native entry 0x4037f42c | 276 bytes in recovered ranges
+ * SHA-256 fd1b3fcabfcaee856336e9553afb75a0be782886edc0e439088acc4053649f87 */
+.global sub_4037f42c
+.type sub_4037f42c,@function
+sub_4037f42c:
+@slot sub_4037f42c 279
+    .zero 1
+
+/* Native entry 0x4037f544 | 894 bytes in recovered ranges
+ * SHA-256 2fafd04987c15667eaebae24747e7c950084d41b28911a6535cc2f125896d4cb */
+.global sub_4037f544
+.type sub_4037f544,@function
+sub_4037f544:
+@slot sub_4037f544 903
+    .zero 1
+
+/* Native entry 0x4037f8cc | 70 bytes in recovered ranges
+ * SHA-256 b268aba85bc4cbb389da36bd05314e8711326e1d28bf756ab0c7b7785594228b */
+.global sub_4037f8cc
+.type sub_4037f8cc,@function
+sub_4037f8cc:
+@slot sub_4037f8cc 70
+    .zero 2
+
+/* Native entry 0x4037f914 | 147 bytes in recovered ranges
+ * SHA-256 7985934398fd8e7532f3315da1b840eb1e7199f1ef1554df84a95735183f9034 */
+.global sub_4037f914
+.type sub_4037f914,@function
+sub_4037f914:
+@slot sub_4037f914 147
+    .zero 1
+
+/* Native entry 0x4037f9a8 | 226 bytes in recovered ranges
+ * SHA-256 10453cedf15db02a172e1bfe2e8af15ff321d5b59736db2daea76867e7f6eeb9 */
+.global sub_4037f9a8
+.type sub_4037f9a8,@function
+sub_4037f9a8:
+@slot sub_4037f9a8 226
+    .zero 2
+
+/* Native entry 0x4037fa8c | 128 bytes in recovered ranges
+ * SHA-256 6fe3dc1732353a8f4fdacbed524266e6ae76e87f8e0b569f22dda8d817030815 */
+.global link_can_send_direct
+.type link_can_send_direct,@function
+link_can_send_direct:
+@slot link_can_send_direct 128
+
+/* Native entry 0x4037fb0c | 774 bytes in recovered ranges
+ * SHA-256 8cfcae51cd91c455902317ff690081cff9844300a6f20e245013a8058ba2155e */
+.global link_uart_interrupt_handler
+.type link_uart_interrupt_handler,@function
+link_uart_interrupt_handler:
+@slot link_uart_interrupt_handler 782
+    .zero 2
+
+/* Native entry 0x4037fe1c | 348 bytes in recovered ranges
+ * SHA-256 3b5634b4a1f62a8d481b0dc0583e33db356a9e1bd991a27263b2c806cbddefa7 */
+.global link_uart_transmit_wait
+.type link_uart_transmit_wait,@function
+link_uart_transmit_wait:
+@slot link_uart_transmit_wait 348
+
+/* Native entry 0x4037ff78 | 462 bytes in recovered ranges
+ * SHA-256 9279efb36668299b4e8b0648b3cdc916bb48cb9d197a4a2fe8bc3b866ef348b6 */
+.global link_receive_deferred_isr
+.type link_receive_deferred_isr,@function
+link_receive_deferred_isr:
+@slot link_receive_deferred_isr 468
+
+/* Native entry 0x4038014c | 1079 bytes in recovered ranges
+ * SHA-256 be64466e9bb84669870d42d380168c5b2e88e1129a48744e45beb4dda6e88b32 */
+.global link_receive_publish
+.type link_receive_publish,@function
+link_receive_publish:
+@slot link_receive_publish 1088
+
+/* Native entry 0x4038058c | 735 bytes in recovered ranges
+ * SHA-256 a01586366fb87817a4d3b07f8ff9eb5ac46a834cf0c27d0233d341c7ba030269 */
+.global link_transmit_task
+.type link_transmit_task,@function
+link_transmit_task:
+@slot link_transmit_task 744
+
+/* Native entry 0x40380874 | 326 bytes in recovered ranges
+ * SHA-256 44a9b531cb6c92fd182a9952b77e101b721aaea58ab2d5d760f0e7651a092df5 */
+.global link_send_from_isr
+.type link_send_from_isr,@function
+link_send_from_isr:
+@slot link_send_from_isr 335
+    .zero 1
+
+/* Native entry 0x403809c4 | 183 bytes in recovered ranges
+ * SHA-256 776c7cfde6920bf0ac5e56f02c0497e683df145911f38149348ffd709849d17b */
+.global link_try_direct_frame
+.type link_try_direct_frame,@function
+link_try_direct_frame:
+@slot link_try_direct_frame 183
+    .zero 1
+
+/* Native entry 0x40380a7c | 225 bytes in recovered ranges
+ * SHA-256 4ec09ffb7b8ac05df93d45e2ae451fcd371b005e39c1c8dc943695af4b12160f */
+.global link_send_with_scratch
+.type link_send_with_scratch,@function
+link_send_with_scratch:
+@slot link_send_with_scratch 229
+    .zero 3
+
+/* Native entry 0x40380b64 | 208 bytes in recovered ranges
+ * SHA-256 008a3f89469a40b00fa7775ede155897e1c15f5f7a2e618dd0701ec4286b8bee */
+.global link_frame_encode
+.type link_frame_encode,@function
+link_frame_encode:
+@slot link_frame_encode 208
+
+/* Native entry 0x40380c34 | 80 bytes in recovered ranges
+ * SHA-256 59e7e11a291eb6a97f6c4d1f7be5be6977b50e60df05b6f6b2ca1d2fb5b7fab0 */
+.global link_frame_patch_payload
+.type link_frame_patch_payload,@function
+link_frame_patch_payload:
+@slot link_frame_patch_payload 80
+
+/* Native entry 0x40380c84 | 326 bytes in recovered ranges
+ * SHA-256 0a4742ae4592ae374b4447c9180260431f4825e10c67c1e03e237887dd78043e */
+.global link_parser_feed
+.type link_parser_feed,@function
+link_parser_feed:
+@slot link_parser_feed 336
+
+/* 0x40380dd4  crc16_update from ../src/protocol/framing.c. */
+.section .source.iram_4_40380dd4,"ax",@progbits
+
+/* 0x40380e04  ledc_duty_config from ../../shared/sdk/idf/components/esp_driver_ledc/src/ledc.c. */
+.section .source.iram_4_40380e04,"ax",@progbits
+
+/* 0x40380e44  xt_unhandled_interrupt from ../../shared/sdk/idf/components/xtensa/xtensa_intr.c. */
+.section .source.iram_4_40380e44,"ax",@progbits
+
+/* Native entry 0x40380e5c | 23 bytes in recovered ranges
+ * SHA-256 bad85e4f41ae6a3032cf6d82b31d9023fe1484d267f3c30daa2dd30dc3762df6 */
+.global sub_40380e5c
+.type sub_40380e5c,@function
+sub_40380e5c:
+@xtensa sub_40380e5c
+    .zero 1
+
+/* Native entry 0x40380e74 | 14 bytes in recovered ranges
+ * SHA-256 14156c1d3c5d42eb7c59e87e66dd52d68549d2d723b5d81006adecc67f6aca75 */
+.global sub_40380e74
+.type sub_40380e74,@function
+sub_40380e74:
+@xtensa sub_40380e74
+    .zero 1
+
+/* Native entry 0x40380e94 | 166 bytes in recovered ranges
+ * SHA-256 7d85e87fcc1550f3cd4be3043bffb3738c2d24e971269898173a83e6942b9525 */
+.global _xt_user_exc
+.type _xt_user_exc,@function
+_xt_user_exc:
+@xtensa _xt_user_exc
+    .zero 2
+
+/* Native entry 0x40380f30 | 20 bytes in recovered ranges
+ * SHA-256 fb89301adde7c58df10a079ddd2b4d28cfd650f96fc30439fbc49090ac79184e */
+.global _xt_user_exit
+.type _xt_user_exit,@function
+_xt_user_exit:
+@xtensa _xt_user_exit
+
+/* Native entry 0x40380f44 | 64 bytes in recovered ranges
+ * SHA-256 b42bfc92142225a9a5c83ae34792cf83d93aba0324358b4031aa25a95dfd21c6 */
+.global _xt_syscall_exc
+.type _xt_syscall_exc,@function
+_xt_syscall_exc:
+@xtensa _xt_syscall_exc
+    .zero 1
+
+/* Native entry 0x40380f88 | 3 bytes in recovered ranges
+ * SHA-256 0f4dd4d10d9a59cbdd6bf5067013d39e8a31e4b74a5d27c41d3ef6e74d3e9a52 */
+.global sub_40380f88
+.type sub_40380f88,@function
+sub_40380f88:
+@xtensa sub_40380f88
+    .zero 1
+
+/* Native entry 0x40380f8c | 539 bytes in recovered ranges
+ * SHA-256 7dabeab30c4641d972ca39938c0dac8f24a9fd0614c92a01f5ba0a2e8ebc6ecb */
+.global _xt_coproc_exc
+.type _xt_coproc_exc,@function
+_xt_coproc_exc:
+@xtensa _xt_coproc_exc
+    .zero 3
+
+/* Native entry 0x40381229 | 160 bytes in recovered ranges
+ * SHA-256 ee3cf2bf16d253860478ad50da34786b684ebef16a9bb8224ff07524bed9174a */
+.global sub_40381229
+.type sub_40381229,@function
+sub_40381229:
+@xtensa sub_40381229
+    .zero 2
+
+/* Native entry 0x403812d0 | 149 bytes in recovered ranges
+ * SHA-256 dbbf41efaef2c9f5b1ea8ccfb54ae82f308d45e93710e9ca6b1003156b4bcd9f */
+.global _xt_medint2
+.type _xt_medint2,@function
+_xt_medint2:
+@xtensa _xt_medint2
+
+/* Native entry 0x40381380 | 149 bytes in recovered ranges
+ * SHA-256 817d85b410c884c818b958f60092914b411837f0ee9ccf087bbfe72a28964c5c */
+.global _xt_medint3
+.type _xt_medint3,@function
+_xt_medint3:
+@xtensa _xt_medint3
+    .zero 2
+
+/* Native entry 0x40381438 | 6 bytes in recovered ranges
+ * SHA-256 710c6a5501090e9ca5bb290950417433af9f7903145e77db42cd61fc5e0e6fc8 */
+.global xt_highint5
+.type xt_highint5,@function
+xt_highint5:
+@xtensa xt_highint5
+    .zero 2
+
+/* Native entry 0x40381440 | 6 bytes in recovered ranges
+ * SHA-256 2066e94d0ffb39f989aceb9f1deb4284a7a73e509945ccca3826d95593a7240f */
+.global xt_nmi
+.type xt_nmi,@function
+xt_nmi:
+@xtensa xt_nmi
+    .zero 2
+
+/* 0x40381448  esp_efuse_is_flash_encryption_enabled from c/bindings_0.c. */
+.section .source.iram_4_40381448,"ax",@progbits
+
+/* 0x40381454  s_stop_cache from c/bindings_0.c. */
+.section .source.iram_4_40381454,"ax",@progbits
+
+/* 0x4038145c  s_do_cache_invalidate from ../../shared/sdk/idf/components/esp_mm/esp_mmu_map.c. */
+.section .source.iram_4_4038145c,"ax",@progbits
+
+/* 0x40381470  s_start_cache from c/bindings_0.c. */
+.section .source.iram_4_40381470,"ax",@progbits
+
+/* 0x40381478  s_do_mapping from ../../shared/sdk/idf/components/esp_mm/esp_mmu_map.c. */
+.section .source.iram_4_40381478,"ax",@progbits
+
+/* 0x4038154c  s_do_unmapping from ../../shared/sdk/idf/components/esp_mm/esp_mmu_map.c. */
+.section .source.iram_4_4038154c,"ax",@progbits
+
+/* 0x40381564  esp_mmu_paddr_find_caps from ../../shared/sdk/idf/components/esp_mm/esp_mmu_map.c. */
+.section .source.iram_4_40381564,"ax",@progbits
+
+/* 0x403815b0  bootloader_flash_execute_command_common from ../../shared/sdk/idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c. */
+.section .source.iram_4_403815b0,"ax",@progbits
+
+/* 0x4038182c  bootloader_read_flash_id from ../src/legacy/drivers/bootloader_read_flash_id.c. */
+.section .source.iram_4_4038182c,"ax",@progbits
+
+/* 0x40381864  bootloader_flash_reset_chip from ../../shared/sdk/idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c. */
+.section .source.iram_4_40381864,"ax",@progbits
+
+/* 0x4038190c  bootloader_flash_is_octal_mode_enabled from c/bindings_0.c. */
+.section .source.iram_4_4038190c,"ax",@progbits
+
+/* 0x4038191c  esp_crosscore_isr from ../../shared/sdk/idf/components/esp_system/crosscore_int.c. */
+.section .source.iram_4_4038191c,"ax",@progbits
+
+/* 0x40381978  esp_crosscore_int_send from ../../shared/sdk/idf/components/esp_system/crosscore_int.c. */
+.section .source.iram_4_40381978,"ax",@progbits
+
+/* 0x403819c8  esp_crosscore_int_send_yield from ../../shared/sdk/idf/components/esp_system/crosscore_int.c. */
+.section .source.iram_4_403819c8,"ax",@progbits
+
+/* 0x403819d8  esp_crosscore_int_send_print_backtrace from ../../shared/sdk/idf/components/esp_system/crosscore_int.c. */
+.section .source.iram_4_403819d8,"ax",@progbits
+
+/* 0x403819e8  esp_crosscore_int_send_twdt_abort from ../../shared/sdk/idf/components/esp_system/crosscore_int.c. */
+.section .source.iram_4_403819e8,"ax",@progbits
+
+/* Native entry 0x403819f8 | 64 bytes in recovered ranges
+ * SHA-256 3cf43a9c938c0e6d48227b2895f51202c26fc7afa3bcaf86bc1b57c076ec319f */
+.global _xt_panic
+.type _xt_panic,@function
+_xt_panic:
+@xtensa _xt_panic
+
+/* 0x40381a38  timer_remove from ../../shared/sdk/idf/components/esp_timer/src/esp_timer.c. */
+.section .source.iram_4_40381a38,"ax",@progbits
+
+/* 0x40381a88  timer_alarm_handler from ../../shared/sdk/idf/components/esp_timer/src/esp_timer.c. */
+.section .source.iram_4_40381a88,"ax",@progbits
+
+/* 0x40381ac8  timer_insert from ../../shared/sdk/idf/components/esp_timer/src/esp_timer.c. */
+.section .source.iram_4_40381ac8,"ax",@progbits
+
+/* 0x40381b38  esp_timer_start_once from ../../shared/sdk/idf/components/esp_timer/src/esp_timer.c. */
+.section .source.iram_4_40381b38,"ax",@progbits
+
+/* 0x40381bb8  esp_timer_start_periodic from ../../shared/sdk/idf/components/esp_timer/src/esp_timer.c. */
+.section .source.iram_4_40381bb8,"ax",@progbits
+
+/* 0x40381c58  esp_timer_stop from ../../shared/sdk/idf/components/esp_timer/src/esp_timer.c. */
+.section .source.iram_4_40381c58,"ax",@progbits
+
+/* 0x40381cb4  esp_mspi_32bit_address_flash_feature_check from ../src/legacy/drivers/esp_mspi_32bit_address_flash_feature_check.c. */
+.section .source.iram_4_40381cb4,"ax",@progbits
+
+/* 0x40381cbc  esp_system_get_time_resolution from ../../shared/sdk/idf/components/esp_timer/src/system_time.c. */
+.section .source.iram_4_40381cbc,"ax",@progbits
+
+/* 0x40381cc4  esp_timer_impl_get_min_period_us from ../src/legacy/platform/esp_timer_impl_get_min_period_us.c. */
+.section .source.iram_4_40381cc4,"ax",@progbits
+
+/* 0x40381cd0  leaf_40381cd0_push_pair from c/leaves_01.c. */
+.section .source.iram_4_40381cd0,"ax",@progbits
+
+/* Native entry 0x40381d28 | 3 bytes in recovered ranges
+ * SHA-256 ca53509c6d2afe1b402636b228256af96119e21327e3fd66055207a66ccdaf63 */
+.global sub_40381d28
+.type sub_40381d28,@function
+sub_40381d28:
+@slot sub_40381d28 62
+    .zero 2
+
+/* Native entry 0x40381d68 | 3 bytes in recovered ranges
+ * SHA-256 ca53509c6d2afe1b402636b228256af96119e21327e3fd66055207a66ccdaf63 */
+.global sub_40381d68
+.type sub_40381d68,@function
+sub_40381d68:
+@slot sub_40381d68 42
+    .zero 2
+
+/* Native entry 0x40381d94 | 3 bytes in recovered ranges
+ * SHA-256 ca53509c6d2afe1b402636b228256af96119e21327e3fd66055207a66ccdaf63 */
+.global sub_40381d94
+.type sub_40381d94,@function
+sub_40381d94:
+@slot sub_40381d94 74
+    .zero 2
+
+/* Native entry 0x40381de0 | 3 bytes in recovered ranges
+ * SHA-256 ca53509c6d2afe1b402636b228256af96119e21327e3fd66055207a66ccdaf63 */
+.global sub_40381de0
+.type sub_40381de0,@function
+sub_40381de0:
+@slot sub_40381de0 54
+    .zero 2
+
+/* 0x40381e18  leaf_40381e18_is_clear from c/leaves.c. */
+.section .source.iram_4_40381e18,"ax",@progbits
+
+/* 0x40381e28  link_parser_reset from c/leaves.c. */
+.section .source.iram_4_40381e28,"ax",@progbits
+
+/* 0x40381e38  usb_hc_interrupt_cb from c/bindings_0.c. */
+.section .source.iram_4_40381e38,"ax",@progbits
+
+/* Native entry 0x40381e44 | 3050 bytes in recovered ranges
+ * SHA-256 ec4b94107ed54f8ccd2f35f92398b4dd9ebbd6f358fe28bd7049eac5bd25956e */
+.global USBH_IRQHandler
+.type USBH_IRQHandler,@function
+USBH_IRQHandler:
+@slot USBH_IRQHandler 3090
+    .zero 2
+
+/* Native entry 0x40382a58 | 371 bytes in recovered ranges
+ * SHA-256 e3bfbc5778cebd9ba0eb70469aef4ea4c74eb7bf188deb3cbfe6bb437292d131 */
+.global dwc2_host_start_noncontrol
+.type dwc2_host_start_noncontrol,@function
+dwc2_host_start_noncontrol:
+@slot dwc2_host_start_noncontrol 371
+    .zero 1
+
+/* Native entry 0x40382bcc | 260 bytes in recovered ranges
+ * SHA-256 d8dd75d00ed07b1af4f68c676cd39b70a4f38889116a128e9b2a070f8c4ff45b */
+.global dwc2_host_claim_channel
+.type dwc2_host_claim_channel,@function
+dwc2_host_claim_channel:
+@slot dwc2_host_claim_channel 260
+
+/* Native entry 0x40382cd0 | 251 bytes in recovered ranges
+ * SHA-256 877ceb84f57f1d052eae54abe60823018803c8a0a251a280352b94e9483aec00 */
+.global dwc2_host_channel_configure
+.type dwc2_host_channel_configure,@function
+dwc2_host_channel_configure:
+@slot dwc2_host_channel_configure 251
+    .zero 1
+
+/* Native entry 0x40382dcc | 83 bytes in recovered ranges
+ * SHA-256 22995a70c4b6855543b12e1ff2dbf2d53ac4a411086eba13f1d062027ca29b74 */
+.global usbh_rearm_in_with_alignment
+.type usbh_rearm_in_with_alignment,@function
+usbh_rearm_in_with_alignment:
+@slot usbh_rearm_in_with_alignment 84
+
+/* Native entry 0x40382e20 | 57 bytes in recovered ranges
+ * SHA-256 af02a47495272c41762f9ed45863f6976593349532071588b4899e47dfafef7e */
+.global sub_40382e20
+.type sub_40382e20,@function
+sub_40382e20:
+@slot sub_40382e20 58
+    .zero 2
+
+/* Native entry 0x40382e5c | 214 bytes in recovered ranges
+ * SHA-256 6803b9e709e1b61ce831c7105499fdf5fceac989d56620c07e0ae6db56e7906e */
+.global sub_40382e5c
+.type sub_40382e5c,@function
+sub_40382e5c:
+@slot sub_40382e5c 215
+    .zero 1
+
+/* Native entry 0x40382f34 | 157 bytes in recovered ranges
+ * SHA-256 b8fd38569db5b0dbf547e80ca2f97c888b7bfd2eea97862cbbd0e7054f787456 */
+.global sub_40382f34
+.type sub_40382f34,@function
+sub_40382f34:
+@slot sub_40382f34 158
+    .zero 2
+
+/* Native entry 0x40382fd4 | 78 bytes in recovered ranges
+ * SHA-256 13d77dbd01ddbe4db9d399a65c68fda5f6736f5633316cb2447fe2f9512f176b */
+.global sub_40382fd4
+.type sub_40382fd4,@function
+sub_40382fd4:
+@slot sub_40382fd4 79
+    .zero 1
+
+/* Native entry 0x40383024 | 396 bytes in recovered ranges
+ * SHA-256 d3409b9530575c71fdc1ed00f712cc441066bdfaa262ba4b3b2a7763a32a1498 */
+.global sub_40383024
+.type sub_40383024,@function
+sub_40383024:
+@slot sub_40383024 397
+    .zero 3
+
+/* Native entry 0x403831b4 | 80 bytes in recovered ranges
+ * SHA-256 e28b0c8c55234a2b3ece9087828b97bf7c182b20836a93eb634054c45d517059 */
+.global sub_403831b4
+.type sub_403831b4,@function
+sub_403831b4:
+@slot sub_403831b4 80
+
+/* Native entry 0x40383204 | 64 bytes in recovered ranges
+ * SHA-256 1a3bcabedc7886b70b906f2d4e0ed6ca744ef460684f6c2f595b3116faf2c207 */
+.global dwc2_host_halt_periodic
+.type dwc2_host_halt_periodic,@function
+dwc2_host_halt_periodic:
+@slot dwc2_host_halt_periodic 64
+
+/* Native entry 0x40383244 | 372 bytes in recovered ranges
+ * SHA-256 aa187952ed04ae500b8487848f8cc093e699766ad7a903cbe6a420d0822bc961 */
+.global dwc2_host_submit_iso
+.type dwc2_host_submit_iso,@function
+dwc2_host_submit_iso:
+@slot dwc2_host_submit_iso 373
+    .zero 3
+
+/* Native entry 0x403833bc | 153 bytes in recovered ranges
+ * SHA-256 636023840b41b1d969ab3723dc2195879a1fcf9bf34b2292b01ff3b9ae9115b0 */
+.global sub_403833bc
+.type sub_403833bc,@function
+sub_403833bc:
+@slot sub_403833bc 156
+
+/* Native entry 0x40383458 | 75 bytes in recovered ranges
+ * SHA-256 93e2a19d6485ee25f6592678cdb0bc4c27cd53a1e5f5408be8e4a1664cec4ae8 */
+.global dwc2_host_open_periodic
+.type dwc2_host_open_periodic,@function
+dwc2_host_open_periodic:
+@slot dwc2_host_open_periodic 76
+
+/* Native entry 0x403834a4 | 71 bytes in recovered ranges
+ * SHA-256 5cdb99a3f3d0673b9c5e7689a4ce2772655fc02317ab19d5e4ca9b9ce8216bf5 */
+.global sub_403834a4
+.type sub_403834a4,@function
+sub_403834a4:
+@slot sub_403834a4 71
+    .zero 1
+
+/* Native entry 0x403834ec | 371 bytes in recovered ranges
+ * SHA-256 09595a8baa44b1360e46c5dd0f11adf9902145543090857e2d58f9e61f6c7838 */
+.global sub_403834ec
+.type sub_403834ec,@function
+sub_403834ec:
+@slot sub_403834ec 372
+
+/* Native entry 0x40383660 | 277 bytes in recovered ranges
+ * SHA-256 ce91cf426d89e9905c1c5aecfb34e4ff51db51e97769b6981e1c17a9931b6a4e */
+.global sub_40383660
+.type sub_40383660,@function
+sub_40383660:
+@slot sub_40383660 277
+    .zero 3
+
+/* Native entry 0x40383778 | 127 bytes in recovered ranges
+ * SHA-256 7209f61e1e22baadfa0740b1f67b2e5771fd0bb90eb1e6d1c415e2ecb5272c99 */
+.global sub_40383778
+.type sub_40383778,@function
+sub_40383778:
+@slot sub_40383778 128
+
+/* Native entry 0x403837f8 | 643 bytes in recovered ranges
+ * SHA-256 5e8d3ecd58be7b9a35177d40d3b21863e4ed52eb37bef3c08fa3633e4622a697 */
+.global usbh_submit_urb
+.type usbh_submit_urb,@function
+usbh_submit_urb:
+@slot usbh_submit_urb 648
+
+/* 0x40383a80  usbh_critical_enter from ../src/legacy/usb/usbh_critical_enter.c. */
+.section .source.iram_4_40383a80,"ax",@progbits
+
+/* 0x40383a94  usbh_critical_exit from ../src/legacy/usb/usbh_critical_exit.c. */
+.section .source.iram_4_40383a94,"ax",@progbits
+
+/* Native entry 0x40383aa4 | 351 bytes in recovered ranges
+ * SHA-256 3bc21a9b475184d4726e6f64e332ffa3a077fbd3ae0cc8f5ed1b932091f37010 */
+.global link_frame_enqueue
+.type link_frame_enqueue,@function
+link_frame_enqueue:
+@slot link_frame_enqueue 356
+
+/* 0x40383c08  get_40383c08 from c/bindings_0.c. */
+.section .source.iram_4_40383c08,"ax",@progbits
+
+/* 0x40383c2c  get_40383c2c from c/bindings_0.c. */
+.section .source.iram_4_40383c2c,"ax",@progbits
+
+/* 0x40383c3c  link_send_wait100 from c/bindings_0.c. */
+.section .source.iram_4_40383c3c,"ax",@progbits
+
+/* 0x40383c54  link_send_now from ../src/protocol/link_dispatch.c. */
+.section .source.iram_4_40383c54,"ax",@progbits
+
+/* Native entry 0x40383c70 | 256 bytes in recovered ranges
+ * SHA-256 83297ebd689fed80f3048e12551f04ff3630f5af9f092d2039b151ed4be12758 */
+.global link_frame_dispatch
+.type link_frame_dispatch,@function
+link_frame_dispatch:
+@slot link_frame_dispatch 258
+    .zero 2
+
+/* Native entry 0x40383d74 | 508 bytes in recovered ranges
+ * SHA-256 5915a132ea25ecda543f2bb7db4aee387924ab5d883be29203960f7cf9cc0a5b */
+.global link_receive_task
+.type link_receive_task,@function
+link_receive_task:
+@slot link_receive_task 522
+    .zero 2
+
+/* 0x40383f80  gdma_start from ../../shared/sdk/idf/components/esp_driver_dma/src/gdma.c. */
+.section .source.iram_4_40383f80,"ax",@progbits
+
+/* 0x40383fc8  gptimer_default_isr from ../../shared/sdk/idf/components/esp_driver_gptimer/src/gptimer.c. */
+.section .source.iram_4_40383fc8,"ax",@progbits
+
+/* 0x40384080  select_notif_callback_isr from ../../shared/sdk/idf/components/esp_driver_uart/src/uart_vfs.c. */
+.section .source.iram_4_40384080,"ax",@progbits
+
+/* 0x40384158  gdma_ahb_hal_append from ../../shared/sdk/idf/components/esp_hal_dma/gdma_hal_ahb_v1.c. */
+.section .source.iram_4_40384158,"ax",@progbits
+
+/* 0x40384194  gdma_ahb_hal_clear_intr from c/leaves_01.c. */
+.section .source.iram_4_40384194,"ax",@progbits
+
+/* 0x403841b4  gdma_ahb_hal_get_eof_desc_addr from c/leaves_01.c. */
+.section .source.iram_4_403841b4,"ax",@progbits
+
+/* 0x403841e8  gdma_ahb_hal_is_tx_link_switch_event_supported from ../../shared/sdk/idf/components/esp_hal_dma/gdma_hal_ahb_v1.c. */
+.section .source.iram_4_403841e8,"ax",@progbits
+
+/* 0x403841f0  gdma_ahb_hal_read_intr_status from c/leaves_01.c. */
+.section .source.iram_4_403841f0,"ax",@progbits
+
+/* 0x40384228  gdma_ahb_hal_reset from c/leaves_01.c. */
+.section .source.iram_4_40384228,"ax",@progbits
+
+/* 0x4038427c  gdma_ahb_hal_start_with_desc from ../../shared/sdk/idf/components/esp_hal_dma/gdma_hal_ahb_v1.c. */
+.section .source.iram_4_4038427c,"ax",@progbits
+
+/* 0x403842e8  gdma_ahb_hal_stop from ../../shared/sdk/idf/components/esp_hal_dma/gdma_hal_ahb_v1.c. */
+.section .source.iram_4_403842e8,"ax",@progbits
+
+/* 0x40384324  gdma_hal_clear_intr from c/bindings_0.c. */
+.section .source.iram_4_40384324,"ax",@progbits
+
+/* 0x40384338  gdma_hal_start_with_desc from c/bindings_0.c. */
+.section .source.iram_4_40384338,"ax",@progbits
+
+/* 0x4038434c  ledc_hal_set_duty_start from ../../shared/sdk/idf/components/esp_hal_ledc/ledc_hal_iram.c. */
+.section .source.iram_4_4038434c,"ax",@progbits
+
+/* 0x40384374  ledc_hal_set_duty_int_part from ../../shared/sdk/idf/components/esp_hal_ledc/ledc_hal_iram.c. */
+.section .source.iram_4_40384374,"ax",@progbits
+
+/* 0x403843a8  ledc_hal_set_fade_param from ../../shared/sdk/idf/components/esp_hal_ledc/ledc_hal_iram.c. */
+.section .source.iram_4_403843a8,"ax",@progbits
+
+/* 0x40384440  ledc_hal_ls_channel_update from c/leaves.c. */
+.section .source.iram_4_40384440,"ax",@progbits
+
+/* 0x40384464  ledc_hal_set_hpoint from c/leaves.c. */
+.section .source.iram_4_40384464,"ax",@progbits
+
+/* 0x40384490  spi_flash_encryption_hal_enable from c/bindings_0.c. */
+.section .source.iram_4_40384490,"ax",@progbits
+
+/* 0x403844b4  spi_flash_encryption_hal_disable from c/bindings_0.c. */
+.section .source.iram_4_403844b4,"ax",@progbits
+
+/* Native entry 0x403844cc | 64 bytes in recovered ranges
+ * SHA-256 3110c141b7957d9a81c948197ca90d5d0d7bb38e963fc3dbf1be1126d0fef22e */
+.global spi_flash_encryption_hal_prepare
+.type spi_flash_encryption_hal_prepare,@function
+spi_flash_encryption_hal_prepare:
+@slot spi_flash_encryption_hal_prepare 64
+
+/* Native entry 0x4038450c | 34 bytes in recovered ranges
+ * SHA-256 5f3b29a8a55153341a6f51d01163c3fc4407bd79f4810d4319d886df2a0b8f36 */
+.global spi_flash_encryption_hal_done
+.type spi_flash_encryption_hal_done,@function
+spi_flash_encryption_hal_done:
+@slot spi_flash_encryption_hal_done 34
+    .zero 2
+
+/* 0x40384530  spi_flash_encryption_hal_destroy from c/bindings_0.c. */
+.section .source.iram_4_40384530,"ax",@progbits
+
+/* 0x40384540  spi_flash_encryption_hal_check from c/leaves.c. */
+.section .source.iram_4_40384540,"ax",@progbits
+
+/* 0x40384550  spi_flash_hal_gpspi_device_config from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_gpspi.c. */
+.section .source.iram_4_40384550,"ax",@progbits
+
+/* 0x40384694  spi_flash_hal_gpspi_configure_host_io_mode from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_gpspi.c. */
+.section .source.iram_4_40384694,"ax",@progbits
+
+/* 0x403848fc  spi_flash_hal_gpspi_common_command from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_gpspi.c. */
+.section .source.iram_4_403848fc,"ax",@progbits
+
+/* 0x40384b9c  spi_flash_hal_gpspi_read from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_gpspi.c. */
+.section .source.iram_4_40384b9c,"ax",@progbits
+
+/* 0x40384cc0  spi_flash_hal_gpspi_poll_cmd_done from c/leaves.c. */
+.section .source.iram_4_40384cc0,"ax",@progbits
+
+/* 0x40384cd0  spi_flash_hal_gpspi_supports_direct_write from ../src/legacy/drivers/spi_flash_hal_gpspi_supports_direct_write.c. */
+.section .source.iram_4_40384cd0,"ax",@progbits
+
+/* 0x40384cd8  spi_flash_hal_gpspi_supports_direct_read from ../src/legacy/drivers/spi_flash_hal_gpspi_supports_direct_read.c. */
+.section .source.iram_4_40384cd8,"ax",@progbits
+
+/* 0x40384ce0  spi_flash_hal_gpspi_check_status from c/leaves.c. */
+.section .source.iram_4_40384ce0,"ax",@progbits
+
+/* 0x40384cf4  spi_flash_hal_configure_host_io_mode from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_40384cf4,"ax",@progbits
+
+/* 0x40385030  spi_flash_hal_common_command from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_40385030,"ax",@progbits
+
+/* 0x4038523c  spi_flash_hal_read from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_4038523c,"ax",@progbits
+
+/* 0x40385324  spi_flash_hal_erase_chip from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_40385324,"ax",@progbits
+
+/* 0x4038534c  spi_flash_hal_erase_sector from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_4038534c,"ax",@progbits
+
+/* 0x403853bc  spi_flash_hal_erase_block from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_403853bc,"ax",@progbits
+
+/* 0x40385424  spi_flash_hal_program_page from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_40385424,"ax",@progbits
+
+/* 0x40385504  spi_flash_hal_set_write_protect from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_40385504,"ax",@progbits
+
+/* 0x4038553c  spi_flash_hal_setup_read_suspend from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_4038553c,"ax",@progbits
+
+/* 0x403855b0  spi_flash_hal_setup_auto_suspend_mode from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_403855b0,"ax",@progbits
+
+/* 0x40385744  spi_flash_hal_device_config from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_40385744,"ax",@progbits
+
+/* 0x403858d8  spi_flash_hal_poll_cmd_done from c/leaves.c. */
+.section .source.iram_4_403858d8,"ax",@progbits
+
+/* 0x403858e8  spi_flash_hal_check_status from c/leaves_01.c. */
+.section .source.iram_4_403858e8,"ax",@progbits
+
+/* 0x40385908  spi_flash_hal_resume from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_40385908,"ax",@progbits
+
+/* 0x4038592c  spi_flash_hal_suspend from ../../shared/sdk/idf/components/esp_hal_mspi/spi_flash_hal_iram.c. */
+.section .source.iram_4_4038592c,"ax",@progbits
+
+/* 0x40385950  systimer_hal_init from c/bindings_2.c. */
+.section .source.iram_4_40385950,"ax",@progbits
+
+/* 0x4038596c  systimer_hal_get_counter_value from ../../shared/sdk/idf/components/esp_hal_systimer/systimer_hal.c. */
+.section .source.iram_4_4038596c,"ax",@progbits
+
+/* 0x403859b4  systimer_hal_set_alarm_period from ../../shared/sdk/idf/components/esp_hal_systimer/systimer_hal.c. */
+.section .source.iram_4_403859b4,"ax",@progbits
+
+/* 0x40385a24  systimer_hal_counter_value_advance from ../../shared/sdk/idf/components/esp_hal_systimer/systimer_hal.c. */
+.section .source.iram_4_40385a24,"ax",@progbits
+
+/* 0x40385a7c  systimer_hal_select_alarm_mode from ../../shared/sdk/idf/components/esp_hal_systimer/systimer_hal.c. */
+.section .source.iram_4_40385a7c,"ax",@progbits
+
+/* 0x40385abc  systimer_hal_set_tick_rate_ops from c/leaves.c. */
+.section .source.iram_4_40385abc,"ax",@progbits
+
+/* 0x40385acc  systimer_hal_set_alarm_target from ../../shared/sdk/idf/components/esp_hal_systimer/systimer_hal.c. */
+.section .source.iram_4_40385acc,"ax",@progbits
+
+/* 0x40385b30  systimer_hal_enable_alarm_int from c/leaves.c. */
+.section .source.iram_4_40385b30,"ax",@progbits
+
+/* 0x40385b50  systimer_hal_enable_counter from c/leaves.c. */
+.section .source.iram_4_40385b50,"ax",@progbits
+
+/* 0x40385b74  systimer_hal_connect_alarm_counter from c/leaves.c. */
+.section .source.iram_4_40385b74,"ax",@progbits
+
+/* 0x40385b98  systimer_hal_counter_can_stall_by_cpu from ../../shared/sdk/idf/components/esp_hal_systimer/systimer_hal.c. */
+.section .source.iram_4_40385b98,"ax",@progbits
+
+/* 0x40385bd4  timer_hal_capture_and_get_counter_value from ../../shared/sdk/idf/components/esp_hal_timg/timer_hal.c. */
+.section .source.iram_4_40385bd4,"ax",@progbits
+
+/* 0x40385c10  uart_hal_txfifo_rst from c/bindings_1.c. */
+.section .source.iram_4_40385c10,"ax",@progbits
+
+/* 0x40385c38  uart_hal_rxfifo_rst from c/bindings_1.c. */
+.section .source.iram_4_40385c38,"ax",@progbits
+
+/* 0x40385c60  uart_hal_write_txfifo from ../../shared/sdk/idf/components/esp_hal_uart/uart_hal_iram.c. */
+.section .source.iram_4_40385c60,"ax",@progbits
+
+/* 0x40385c94  esp_cpu_compare_and_set from c/leaves.c. */
+.section .source.iram_4_40385c94,"ax",@progbits
+
+/* 0x40385ca8  esp_cpu_stall from ../../shared/sdk/idf/components/esp_hw_support/cpu.c. */
+.section .source.iram_4_40385ca8,"ax",@progbits
+
+/* 0x40385d14  esp_cpu_unstall from ../../shared/sdk/idf/components/esp_hw_support/cpu.c. */
+.section .source.iram_4_40385d14,"ax",@progbits
+
+/* 0x40385d64  esp_cpu_wait_for_intr from ../src/legacy/platform/esp_cpu_wait_for_intr.c. */
+.section .source.iram_4_40385d64,"ax",@progbits
+
+/* 0x40385d6c  esp_clk_tree_enable_src from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/esp_clk_tree.c. */
+.section .source.iram_4_40385d6c,"ax",@progbits
+
+/* 0x40385e74  esp_ptr_executable from ../src/legacy/memory/esp_ptr_executable.c. */
+.section .source.iram_4_40385e74,"ax",@progbits
+
+/* 0x40385ec4  esp_ptr_byte_accessible from ../src/legacy/memory/esp_ptr_byte_accessible.c. */
+.section .source.iram_4_40385ec4,"ax",@progbits
+
+/* 0x40385ef0  mspi_timing_config_set_flash_clock from ../../shared/sdk/idf/components/esp_hw_support/mspi/mspi_timing_tuning/port/esp32s3/mspi_timing_config.c. */
+.section .source.iram_4_40385ef0,"ax",@progbits
+
+/* 0x40385f64  mspi_timing_config_set_psram_clock from ../../shared/sdk/idf/components/esp_hw_support/mspi/mspi_timing_tuning/port/esp32s3/mspi_timing_config.c. */
+.section .source.iram_4_40385f64,"ax",@progbits
+
+/* 0x40385fbc  mspi_timing_change_speed_mode_cache_safe from ../../shared/sdk/idf/components/esp_hw_support/mspi/mspi_timing_tuning/mspi_timing_tuning.c. */
+.section .source.iram_4_40385fbc,"ax",@progbits
+
+/* 0x40385ff0  spi_timing_get_flash_timing_param from ../src/legacy/drivers/spi_timing_get_flash_timing_param.c. */
+.section .source.iram_4_40385ff0,"ax",@progbits
+
+/* 0x40385ff8  mspi_timing_set_pin_drive_strength from ../../shared/sdk/idf/components/esp_hw_support/mspi/mspi_timing_tuning/mspi_timing_tuning.c. */
+.section .source.iram_4_40385ff8,"ax",@progbits
+
+/* 0x4038607c  mspi_timing_flash_tuning from ../src/legacy/drivers/mspi_timing_flash_tuning.c. */
+.section .source.iram_4_4038607c,"ax",@progbits
+
+/* 0x40386084  spi_flash_timing_is_tuned from ../src/legacy/drivers/spi_flash_timing_is_tuned.c. */
+.section .source.iram_4_40386084,"ax",@progbits
+
+/* 0x4038608c  periph_rcc_acquire_enter from ../../shared/sdk/idf/components/esp_hw_support/periph_ctrl.c. */
+.section .source.iram_4_4038608c,"ax",@progbits
+
+/* 0x403860a8  periph_rcc_acquire_exit from ../../shared/sdk/idf/components/esp_hw_support/periph_ctrl.c. */
+.section .source.iram_4_403860a8,"ax",@progbits
+
+/* 0x403860c4  periph_rcc_enter from ../../shared/sdk/idf/components/esp_hw_support/periph_ctrl.c. */
+.section .source.iram_4_403860c4,"ax",@progbits
+
+/* 0x403860d8  periph_rcc_exit from ../src/legacy/platform/periph_rcc_exit.c. */
+.section .source.iram_4_403860d8,"ax",@progbits
+
+/* 0x403860e8  periph_rcc_release_enter from ../../shared/sdk/idf/components/esp_hw_support/periph_ctrl.c. */
+.section .source.iram_4_403860e8,"ax",@progbits
+
+/* 0x40386108  periph_rcc_release_exit from ../../shared/sdk/idf/components/esp_hw_support/periph_ctrl.c. */
+.section .source.iram_4_40386108,"ax",@progbits
+
+/* 0x40386120  regi2c_ctrl_read_reg_mask from ../../shared/sdk/idf/components/esp_hw_support/regi2c_ctrl.c. */
+.section .source.iram_4_40386120,"ax",@progbits
+
+/* 0x4038615c  regi2c_ctrl_write_reg from ../../shared/sdk/idf/components/esp_hw_support/regi2c_ctrl.c. */
+.section .source.iram_4_4038615c,"ax",@progbits
+
+/* 0x40386194  regi2c_ctrl_write_reg_mask from ../../shared/sdk/idf/components/esp_hw_support/regi2c_ctrl.c. */
+.section .source.iram_4_40386194,"ax",@progbits
+
+/* 0x403861d4  rtc_clk_32k_enable from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_403861d4,"ax",@progbits
+
+/* 0x403862a0  rtc_clk_32k_disable_external from c/bindings_1.c. */
+.section .source.iram_4_403862a0,"ax",@progbits
+
+/* 0x403862f0  rtc_clk_8m_enable from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_403862f0,"ax",@progbits
+
+/* 0x40386384  rtc_clk_8md256_enabled from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_40386384,"ax",@progbits
+
+/* 0x4038639c  rtc_clk_slow_src_set from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_4038639c,"ax",@progbits
+
+/* 0x40386450  rtc_clk_slow_src_get from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_40386450,"ax",@progbits
+
+/* 0x40386470  rtc_clk_slow_freq_get_hz from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_40386470,"ax",@progbits
+
+/* 0x40386498  rtc_clk_fast_src_set from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_40386498,"ax",@progbits
+
+/* 0x403864dc  rtc_clk_cpu_freq_mhz_to_config from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_403864dc,"ax",@progbits
+
+/* 0x4038653c  rtc_clk_cpu_freq_to_pll_mhz from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_4038653c,"ax",@progbits
+
+/* 0x4038673c  rtc_clk_cpu_freq_set_config from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_4038673c,"ax",@progbits
+
+/* 0x4038693c  rtc_clk_cpu_freq_set_xtal from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_clk.c. */
+.section .source.iram_4_4038693c,"ax",@progbits
+
+/* 0x40386964  rtc_dig_clk8m_enable from c/bindings_4.c. */
+.section .source.iram_4_40386964,"ax",@progbits
+
+/* 0x40386984  rtc_dig_clk8m_disable from c/bindings_4.c. */
+.section .source.iram_4_40386984,"ax",@progbits
+
+/* 0x403869a4  rtc_sleep_pu from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_sleep.c. */
+.section .source.iram_4_403869a4,"ax",@progbits
+
+/* 0x40386b18  rtc_clk_cal_internal from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_time.c. */
+.section .source.iram_4_40386b18,"ax",@progbits
+
+/* 0x40386ed8  rtc_clk_cal from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_time.c. */
+.section .source.iram_4_40386ed8,"ax",@progbits
+
+/* 0x40386f8c  rtc_time_us_to_slowclk from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_time.c. */
+.section .source.iram_4_40386f8c,"ax",@progbits
+
+/* 0x40387008  rtc_time_get from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_time.c. */
+.section .source.iram_4_40387008,"ax",@progbits
+
+/* 0x40387030  rtc_clk_freq_to_period from ../src/legacy/platform/rtc_clk_freq_cal.c. */
+.section .source.iram_4_40387030,"ax",@progbits
+
+/* 0x4038704c  enable_timer_group0_for_calibration from ../../shared/sdk/idf/components/esp_hw_support/port/esp32s3/rtc_time.c. */
+.section .source.iram_4_4038704c,"ax",@progbits
+
+/* 0x403870a8  systimer_ticks_to_us from c/leaves.c. */
+.section .source.iram_4_403870a8,"ax",@progbits
+
+/* 0x403870b8  systimer_us_to_ticks from c/leaves.c. */
+.section .source.iram_4_403870b8,"ax",@progbits
+
+/* 0x403870c8  abort from ../../shared/sdk/idf/components/esp_libc/src/abort.c. */
+.section .source.iram_4_403870c8,"ax",@progbits
+
+/* 0x40387160  __assert_func from ../../shared/sdk/idf/components/esp_libc/src/assert.c. */
+.section .source.iram_4_40387160,"ax",@progbits
+
+/* 0x403871b8  empty_callback_403871b8 from c/returns.c. */
+.section .source.iram_4_403871b8,"ax",@progbits
+
+/* 0x403871c0  malloc from c/bindings_0.c. */
+.section .source.iram_4_403871c0,"ax",@progbits
+
+/* 0x403871cc  realloc from ../../shared/sdk/idf/components/esp_libc/src/heap.c. */
+.section .source.iram_4_403871cc,"ax",@progbits
+
+/* 0x403871e0  free from c/bindings_0.c. */
+.section .source.iram_4_403871e0,"ax",@progbits
+
+/* 0x403871ec  calloc from ../../shared/sdk/idf/components/esp_libc/src/heap.c. */
+.section .source.iram_4_403871ec,"ax",@progbits
+
+/* 0x40387210  empty_callback_40387210 from c/returns.c. */
+.section .source.iram_4_40387210,"ax",@progbits
+
+/* 0x40387218  __atomic_fetch_and_8 from ../../shared/sdk/idf/components/esp_libc/src/stdatomic.c. */
+.section .source.iram_4_40387218,"ax",@progbits
+
+/* 0x40387254  __atomic_fetch_or_8 from ../../shared/sdk/idf/components/esp_libc/src/stdatomic.c. */
+.section .source.iram_4_40387254,"ax",@progbits
+
+/* 0x40387290  esp_cache_sync_ops_enter_critical_section from ../../shared/sdk/idf/components/esp_mm/esp_cache_msync.c. */
+.section .source.iram_4_40387290,"ax",@progbits
+
+/* 0x403872a4  esp_cache_sync_ops_exit_critical_section from ../src/legacy/memory/esp_cache_sync_ops_exit_critical_section.c. */
+.section .source.iram_4_403872a4,"ax",@progbits
+
+/* 0x403872b4  esp_cache_get_alignment from ../../shared/sdk/idf/components/esp_mm/esp_cache_msync.c. */
+.section .source.iram_4_403872b4,"ax",@progbits
+
+/* 0x403872f0  esp_cache_suspend_ext_mem_cache from ../../shared/sdk/idf/components/esp_mm/esp_cache_utils.c. */
+.section .source.iram_4_403872f0,"ax",@progbits
+
+/* 0x40387300  esp_cache_resume_ext_mem_cache from ../../shared/sdk/idf/components/esp_mm/esp_cache_utils.c. */
+.section .source.iram_4_40387300,"ax",@progbits
+
+/* 0x40387310  esp_cache_freeze_ext_mem_cache from ../../shared/sdk/idf/components/esp_mm/esp_cache_utils.c. */
+.section .source.iram_4_40387310,"ax",@progbits
+
+/* 0x40387320  esp_cache_unfreeze_ext_mem_cache from ../../shared/sdk/idf/components/esp_mm/esp_cache_utils.c. */
+.section .source.iram_4_40387320,"ax",@progbits
+
+/* 0x40387330  esp_cache_freeze_caches_disable_interrupts from ../../shared/sdk/idf/components/esp_mm/esp_cache_utils.c. */
+.section .source.iram_4_40387330,"ax",@progbits
+
+/* 0x40387370  esp_cache_unfreeze_caches_enable_interrupts from ../src/legacy/memory/esp_cache_unfreeze_caches_enable_interrupts.c. */
+.section .source.iram_4_40387370,"ax",@progbits
+
+/* 0x40387388  Cache_Suspend_ICache from ../src/legacy/memory/Cache_Suspend_ICache.c. */
+.section .source.iram_4_40387388,"ax",@progbits
+
+/* 0x403873a4  Cache_Suspend_DCache from ../src/legacy/memory/Cache_Suspend_DCache.c. */
+.section .source.iram_4_403873a4,"ax",@progbits
+
+/* 0x403873c8  Cache_Freeze_ICache_Enable from ../src/legacy/memory/Cache_Freeze_ICache_Enable.c. */
+.section .source.iram_4_403873c8,"ax",@progbits
+
+/* 0x403873e4  Cache_Freeze_DCache_Enable from ../src/legacy/memory/Cache_Freeze_DCache_Enable.c. */
+.section .source.iram_4_403873e4,"ax",@progbits
+
+/* 0x40387408  esp_rom_spiflash_cache_mode_config from ../../shared/sdk/idf/components/esp_rom/patches/esp_rom_spiflash.c. */
+.section .source.iram_4_40387408,"ax",@progbits
+
+/* 0x403874e4  esp_rom_install_uart_printf from ../../shared/sdk/idf/components/esp_rom/patches/esp_rom_sys.c. */
+.section .source.iram_4_403874e4,"ax",@progbits
+
+/* 0x40387508  esp_system_abort from ../src/legacy/platform/esp_system_abort.c. */
+.section .source.iram_4_40387508,"ax",@progbits
+
+/* 0x40387510  esp_vApplicationTickHook from ../../shared/sdk/idf/components/esp_system/freertos_hooks.c. */
+.section .source.iram_4_40387510,"ax",@progbits
+
+/* 0x40387534  panic_abort from ../src/legacy/platform/panic_abort.c. */
+.section .source.iram_4_40387534,"ax",@progbits
+@xtensa continuation_iram_4_24476
+    .zero 2
+
+/* 0x4038754c  esp_reset_reason_set_hint from ../../shared/sdk/idf/components/esp_system/port/soc/esp32s3/reset_reason.c. */
+.section .source.iram_4_4038754c,"ax",@progbits
+
+/* Native entry 0x40387578 | 9 bytes in recovered ranges
+ * SHA-256 6c92035bda8c3890c3d4e4583bee2e319c8c41a0b11e16d166df0f3511319106 */
+.global __stack_chk_fail
+.type __stack_chk_fail,@function
+__stack_chk_fail:
+@slot __stack_chk_fail 9
+    .zero 3
+
+/* 0x40387584  esp_restart_noos from ../../shared/sdk/idf/components/esp_system/port/soc/esp32s3/system_internal.c. */
+.section .source.iram_4_40387584,"ax",@progbits
+
+/* 0x403876cc  esp_system_reset_modules_on_exit from ../../shared/sdk/idf/components/esp_system/port/soc/esp32s3/system_internal.c. */
+.section .source.iram_4_403876cc,"ax",@progbits
+
+/* 0x403877a4  empty_callback_403877a4 from c/returns.c. */
+.section .source.iram_4_403877a4,"ax",@progbits
+
+/* 0x403877ac  prvCopyDataToQueue from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_403877ac,"ax",@progbits
+
+/* 0x40387830  prvNotifyQueueSetContainer from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387830,"ax",@progbits
+
+/* 0x40387898  xQueueGenericReset from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387898,"ax",@progbits
+
+/* 0x4038792c  xQueueGenericCreateStatic from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_4038792c,"ax",@progbits
+
+/* 0x40387998  xQueueGenericCreate from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387998,"ax",@progbits
+
+/* 0x403879e8  xQueueGetMutexHolder from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_403879e8,"ax",@progbits
+
+/* 0x40387a18  xQueueCreateCountingSemaphore from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387a18,"ax",@progbits
+
+/* 0x40387a54  xQueueGenericSend from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387a54,"ax",@progbits
+
+/* 0x40387b74  xQueueCreateMutex from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387b74,"ax",@progbits
+
+/* 0x40387bb4  xQueueGiveMutexRecursive from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387bb4,"ax",@progbits
+
+/* 0x40387bf0  xQueueCreateMutexStatic from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387bf0,"ax",@progbits
+
+/* 0x40387c50  xQueueGenericSendFromISR from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387c50,"ax",@progbits
+
+/* 0x40387d14  xQueueGiveFromISR from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387d14,"ax",@progbits
+
+/* 0x40387d98  xQueueReceive from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387d98,"ax",@progbits
+
+/* 0x40387e9c  xQueueSemaphoreTake from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387e9c,"ax",@progbits
+
+/* 0x40387fac  xQueueTakeMutexRecursive from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387fac,"ax",@progbits
+
+/* 0x40387fe4  xQueuePeek from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40387fe4,"ax",@progbits
+
+/* 0x403880e0  xQueueReceiveFromISR from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_403880e0,"ax",@progbits
+
+/* 0x4038815c  uxQueueMessagesWaiting from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_4038815c,"ax",@progbits
+
+/* 0x40388184  uxQueueMessagesWaitingFromISR from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_40388184,"ax",@progbits
+
+/* 0x4038819c  vQueueDelete from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/queue.c. */
+.section .source.iram_4_4038819c,"ax",@progbits
+
+/* 0x403881b8  prvIsYieldRequiredSMP from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403881b8,"ax",@progbits
+
+/* 0x40388288  prvAddCurrentTaskToDelayedList from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388288,"ax",@progbits
+
+/* 0x40388384  prvAddNewTaskToReadyList from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388384,"ax",@progbits
+
+/* 0x4038853c  prvInitialiseNewTask from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_4038853c,"ax",@progbits
+
+/* 0x403885c4  prvIdleTask from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403885c4,"ax",@progbits
+
+/* 0x40388690  vTaskDelete from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388690,"ax",@progbits
+
+/* 0x40388840  vTaskDelay from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388840,"ax",@progbits
+
+/* 0x403888a0  uxTaskPriorityGet from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403888a0,"ax",@progbits
+
+/* 0x403888d4  vTaskPrioritySet from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403888d4,"ax",@progbits
+
+/* 0x40388a1c  vTaskSuspendAll from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388a1c,"ax",@progbits
+
+/* 0x40388a4c  xTaskGetTickCount from c/bindings_0.c. */
+.section .source.iram_4_40388a4c,"ax",@progbits
+
+/* 0x40388a5c  xTaskGetTickCountFromISR from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388a5c,"ax",@progbits
+
+/* 0x40388a7c  pcTaskGetName from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388a7c,"ax",@progbits
+
+/* 0x40388ab0  xTaskIncrementTick from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388ab0,"ax",@progbits
+
+/* 0x40388d70  xTaskResumeAll from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388d70,"ax",@progbits
+
+/* 0x40388f98  vTaskSwitchContext from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40388f98,"ax",@progbits
+
+/* 0x403891c4  vTaskPlaceOnEventList from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403891c4,"ax",@progbits
+
+/* 0x40389208  xTaskRemoveFromEventList from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40389208,"ax",@progbits
+
+/* 0x403893cc  vTaskSetTimeOutState from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403893cc,"ax",@progbits
+
+/* 0x40389404  vTaskInternalSetTimeOutState from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40389404,"ax",@progbits
+
+/* 0x40389420  xTaskCheckForTimeOut from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40389420,"ax",@progbits
+
+/* 0x403894c4  xTaskGetCurrentTaskHandle from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403894c4,"ax",@progbits
+
+/* 0x403894e4  xTaskGetSchedulerState from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403894e4,"ax",@progbits
+
+/* 0x40389518  xTaskPriorityInherit from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40389518,"ax",@progbits
+
+/* 0x4038960c  xTaskPriorityDisinherit from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_4038960c,"ax",@progbits
+
+/* 0x403896d0  vTaskPriorityDisinheritAfterTimeout from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403896d0,"ax",@progbits
+
+/* 0x403897a4  pvTaskIncrementMutexHeldCount from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403897a4,"ax",@progbits
+
+/* 0x403897e8  ulTaskGenericNotifyTake from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_403897e8,"ax",@progbits
+
+/* 0x4038989c  xTaskGenericNotifyWait from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_4038989c,"ax",@progbits
+
+/* 0x4038997c  xTaskGenericNotify from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_4038997c,"ax",@progbits
+
+/* 0x40389ad8  xTaskGenericNotifyFromISR from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40389ad8,"ax",@progbits
+
+/* 0x40389cb0  vTaskGenericNotifyGiveFromISR from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40389cb0,"ax",@progbits
+
+/* 0x40389e38  xTaskIncrementTickOtherCores from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40389e38,"ax",@progbits
+
+/* 0x40389eac  xTaskCreatePinnedToCore from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40389eac,"ax",@progbits
+
+/* 0x40389f40  xTaskCreateStaticPinnedToCore from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_40389f40,"ax",@progbits
+
+/* 0x4038a008  vTaskStartScheduler from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_4038a008,"ax",@progbits
+
+/* 0x4038a0e0  xTaskGetCoreID from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_4038a0e0,"ax",@progbits
+
+/* 0x4038a108  xTaskGetIdleTaskHandleForCore from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_4038a108,"ax",@progbits
+
+/* 0x4038a12c  xTaskGetCurrentTaskHandleForCore from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_4038a12c,"ax",@progbits
+
+/* 0x4038a150  vTaskGetSnapshot from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/tasks.c. */
+.section .source.iram_4_4038a150,"ax",@progbits
+
+/* Native entry 0x4038a180 | 52 bytes in recovered ranges
+ * SHA-256 2b5406f599644d82ec0ab6012acc9e0624636c30fbff0c74ddef19d484410d3d */
+.global xPortStartScheduler
+.type xPortStartScheduler,@function
+xPortStartScheduler:
+@slot xPortStartScheduler 52
+
+/* 0x4038a1b4  pxPortInitialiseStack from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c. */
+.section .source.iram_4_4038a1b4,"ax",@progbits
+
+/* 0x4038a25c  xPortInIsrContext from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c. */
+.section .source.iram_4_4038a25c,"ax",@progbits
+
+/* 0x4038a280  xPortInterruptedFromISRContext from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c. */
+.section .source.iram_4_4038a280,"ax",@progbits
+
+/* 0x4038a298  xPortEnterCriticalTimeout from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c. */
+.section .source.iram_4_4038a298,"ax",@progbits
+
+/* 0x4038a3a8  vPortExitCritical from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c. */
+.section .source.iram_4_4038a3a8,"ax",@progbits
+
+/* 0x4038a410  vPortYieldOtherCore from c/bindings_0.c. */
+.section .source.iram_4_4038a410,"ax",@progbits
+
+/* 0x4038a41c  vApplicationStackOverflowHook from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c. */
+.section .source.iram_4_4038a41c,"ax",@progbits
+@xtensa continuation_iram_4_24730
+
+/* 0x4038a468  vPortTCBPreDeleteHook from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c. */
+.section .source.iram_4_4038a468,"ax",@progbits
+
+/* Native entry 0x4038a4c0 | 21 bytes in recovered ranges
+ * SHA-256 908fd3f1d180d556826cbfa4c0b839670a87f91f1887f39dbf92dcfb44b3ece4 */
+.global _frxt_setup_switch
+.type _frxt_setup_switch,@function
+_frxt_setup_switch:
+@slot _frxt_setup_switch 21
+    .zero 3
+
+/* Native entry 0x4038a4d8 | 68 bytes in recovered ranges
+ * SHA-256 3ac845d4d568b91950c27e85909db74fce40d6b4ee5c9ea186a6f33ff2c75089 */
+.global _frxt_int_enter
+.type _frxt_int_enter,@function
+_frxt_int_enter:
+@xtensa _frxt_int_enter
+
+/* Native entry 0x4038a51c | 80 bytes in recovered ranges
+ * SHA-256 c7c0eb3a7f6ef534c9e44c1086733a83f09a5ab49f85de64c582a55adc955510 */
+.global _frxt_int_exit
+.type _frxt_int_exit,@function
+_frxt_int_exit:
+@xtensa _frxt_int_exit
+
+/* Native entry 0x4038a56c | 116 bytes in recovered ranges
+ * SHA-256 3b37c864658d38e45517fac416483d7bdaa6c5a0982d40e9dced9174d0b19fb7 */
+.global _frxt_dispatch
+.type _frxt_dispatch,@function
+_frxt_dispatch:
+@xtensa _frxt_dispatch
+
+/* Native entry 0x4038a5e0 | 100 bytes in recovered ranges
+ * SHA-256 f3562b7e0573c07c19845217941262f3d2cb3b1dbd5aa7f09d12c3dc20a8791b */
+.global vPortYield
+.type vPortYield,@function
+vPortYield:
+@xtensa vPortYield
+
+/* Native entry 0x4038a644 | 52 bytes in recovered ranges
+ * SHA-256 5fd4878a4e9c668a6fc97ef28dfb7db35a7fb9e61fd8d8320c89b38806d1db35 */
+.global vPortYieldFromInt
+.type vPortYieldFromInt,@function
+vPortYieldFromInt:
+@xtensa vPortYieldFromInt
+
+/* Native entry 0x4038a678 | 64 bytes in recovered ranges
+ * SHA-256 777f791e899bfd210896dcc414046684741da508714e3c2ea43bf765c90b996c */
+.global _frxt_task_coproc_state
+.type _frxt_task_coproc_state,@function
+_frxt_task_coproc_state:
+@xtensa _frxt_task_coproc_state
+
+/* Native entry 0x4038a6b8 | 46 bytes in recovered ranges
+ * SHA-256 71d436a6073c8eb4ea660b2bfc7425b07d9290c016dbb53deef31fafc7935cb2 */
+.global _frxt_coproc_exc_hook
+.type _frxt_coproc_exc_hook,@function
+_frxt_coproc_exc_hook:
+@xtensa _frxt_coproc_exc_hook
+    .zero 2
+
+/* 0x4038a6e8  pvPortMalloc from ../../shared/sdk/idf/components/freertos/heap_idf.c. */
+.section .source.iram_4_4038a6e8,"ax",@progbits
+
+/* 0x4038a6fc  vPortFree from c/bindings_0.c. */
+.section .source.iram_4_4038a6fc,"ax",@progbits
+
+/* 0x4038a708  xPortCheckValidTCBMem from ../../shared/sdk/idf/components/freertos/heap_idf.c. */
+.section .source.iram_4_4038a708,"ax",@progbits
+
+/* 0x4038a74c  xPortcheckValidStackMem from ../../shared/sdk/idf/components/freertos/heap_idf.c. */
+.section .source.iram_4_4038a74c,"ax",@progbits
+
+/* 0x4038a790  vApplicationGetIdleTaskMemory from ../../shared/sdk/idf/components/freertos/port_common.c. */
+.section .source.iram_4_4038a790,"ax",@progbits
+
+/* 0x4038a7c8  SysTickIsrHandler from ../../shared/sdk/idf/components/freertos/port_systick.c. */
+.section .source.iram_4_4038a7c8,"ax",@progbits
+
+/* 0x4038a858  vSystimerSetup from ../../shared/sdk/idf/components/freertos/port_systick.c. */
+.section .source.iram_4_4038a858,"ax",@progbits
+
+/* 0x4038a988  vPortSetupTimer from c/bindings_0.c. */
+.section .source.iram_4_4038a988,"ax",@progbits
+
+/* 0x4038a990  xTimerCreateTimerTask from ../src/legacy/rtos/xTimerCreateTimerTask.c. */
+.section .source.iram_4_4038a990,"ax",@progbits
+
+/* 0x4038a998  vListInitialise from c/leaves.c. */
+.section .source.iram_4_4038a998,"ax",@progbits
+
+/* 0x4038a9bc  vListInitialiseItem from c/leaves.c. */
+.section .source.iram_4_4038a9bc,"ax",@progbits
+
+/* 0x4038a9c8  vListInsertEnd from c/leaves.c. */
+.section .source.iram_4_4038a9c8,"ax",@progbits
+
+/* 0x4038aa04  vListInsert from ../../shared/sdk/idf/components/freertos/FreeRTOS-Kernel/list.c. */
+.section .source.iram_4_4038aa04,"ax",@progbits
+
+/* 0x4038aa70  uxListRemove from c/leaves_01.c. */
+.section .source.iram_4_4038aa70,"ax",@progbits
+
+/* Native entry 0x4038aac4 | 6 bytes in recovered ranges
+ * SHA-256 607214b2e43d651bd3054c5eda7720e39a277b563fe44cd5d609027893ce7c1e */
+.global __ieee754_sqrtf
+.type __ieee754_sqrtf,@function
+__ieee754_sqrtf:
+@slot __ieee754_sqrtf 98
+    .zero 2
+
+/* 0x4038ab28  s_cache_hal_init_ctx from c/bindings_0.c. */
+.section .source.iram_4_4038ab28,"ax",@progbits
+
+/* 0x4038ab64  cache_hal_init from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038ab64,"ax",@progbits
+
+/* 0x4038ac00  cache_hal_disable from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038ac00,"ax",@progbits
+
+/* 0x4038ac28  cache_hal_enable from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038ac28,"ax",@progbits
+
+/* 0x4038ac60  cache_hal_suspend from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038ac60,"ax",@progbits
+
+/* 0x4038ac80  cache_hal_resume from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038ac80,"ax",@progbits
+
+/* 0x4038acb8  cache_hal_is_cache_enabled from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038acb8,"ax",@progbits
+
+/* 0x4038ad00  cache_hal_invalidate_addr from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038ad00,"ax",@progbits
+
+/* 0x4038ad40  cache_hal_freeze from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038ad40,"ax",@progbits
+
+/* 0x4038ad64  cache_hal_unfreeze from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038ad64,"ax",@progbits
+
+/* 0x4038ad8c  cache_hal_get_cache_line_size from ../../shared/sdk/idf/components/hal/cache_hal.c. */
+.section .source.iram_4_4038ad8c,"ax",@progbits
+
+/* 0x4038adc0  mmu_hal_ctx_init from c/bindings_0.c. */
+.section .source.iram_4_4038adc0,"ax",@progbits
+
+/* 0x4038add0  mmu_hal_map_region from ../../shared/sdk/idf/components/hal/mmu_hal.c. */
+.section .source.iram_4_4038add0,"ax",@progbits
+
+/* 0x4038ae5c  mmu_hal_unmap_region from ../../shared/sdk/idf/components/hal/mmu_hal.c. */
+.section .source.iram_4_4038ae5c,"ax",@progbits
+
+/* 0x4038aec4  mmu_hal_vaddr_to_paddr from ../../shared/sdk/idf/components/hal/mmu_hal.c. */
+.section .source.iram_4_4038aec4,"ax",@progbits
+
+/* 0x4038af14  mmu_hal_paddr_to_vaddr from ../../shared/sdk/idf/components/hal/mmu_hal.c. */
+.section .source.iram_4_4038af14,"ax",@progbits
+
+/* 0x4038af74  mmu_hal_check_valid_ext_vaddr_region from ../../shared/sdk/idf/components/hal/mmu_hal.c. */
+.section .source.iram_4_4038af74,"ax",@progbits
+
+/* 0x4038afbc  assert_valid_block from ../../shared/sdk/idf/components/heap/multi_heap.c. */
+.section .source.iram_4_4038afbc,"ax",@progbits
+
+/* 0x4038afd8  multi_heap_aligned_alloc_offs from ../../shared/sdk/idf/components/heap/multi_heap.c. */
+.section .source.iram_4_4038afd8,"ax",@progbits
+
+/* 0x4038b060  multi_heap_free from ../../shared/sdk/idf/components/heap/multi_heap.c. */
+.section .source.iram_4_4038b060,"ax",@progbits
+
+/* 0x4038b0b8  multi_heap_get_allocated_size from c/bindings_0.c. */
+.section .source.iram_4_4038b0b8,"ax",@progbits
+
+/* 0x4038b0c4  multi_heap_malloc from ../../shared/sdk/idf/components/heap/multi_heap.c. */
+.section .source.iram_4_4038b0c4,"ax",@progbits
+
+/* 0x4038b13c  multi_heap_realloc from ../../shared/sdk/idf/components/heap/multi_heap.c. */
+.section .source.iram_4_4038b13c,"ax",@progbits
+
+/* 0x4038b1b4  multi_heap_set_lock from c/leaves.c. */
+.section .source.iram_4_4038b1b4,"ax",@progbits
+
+/* 0x4038b1bc  tlsf_alloc_overhead from ../src/legacy/memory/tlsf_alloc_overhead.c. */
+.section .source.iram_4_4038b1bc,"ax",@progbits
+
+/* 0x4038b1c4  tlsf_block_size from c/leaves_03.c. */
+.section .source.iram_4_4038b1c4,"ax",@progbits
+
+/* 0x4038b1dc  tlsf_free from ../../shared/sdk/idf/components/heap/tlsf/tlsf.c. */
+.section .source.iram_4_4038b1dc,"ax",@progbits
+
+/* 0x4038b4d4  tlsf_get_pool from c/leaves.c. */
+.section .source.iram_4_4038b4d4,"ax",@progbits
+
+/* 0x4038b4e0  tlsf_malloc from ../../shared/sdk/idf/components/heap/tlsf/tlsf.c. */
+.section .source.iram_4_4038b4e0,"ax",@progbits
+
+/* 0x4038b7ac  tlsf_memalign_offs from ../../shared/sdk/idf/components/heap/tlsf/tlsf.c. */
+.section .source.iram_4_4038b7ac,"ax",@progbits
+
+/* 0x4038bc34  tlsf_realloc from ../../shared/sdk/idf/components/heap/tlsf/tlsf.c. */
+.section .source.iram_4_4038bc34,"ax",@progbits
+
+/* 0x4038bffc  tlsf_size from c/leaves_01.c. */
+.section .source.iram_4_4038bffc,"ax",@progbits
+
+/* 0x4038c008  esp_log from ../../shared/sdk/idf/components/log/src/log.c. */
+.section .source.iram_4_4038c008,"ax",@progbits
+
+/* 0x4038c074  esp_log_impl_lock_timeout from ../../shared/sdk/idf/components/log/src/os/log_lock.c. */
+.section .source.iram_4_4038c074,"ax",@progbits
+
+/* 0x4038c0a4  esp_log_impl_unlock from ../../shared/sdk/idf/components/log/src/os/log_lock.c. */
+.section .source.iram_4_4038c0a4,"ax",@progbits
+
+/* 0x4038c0c0  esp_log_timestamp from ../../shared/sdk/idf/components/log/src/os/log_timestamp.c. */
+.section .source.iram_4_4038c0c0,"ax",@progbits
+
+/* 0x4038c130  esp_log_level_get_timeout from ../../shared/sdk/idf/components/log/src/log_level/tag_log_level/tag_log_level.c. */
+.section .source.iram_4_4038c130,"ax",@progbits
+
+/* 0x4038c194  esp_log_util_set_cache_enabled_cb from c/bindings_0.c. */
+.section .source.iram_4_4038c194,"ax",@progbits
+
+/* Native entry 0x4038c1a0 | 208 bytes in recovered ranges
+ * SHA-256 4556eb7a4a6edc3848268429e6f85823c397b8b16268d24e9ddd2cf7124898d2 */
+.global host_enqueue_link_work
+.type host_enqueue_link_work,@function
+host_enqueue_link_work:
+@slot host_enqueue_link_work 208
+
+/* Native entry 0x4038c270 | 2804 bytes in recovered ranges
+ * SHA-256 1c3a0498c5020b4531eb48ad4ec5bf9d9bbd1a7e16281515b720de601cc4b198 */
+.global sub_4038c270
+.type sub_4038c270,@function
+sub_4038c270:
+@slot sub_4038c270 2845
+    .zero 3
+
+/* Native entry 0x4038cd90 | 161 bytes in recovered ranges
+ * SHA-256 3ad4900e38455b0b8a542e2970a8b537750720ea98a52aad9dd5b410f0986a34 */
+.global sub_4038cd90
+.type sub_4038cd90,@function
+sub_4038cd90:
+@slot sub_4038cd90 162
+    .zero 2
+
+/* Native entry 0x4038ce34 | 3876 bytes in recovered ranges
+ * SHA-256 ebfb2ac144e242d691f8d8e28cbfe1a1110f47021d850cc9ef3f06de8577c583 */
+.global sub_4038ce34
+.type sub_4038ce34,@function
+sub_4038ce34:
+@slot sub_4038ce34 3930
+    .zero 2
+
+/* Native entry 0x4038dd90 | 478 bytes in recovered ranges
+ * SHA-256 238e097261ff4a08f4add628e2eda6d1ae7f42fe3fba43411563b68fbb39c8d1 */
+.global vendor_rearm
+.type vendor_rearm,@function
+vendor_rearm:
+@slot vendor_rearm 482
+    .zero 2
+
+/* Native entry 0x4038df74 | 272 bytes in recovered ranges
+ * SHA-256 aa4d6a0a89e3f7538048aa1a63796f84fc33533fef8772fdaa3462288af7fafd */
+.global vendor_history_append
+.type vendor_history_append,@function
+vendor_history_append:
+@slot vendor_history_append 280
+
+/* Native entry 0x4038e08c | 66 bytes in recovered ranges
+ * SHA-256 0fbf626b8bc35f59d2a5a0c5f18d2bbb63d8d29b0770ee87011946defd3627ea */
+.global vendor_history_drop
+.type vendor_history_drop,@function
+vendor_history_drop:
+@slot vendor_history_drop 66
+    .zero 2
+
+/* Native entry 0x4038e0d0 | 879 bytes in recovered ranges
+ * SHA-256 1a10ae0563a3eb0771e0f3de9fc0b17a37e6dbda895479c00d71b325d45e3461 */
+.global sub_4038e0d0
+.type sub_4038e0d0,@function
+sub_4038e0d0:
+@slot sub_4038e0d0 894
+    .zero 2
+
+/* Native entry 0x4038e450 | 1191 bytes in recovered ranges
+ * SHA-256 6c5e243a9e2de2ae74d2d65ee9e530dac0e6973552af4b6c60f2dae8c81da26d */
+.global sub_4038e450
+.type sub_4038e450,@function
+sub_4038e450:
+@slot sub_4038e450 1208
+
+/* Native entry 0x4038e908 | 159 bytes in recovered ranges
+ * SHA-256 63584afb3beb2a7e799996126853f2d527b15e53e52947246bc1d60ec161e27c */
+.global vendor_sorted_indices
+.type vendor_sorted_indices,@function
+vendor_sorted_indices:
+@slot vendor_sorted_indices 162
+    .zero 2
+
+/* 0x4038e9ac  host_get_frame from c/bindings_0.c. */
+.section .source.iram_4_4038e9ac,"ax",@progbits
+
+/* 0x4038e9bc  app_4038e9bc_sub_4038e9bc from ../src/matched/helpers/sub_4038e9bc.c. */
+.section .source.iram_4_4038e9bc,"ax",@progbits
+
+/* 0x4038e9f0  get_4038e9f0 from c/bindings_0.c. */
+.section .source.iram_4_4038e9f0,"ax",@progbits
+
+/* 0x4038e9fc  get_4038e9fc from c/bindings_0.c. */
+.section .source.iram_4_4038e9fc,"ax",@progbits
+
+/* Native entry 0x4038ea08 | 92 bytes in recovered ranges
+ * SHA-256 a0bfb78752bb968646f7a4d65b6074407465d24be81df32817f0bffe33607fbb */
+.global sub_4038ea08
+.type sub_4038ea08,@function
+sub_4038ea08:
+@slot sub_4038ea08 92
+
+/* Native entry 0x4038ea64 | 375 bytes in recovered ranges
+ * SHA-256 660a0df978ee80befac9007a9e69cc1a8c07b075d206a4ff081da5c768c65c3d */
+.global vendor_interrupt_task
+.type vendor_interrupt_task,@function
+vendor_interrupt_task:
+@slot vendor_interrupt_task 378
+    .zero 2
+
+/* Native entry 0x4038ebe0 | 246 bytes in recovered ranges
+ * SHA-256 9b977ce46142956dd755fd98a74dc2abf456c08b8015236cd4762624442ebc69 */
+.global sub_4038ebe0
+.type sub_4038ebe0,@function
+sub_4038ebe0:
+@slot sub_4038ebe0 246
+    .zero 2
+
+/* Native entry 0x4038ecd8 | 479 bytes in recovered ranges
+ * SHA-256 0d58f5a8cf1e5a07d2b17749ea98b0b7f87bd8333c4eb90912c8f22960fc6566 */
+.global sub_4038ecd8
+.type sub_4038ecd8,@function
+sub_4038ecd8:
+@slot sub_4038ecd8 482
+    .zero 2
+
+/* Native entry 0x4038eebc | 448 bytes in recovered ranges
+ * SHA-256 91c0cb9bb07921f2a1864ce0767ceca6a25e018d0ba30d64cd52b12e9812ee9f */
+.global hid_rearm_with_credit_gate
+.type hid_rearm_with_credit_gate,@function
+hid_rearm_with_credit_gate:
+@slot hid_rearm_with_credit_gate 458
+    .zero 2
+
+/* Native entry 0x4038f088 | 936 bytes in recovered ranges
+ * SHA-256 9099f9a465913e9dcd8bb90cee42667d97860b310461ec9349bf04d2ed5a4187 */
+.global sub_4038f088
+.type sub_4038f088,@function
+sub_4038f088:
+@slot sub_4038f088 946
+    .zero 2
+
+/* Native entry 0x4038f43c | 76 bytes in recovered ranges
+ * SHA-256 0b8f8226c2f578f557b4854ee600fa4344941218edc1b6bc41806fc8b7a4fb4a */
+.global vendor_find_by_endpoint
+.type vendor_find_by_endpoint,@function
+vendor_find_by_endpoint:
+@slot vendor_find_by_endpoint 76
+
+/* 0x4038f488  app_4038f488_statistics_read_base_totals from ../src/matched/core/native/queue.c. */
+.section .source.iram_4_4038f488,"ax",@progbits
+
+/* Native entry 0x4038f49c | 691 bytes in recovered ranges
+ * SHA-256 f2f221abb1eebb132b546351605ea7c38f71eccb874bbefb5d2d009430e1bb39 */
+.global host_link_message
+.type host_link_message,@function
+host_link_message:
+@slot host_link_message 706
+    .zero 2
+
+/* Native entry 0x4038f760 | 110 bytes in recovered ranges
+ * SHA-256 eeec24725a866aa112390b855a90ea63934c0383812aebf95a9122349d4d03cd */
+.global sub_4038f760
+.type sub_4038f760,@function
+sub_4038f760:
+@slot sub_4038f760 110
+    .zero 2
+
+/* Native entry 0x4038f7d0 | 69 bytes in recovered ranges
+ * SHA-256 1dd3f16ab9b3058cfe7a32a8bec573f01ec447b69b8a67ca103235a53d0b8a0a */
+.global sub_4038f7d0
+.type sub_4038f7d0,@function
+sub_4038f7d0:
+@slot sub_4038f7d0 72
+
+/* Native entry 0x4038f818 | 828 bytes in recovered ranges
+ * SHA-256 5eb0f343aaa9a79ab6d36f71801f8233250e05e7817614fbb7df50485cf6571a */
+.global sub_4038f818
+.type sub_4038f818,@function
+sub_4038f818:
+@slot sub_4038f818 840
+
+/* Native entry 0x4038fb60 | 62 bytes in recovered ranges
+ * SHA-256 2aae4d29753c4aa75e3911ea141779de8321b9f2211716602627562081ddaf47 */
+.global sub_4038fb60
+.type sub_4038fb60,@function
+sub_4038fb60:
+@slot sub_4038fb60 62
+    .zero 2
+
+/* Native entry 0x4038fba0 | 1595 bytes in recovered ranges
+ * SHA-256 7a3b56ff21b6f42af99a1cf6e0310638def7e3ca35c611774fe4b862804841dc */
+.global sub_4038fba0
+.type sub_4038fba0,@function
+sub_4038fba0:
+@slot sub_4038fba0 1627
+    .zero 1
+
+/* Native entry 0x403901fc | 4038 bytes in recovered ranges
+ * SHA-256 38700e08140a8fc6b14e7134c566349c98b5fb05567173b1dac7ccae9c7ff61f */
+.global sub_403901fc
+.type sub_403901fc,@function
+sub_403901fc:
+@slot sub_403901fc 4080
+
+/* Native entry 0x403911ec | 306 bytes in recovered ranges
+ * SHA-256 c858ca426737f97ee83ee73eb89fd6167b723721696b4f80dc48a1f607f418d4 */
+.global sub_403911ec
+.type sub_403911ec,@function
+sub_403911ec:
+@slot sub_403911ec 310
+    .zero 2
+
+/* Native entry 0x40391324 | 111 bytes in recovered ranges
+ * SHA-256 090903ea393e9efab4ed06072735bf4467e69f5fdaad354d02216f6d4d95f4f7 */
+.global motion_delta_restore
+.type motion_delta_restore,@function
+motion_delta_restore:
+@slot motion_delta_restore 113
+    .zero 3
+
+/* Native entry 0x40391398 | 748 bytes in recovered ranges
+ * SHA-256 8a41c53726c6be94c4e0430cf84a39fbe4c04ee563fcfe66631f8fbe2bd1bd9b */
+.global sub_40391398
+.type sub_40391398,@function
+sub_40391398:
+@slot sub_40391398 754
+    .zero 2
+
+/* Native entry 0x4039168c | 164 bytes in recovered ranges
+ * SHA-256 ce9bfb18c6659be1342231ea4911706a2a7bdd640579a36553a9f4bee80d77cd */
+.global motion_complete_output
+.type motion_complete_output,@function
+motion_complete_output:
+@slot motion_complete_output 170
+    .zero 2
+
+/* Native entry 0x40391738 | 308 bytes in recovered ranges
+ * SHA-256 369468b04827237cd40546e197667f4e4fd86e58d93fe8d31985ec72882225b2 */
+.global sub_40391738
+.type sub_40391738,@function
+sub_40391738:
+@slot sub_40391738 310
+    .zero 2
+
+/* Native entry 0x40391870 | 82 bytes in recovered ranges
+ * SHA-256 df12fc7d1a6088cbac8872561d7bb2b386319b2be2febd30e448a1905958e26f */
+.global sub_40391870
+.type sub_40391870,@function
+sub_40391870:
+@slot sub_40391870 82
+    .zero 2
+
+/* 0x403918c4  host_frame_phase_threshold_ns from ../src/legacy/usb/host_frame_phase_threshold_ns.c. */
+.section .source.iram_4_403918c4,"ax",@progbits
+
+/* Native entry 0x403918e0 | 104 bytes in recovered ranges
+ * SHA-256 02b917ce2f6e87d6305e9683daa636d4c79709ad99057bc93d776c089bb7f1aa */
+.global host_recent_phase_within_tolerance
+.type host_recent_phase_within_tolerance,@function
+host_recent_phase_within_tolerance:
+@slot host_recent_phase_within_tolerance 105
+    .zero 3
+
+/* 0x4039194c  host_phase_gate_open from ../src/usb/streams.c. */
+.section .source.iram_4_4039194c,"ax",@progbits
+
+/* Native entry 0x4039196c | 467 bytes in recovered ranges
+ * SHA-256 e2cea00fe9ad4779eea39ba85bd5666e95e7039e05570da3a55c3bb0ae67b50d */
+.global hid_forward_task
+.type hid_forward_task,@function
+hid_forward_task:
+@slot hid_forward_task 475
+    .zero 1
+
+/* Native entry 0x40391b48 | 436 bytes in recovered ranges
+ * SHA-256 9b0dd99dd2b427dd92d039798f7d709da78b915e493d0328b8caf14b27bfd47a */
+.global sub_40391b48
+.type sub_40391b48,@function
+sub_40391b48:
+@slot sub_40391b48 436
+
+/* Native entry 0x40391cfc | 203 bytes in recovered ranges
+ * SHA-256 daed8008bb7b2487d7364845c5414dd9ee64439613b7c0d9a4862a2e60004d0f */
+.global sub_40391cfc
+.type sub_40391cfc,@function
+sub_40391cfc:
+@slot sub_40391cfc 203
+    .zero 1
+
+/* 0x40391dc8  get_40391dc8 from c/bindings_0.c. */
+.section .source.iram_4_40391dc8,"ax",@progbits
+
+/* Native entry 0x40391dd8 | 650 bytes in recovered ranges
+ * SHA-256 3ba085a8e597c728f922bc0882e8b33a0f35d2c1eaeb843e53457609a0d7c883 */
+.global motion_accumulate
+.type motion_accumulate,@function
+motion_accumulate:
+@slot motion_accumulate 662
+    .zero 2
+
+/* Native entry 0x40392070 | 83 bytes in recovered ranges
+ * SHA-256 45798ce8b2c226cc2d2c42bd11abc3304187a3197212f83816e5161dc8ff5bb5 */
+.global motion_pending
+.type motion_pending,@function
+motion_pending:
+@slot motion_pending 84
+
+/* Native entry 0x403920c4 | 1032 bytes in recovered ranges
+ * SHA-256 2f7685222425076fcfad7ecc15984d10996542f6323972d0b500c8dd988642a3 */
+.global sub_403920c4
+.type sub_403920c4,@function
+sub_403920c4:
+@slot sub_403920c4 1065
+    .zero 3
+
+/* Native entry 0x403924f0 | 86 bytes in recovered ranges
+ * SHA-256 33cd96a45d61418a767ad176f0c5678545d7a1d52c410865edb4121c3ae4cc48 */
+.global sub_403924f0
+.type sub_403924f0,@function
+sub_403924f0:
+@slot sub_403924f0 86
+    .zero 2
+
+/* 0x40392548  motion_input_program_ready from ../src/matched/core/native/vendor.c. */
+.section .source.iram_4_40392548,"ax",@progbits
+
+/* Native entry 0x40392578 | 66 bytes in recovered ranges
+ * SHA-256 5d9fe09a41d0c71b0a33eecf1314c2c76486c7c296b245fc8f0997c9dbc22333 */
+.global sub_40392578
+.type sub_40392578,@function
+sub_40392578:
+@slot sub_40392578 66
+    .zero 2
+
+/* Native entry 0x403925bc | 131 bytes in recovered ranges
+ * SHA-256 ef301560be8f0d3f360ed290f710a6e55becefbd30fb3d33a1af99157abdb5de */
+.global sub_403925bc
+.type sub_403925bc,@function
+sub_403925bc:
+@slot sub_403925bc 132
+
+/* Native entry 0x40392640 | 80 bytes in recovered ranges
+ * SHA-256 c8b9145d32a377d51334271f3811fda9937eae1855f4e02fd6d38715314e4659 */
+.global sub_40392640
+.type sub_40392640,@function
+sub_40392640:
+@slot sub_40392640 80
+
+/* 0x40392690  motion_program_ready from c/bindings_0.c. */
+.section .source.iram_4_40392690,"ax",@progbits
+
+/* 0x403926a4  motion_wake_worker from ../src/matched/core/native/link_state.c. */
+.section .source.iram_4_403926a4,"ax",@progbits
+
+/* 0x403926bc  check_chip_pointer_default from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_403926bc,"ax",@progbits
+
+/* 0x403926e0  detect_spi_flash_chip from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_403926e0,"ax",@progbits
+
+/* 0x40392760  esp_flash_chip_driver_initialized from c/leaves.c. */
+.section .source.iram_4_40392760,"ax",@progbits
+
+/* 0x4039276c  esp_flash_erase_region from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_4039276c,"ax",@progbits
+
+/* 0x403929f0  esp_flash_get_physical_size from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_403929f0,"ax",@progbits
+
+/* 0x40392a80  esp_flash_init_main from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_40392a80,"ax",@progbits
+
+/* 0x40392c20  esp_flash_is_quad_mode from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_40392c20,"ax",@progbits
+
+/* 0x40392c40  esp_flash_read from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_40392c40,"ax",@progbits
+
+/* Native entry 0x40392db8 | 149 bytes in recovered ranges
+ * SHA-256 e33b36c978821fab535a7e235478f219dd610df828ce5462b17d81b0eeed344e */
+.global esp_flash_read_encrypted
+.type esp_flash_read_encrypted,@function
+esp_flash_read_encrypted:
+@slot esp_flash_read_encrypted 152
+
+/* 0x40392e50  esp_flash_write from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_40392e50,"ax",@progbits
+
+/* Native entry 0x40392fec | 616 bytes in recovered ranges
+ * SHA-256 5a7e4720d711cc7fb75811c70a7834506fc27980da998312906a8bedc7d80c27 */
+.global esp_flash_write_encrypted
+.type esp_flash_write_encrypted,@function
+esp_flash_write_encrypted:
+@slot esp_flash_write_encrypted 622
+    .zero 2
+
+/* 0x4039325c  flash_end_flush_cache from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_4039325c,"ax",@progbits
+
+/* 0x403932ac  spiflash_end_default from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_403932ac,"ax",@progbits
+
+/* 0x403932cc  spiflash_start_core from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_403932cc,"ax",@progbits
+
+/* 0x40393330  spiflash_start_prog from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_40393330,"ax",@progbits
+
+/* 0x40393344  spiflash_start_read from ../../shared/sdk/idf/components/spi_flash/esp_flash_api.c. */
+.section .source.iram_4_40393344,"ax",@progbits
+
+/* 0x40393358  spi_flash_needs_reset_check from ../../shared/sdk/idf/components/spi_flash/flash_brownout_hook.c. */
+.section .source.iram_4_40393358,"ax",@progbits
+
+/* 0x40393370  spi_flash_set_erasing_flag from c/bindings_0.c. */
+.section .source.iram_4_40393370,"ax",@progbits
+
+/* 0x4039337c  spi_flash_brownout_need_reset from ../../shared/sdk/idf/components/spi_flash/flash_brownout_hook.c. */
+.section .source.iram_4_4039337c,"ax",@progbits
+
+/* 0x40393390  memspi_host_read_status_hs from ../../shared/sdk/idf/components/spi_flash/memspi_host_driver.c. */
+.section .source.iram_4_40393390,"ax",@progbits
+
+/* 0x403933f0  memspi_host_erase_chip from ../../shared/sdk/idf/components/spi_flash/memspi_host_driver.c. */
+.section .source.iram_4_403933f0,"ax",@progbits
+
+/* 0x40393434  memspi_host_set_write_protect from ../../shared/sdk/idf/components/spi_flash/memspi_host_driver.c. */
+.section .source.iram_4_40393434,"ax",@progbits
+
+/* 0x40393480  memspi_host_read_id_hs from ../../shared/sdk/idf/components/spi_flash/memspi_host_driver.c. */
+.section .source.iram_4_40393480,"ax",@progbits
+
+/* 0x40393534  memspi_host_flush_cache from ../../shared/sdk/idf/components/spi_flash/memspi_host_driver.c. */
+.section .source.iram_4_40393534,"ax",@progbits
+
+/* 0x40393550  memspi_host_program_page from ../../shared/sdk/idf/components/spi_flash/memspi_host_driver.c. */
+.section .source.iram_4_40393550,"ax",@progbits
+
+/* 0x403935b8  memspi_host_erase_sector from ../../shared/sdk/idf/components/spi_flash/memspi_host_driver.c. */
+.section .source.iram_4_403935b8,"ax",@progbits
+
+/* 0x40393618  memspi_host_erase_block from ../../shared/sdk/idf/components/spi_flash/memspi_host_driver.c. */
+.section .source.iram_4_40393618,"ax",@progbits
+
+/* 0x40393678  memspi_host_init_pointers from ../../shared/sdk/idf/components/spi_flash/memspi_host_driver.c. */
+.section .source.iram_4_40393678,"ax",@progbits
+
+/* 0x403936e0  memspi_host_write_data_slicer from c/leaves_02.c. */
+.section .source.iram_4_403936e0,"ax",@progbits
+
+/* 0x40393718  memspi_host_read_data_slicer from c/leaves_01.c. */
+.section .source.iram_4_40393718,"ax",@progbits
+
+/* 0x40393748  spi_flash_chip_boya_probe from ../src/legacy/drivers/spi_flash_chip_boya_probe.c. */
+.section .source.iram_4_40393748,"ax",@progbits
+
+/* 0x40393764  spi_flash_chip_boya_get_caps from ../src/legacy/drivers/spi_flash_chip_boya_get_caps.c. */
+.section .source.iram_4_40393764,"ax",@progbits
+
+/* 0x4039376c  spi_flash_chip_gd_detect_size from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_gd.c. */
+.section .source.iram_4_4039376c,"ax",@progbits
+
+/* 0x403937a0  spi_flash_chip_gd_suspend_cmd_conf from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_gd.c. */
+.section .source.iram_4_403937a0,"ax",@progbits
+
+/* 0x403937e0  spi_flash_chip_gd_get_io_mode from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_gd.c. */
+.section .source.iram_4_403937e0,"ax",@progbits
+
+/* 0x40393820  spi_flash_chip_gd_probe from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_gd.c. */
+.section .source.iram_4_40393820,"ax",@progbits
+
+/* 0x40393854  spi_flash_chip_gd_set_io_mode from ../src/legacy/drivers/spi_flash_chip_gd_set_io_mode.c. */
+.section .source.iram_4_40393854,"ax",@progbits
+
+/* 0x40393890  spi_flash_chip_gd_get_caps from c/leaves.c. */
+.section .source.iram_4_40393890,"ax",@progbits
+
+/* 0x403938a4  spi_flash_chip_generic_detect_size from ../src/legacy/drivers/spi_flash_chip_generic_detect_size.c. */
+.section .source.iram_4_403938a4,"ax",@progbits
+
+/* 0x403938e4  spi_flash_chip_generic_reset from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_403938e4,"ax",@progbits
+
+/* 0x40393970  spi_flash_chip_generic_set_write_protect from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40393970,"ax",@progbits
+
+/* 0x403939e8  spi_flash_chip_generic_wait_idle from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_403939e8,"ax",@progbits
+
+/* 0x40393a88  spi_flash_chip_generic_config_host_io_mode from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40393a88,"ax",@progbits
+
+/* 0x40393bd0  spi_flash_chip_generic_get_caps from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40393bd0,"ax",@progbits
+
+/* 0x40393c6c  spi_flash_chip_generic_suspend_cmd_conf from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40393c6c,"ax",@progbits
+
+/* 0x40393cac  spi_flash_chip_generic_read from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40393cac,"ax",@progbits
+
+/* 0x40393d88  spi_flash_chip_generic_write from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40393d88,"ax",@progbits
+
+/* 0x40393e3c  spi_flash_chip_generic_yield from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40393e3c,"ax",@progbits
+
+/* 0x40393eac  spi_flash_chip_generic_read_unique_id from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40393eac,"ax",@progbits
+
+/* Native entry 0x40393f6c | 195 bytes in recovered ranges
+ * SHA-256 510de4d0db019c9e4bfc28a5cc7ccd4473e05f74e3f6b2cf6141f1b07de67346 */
+.global spi_flash_chip_generic_write_encrypted
+.type spi_flash_chip_generic_write_encrypted,@function
+spi_flash_chip_generic_write_encrypted:
+@slot spi_flash_chip_generic_write_encrypted 200
+
+/* 0x40394034  spi_flash_chip_generic_get_write_protect from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40394034,"ax",@progbits
+
+/* 0x4039408c  spi_flash_chip_generic_erase_block from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_4039408c,"ax",@progbits
+
+/* 0x40394170  spi_flash_chip_generic_erase_sector from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40394170,"ax",@progbits
+
+/* 0x40394254  spi_flash_chip_generic_page_program from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40394254,"ax",@progbits
+
+/* 0x40394324  spi_flash_common_write_status_16b_wrsr from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40394324,"ax",@progbits
+
+/* 0x40394378  spi_flash_chip_generic_get_io_mode from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40394378,"ax",@progbits
+
+/* 0x403943dc  spi_flash_common_read_status_16b_rdsr_rdsr2 from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_403943dc,"ax",@progbits
+
+/* 0x40394488  spi_flash_common_read_status_8b_rdsr2 from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40394488,"ax",@progbits
+
+/* 0x403944e0  spi_flash_common_read_status_8b_rdsr from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_403944e0,"ax",@progbits
+
+/* 0x40394538  spi_flash_common_write_status_8b_wrsr from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40394538,"ax",@progbits
+
+/* 0x4039458c  spi_flash_common_write_status_8b_wrsr2 from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_4039458c,"ax",@progbits
+
+/* 0x403945e0  spi_flash_common_set_io_mode from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_403945e0,"ax",@progbits
+
+/* 0x40394690  spi_flash_chip_generic_set_io_mode from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_40394690,"ax",@progbits
+
+/* 0x403946a8  spi_flash_chip_generic_probe from ../src/legacy/drivers/spi_flash_chip_generic_probe.c. */
+.section .source.iram_4_403946a8,"ax",@progbits
+
+/* 0x403946b0  spi_flash_chip_generic_erase_chip from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_generic.c. */
+.section .source.iram_4_403946b0,"ax",@progbits
+
+/* 0x40394738  spi_flash_chip_generic_read_reg from c/bindings_0.c. */
+.section .source.iram_4_40394738,"ax",@progbits
+
+/* 0x4039474c  spi_flash_chip_generic_read_unique_id_none from ../src/legacy/drivers/spi_flash_chip_mxic_read_unique_id.c. */
+.section .source.iram_4_4039474c,"ax",@progbits
+
+/* 0x40394754  spi_flash_chip_issi_probe from ../src/legacy/drivers/spi_flash_chip_issi_probe.c. */
+.section .source.iram_4_40394754,"ax",@progbits
+
+/* 0x40394770  spi_flash_chip_issi_set_io_mode from c/bindings_0.c. */
+.section .source.iram_4_40394770,"ax",@progbits
+
+/* 0x40394784  spi_flash_chip_issi_get_io_mode from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_issi.c. */
+.section .source.iram_4_40394784,"ax",@progbits
+
+/* 0x403947c4  spi_flash_chip_issi_get_caps from ../src/legacy/drivers/spi_flash_chip_issi_get_caps.c. */
+.section .source.iram_4_403947c4,"ax",@progbits
+
+/* 0x403947cc  spi_flash_chip_mxic_detect_size from ../src/legacy/drivers/spi_flash_chip_mxic_detect_size.c. */
+.section .source.iram_4_403947cc,"ax",@progbits
+
+/* 0x4039480c  spi_flash_chip_mxic_probe from c/leaves_01.c. */
+.section .source.iram_4_4039480c,"ax",@progbits
+
+/* 0x4039482c  spi_flash_chip_mxic_get_caps from ../src/legacy/drivers/spi_flash_chip_mxic_get_caps.c. */
+.section .source.iram_4_4039482c,"ax",@progbits
+
+/* 0x40394834  spi_flash_chip_mxic_opi_detect_size from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394834,"ax",@progbits
+
+/* 0x40394868  spi_flash_chip_mxic_opi_set_write_protect from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394868,"ax",@progbits
+
+/* 0x403948fc  spi_flash_chip_mxic_opi_erase_chip from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_403948fc,"ax",@progbits
+
+/* 0x403949ac  spi_flash_chip_mxic_opi_erase_sector from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_403949ac,"ax",@progbits
+
+/* 0x40394a68  spi_flash_chip_mxic_opi_erase_block from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394a68,"ax",@progbits
+
+/* 0x40394b24  spi_flash_chip_xmic_opi_config_host_io_mode from ../src/legacy/drivers/spi_flash_chip_mxic_opi_config_host_io_mode.c. */
+.section .source.iram_4_40394b24,"ax",@progbits
+
+/* 0x40394b58  spi_flash_chip_mxic_opi_write from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394b58,"ax",@progbits
+
+/* 0x40394c0c  spi_flash_chip_mxic_opi_page_program from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394c0c,"ax",@progbits
+
+/* 0x40394cc0  spi_flash_chip_mxic_opi_read_id from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394cc0,"ax",@progbits
+
+/* 0x40394dc4  spi_flash_chip_mxic_opi_get_write_protect from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394dc4,"ax",@progbits
+
+/* 0x40394e1c  spi_flash_chip_mxic_opi_read_reg from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394e1c,"ax",@progbits
+
+/* 0x40394ea0  spi_flash_chip_mxic_opi_get_io_mode from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394ea0,"ax",@progbits
+
+/* 0x40394f48  spi_flash_chip_mxic_opi_probe from c/leaves.c. */
+.section .source.iram_4_40394f48,"ax",@progbits
+
+/* 0x40394f64  spi_flash_chip_mxic_opi_get_caps from ../src/legacy/drivers/spi_flash_chip_mxic_opi_get_caps.c. */
+.section .source.iram_4_40394f64,"ax",@progbits
+
+/* 0x40394f6c  spi_flash_chip_xmic_opi_set_io_mode from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_mxic_opi.c. */
+.section .source.iram_4_40394f6c,"ax",@progbits
+
+/* 0x40394f74  spi_flash_chip_th_probe from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_th.c. */
+.section .source.iram_4_40394f74,"ax",@progbits
+
+/* 0x40394f90  spi_flash_chip_th_get_caps from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_th.c. */
+.section .source.iram_4_40394f90,"ax",@progbits
+
+/* 0x40394f98  spi_flash_chip_winbond_suspend_cmd_conf from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_winbond.c. */
+.section .source.iram_4_40394f98,"ax",@progbits
+
+/* 0x40394fd8  spi_flash_chip_winbond_read from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_winbond.c. */
+.section .source.iram_4_40394fd8,"ax",@progbits
+
+/* 0x403950b4  spi_flash_chip_winbond_erase_block from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_winbond.c. */
+.section .source.iram_4_403950b4,"ax",@progbits
+
+/* 0x403951b8  spi_flash_chip_winbond_erase_sector from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_winbond.c. */
+.section .source.iram_4_403951b8,"ax",@progbits
+
+/* 0x403952bc  spi_flash_chip_winbond_page_program from ../../shared/sdk/idf/components/spi_flash/spi_flash_chip_winbond.c. */
+.section .source.iram_4_403952bc,"ax",@progbits
+
+/* 0x4039537c  spi_flash_chip_winbond_probe from c/leaves_01.c. */
+.section .source.iram_4_4039537c,"ax",@progbits
+
+/* 0x40395394  spi_flash_chip_winbond_get_caps from c/leaves.c. */
+.section .source.iram_4_40395394,"ax",@progbits
+
+/* 0x403953a8  spi_flash_enable_high_performance_mode from ../src/legacy/drivers/spi_flash_enable_high_performance_mode.c. */
+.section .source.iram_4_403953a8,"ax",@progbits
+
+/* 0x403953b0  s_probe_mxic_chip from ../../shared/sdk/idf/components/spi_flash/esp32s3/spi_flash_oct_flash_init.c. */
+.section .source.iram_4_403953b0,"ax",@progbits
+
+/* 0x403953f4  s_mxic_set_required_regs from ../src/legacy/drivers/mxic_disable_dtr_byte_swaps.c. */
+.section .source.iram_4_403953f4,"ax",@progbits
+
+/* 0x40395414  s_flash_init_mxic from ../../shared/sdk/idf/components/spi_flash/esp32s3/spi_flash_oct_flash_init.c. */
+.section .source.iram_4_40395414,"ax",@progbits
+
+/* 0x4039557c  esp_opiflash_init from ../../shared/sdk/idf/components/spi_flash/esp32s3/spi_flash_oct_flash_init.c. */
+.section .source.iram_4_4039557c,"ax",@progbits
+
+/* 0x40395608  delay_us from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_app.c. */
+.section .source.iram_4_40395608,"ax",@progbits
+
+/* 0x40395618  get_buffer_malloc from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_app.c. */
+.section .source.iram_4_40395618,"ax",@progbits
+
+/* 0x40395654  main_flash_op_status from c/bindings_0.c. */
+.section .source.iram_4_40395654,"ax",@progbits
+
+/* 0x40395660  main_flash_region_protected from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_app.c. */
+.section .source.iram_4_40395660,"ax",@progbits
+
+/* 0x4039568c  release_buffer_malloc from c/bindings_0.c. */
+.section .source.iram_4_4039568c,"ax",@progbits
+
+/* 0x40395698  spi_flash_os_check_yield from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_app.c. */
+.section .source.iram_4_40395698,"ax",@progbits
+
+/* 0x403956dc  spi_flash_os_yield from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_app.c. */
+.section .source.iram_4_403956dc,"ax",@progbits
+
+/* 0x403956f4  delay_us_403956f4 from ../../shared/sdk/idf/components/spi_flash/spi_flash_os_func_noos.c. */
+.section .source.iram_4_403956f4,"ax",@progbits
+
+/* 0x40395704  get_vfs_upper_bound from c/bindings_0.c. */
+.section .source.iram_4_40395704,"ax",@progbits
+
+/* 0x40395710  esp_vfs_select_triggered_isr from ../../shared/sdk/idf/components/vfs/vfs_calls.c. */
+.section .source.iram_4_40395710,"ax",@progbits
+
+/* Native entry 0x40395764 | 269 bytes in recovered ranges
+ * SHA-256 45bd997eff19331c3981ea45063a2b23854c7dddb0ff282707a4d4cc7cbf084a */
+.global xthal_window_spill_nw
+.type xthal_window_spill_nw,@function
+xthal_window_spill_nw:
+@xtensa xthal_window_spill_nw
+    .zero 3
+
+/* Native entry 0x40395878 | 35 bytes in recovered ranges
+ * SHA-256 3c43f69e924dfd11b67dc5897c42dbcc3dc01e807a8ef79db7677e5d8ea890e0 */
+.global xthal_window_spill
+.type xthal_window_spill,@function
+xthal_window_spill:
+@xtensa xthal_window_spill
+    .zero 1
+
+/* Native entry 0x4039589c | 8 bytes in recovered ranges
+ * SHA-256 5bf0f4e47fc42eeb56633ac4b716338fd8141b93dc5e290ad755c263e5f20e56 */
+.global sub_4039589c
+.type sub_4039589c,@function
+sub_4039589c:
+@slot sub_4039589c 8
+
+/* Native entry 0x403958a4 | 47 bytes in recovered ranges
+ * SHA-256 a46f489283cc93bf7b7deaa7cbad5acda15c46be66ee9f030803fa3ddd4fcc82 */
+.global xthal_restore_extra_nw
+.type xthal_restore_extra_nw,@function
+xthal_restore_extra_nw:
+@xtensa xthal_restore_extra_nw
+    .zero 1
+
+/* Native entry 0x403958d4 | 47 bytes in recovered ranges
+ * SHA-256 b8545114bdbd12d28b9d4295ec8caf578ab239c4322e3c87b933075424d91cc0 */
+.global xthal_save_extra_nw
+.type xthal_save_extra_nw,@function
+xthal_save_extra_nw:
+@xtensa xthal_save_extra_nw
+    .zero 1
+
+/* Native entry 0x40395904 | 165 bytes in recovered ranges
+ * SHA-256 2d971df33ba2c6fd2343c2c6f06844b71dd8fa356aae15385ba9879ed08a26f0 */
+.global _xt_context_save
+.type _xt_context_save,@function
+_xt_context_save:
+@xtensa _xt_context_save
+    .zero 3
+
+/* Native entry 0x403959ac | 67 bytes in recovered ranges
+ * SHA-256 66872af82d214d04f13a97820460ede278c9908795f02095c4c3af74a9878375 */
+.global _xt_context_restore
+.type _xt_context_restore,@function
+_xt_context_restore:
+@xtensa _xt_context_restore
+    .zero 1
+
+/* Native entry 0x403959f0 | 21 bytes in recovered ranges
+ * SHA-256 2cd628413329965dafd2bfeecccf54fc0e0d2b1cec0a516779d431011e71d377 */
+.global _xt_coproc_init
+.type _xt_coproc_init,@function
+_xt_coproc_init:
+@slot _xt_coproc_init 21
+    .zero 3
+
+/* Native entry 0x40395a08 | 65 bytes in recovered ranges
+ * SHA-256 bec756464935604dc4b9514257a9ed65526f69868fcb44153db34d714769c3b1 */
+.global _xt_coproc_release
+.type _xt_coproc_release,@function
+_xt_coproc_release:
+@xtensa _xt_coproc_release
+    .zero 3
+
+/* Native entry 0x40395a4c | 38 bytes in recovered ranges
+ * SHA-256 f54462b5892b27bb95ec853cc0bbc89d7dc7b6266727e5e75044b28d6d6f18f8 */
+.global _xt_coproc_savecs
+.type _xt_coproc_savecs,@function
+_xt_coproc_savecs:
+@xtensa _xt_coproc_savecs
+    .zero 2
+
+/* Native entry 0x40395a74 | 38 bytes in recovered ranges
+ * SHA-256 e8dad541b82144ba2c55ec0fb7c552c1204e449015d9faa379951d2eabd080fa */
+.global _xt_coproc_restorecs
+.type _xt_coproc_restorecs,@function
+_xt_coproc_restorecs:
+@xtensa _xt_coproc_restorecs
+    .zero 2
+
+/* Native entry 0x40395a9c | 24 bytes in recovered ranges
+ * SHA-256 bcccc147325dd13e6344c73af64329090a11c380a898efef542cb4d7f1d6a8f4 */
+.global xt_ints_on
+.type xt_ints_on,@function
+xt_ints_on:
+@slot xt_ints_on 24
+
+/* Native entry 0x40395ab4 | 27 bytes in recovered ranges
+ * SHA-256 b5287bc6ea6fbef10d28fc3f13b4db268833c4786075db9deeeb074f012e6298 */
+.global xt_ints_off
+.type xt_ints_off,@function
+xt_ints_off:
+@slot xt_ints_off 27
+    .zero 1

@@ -1,0 +1,1802 @@
+{
+  "d4037df38": {
+    "key": "d4037df38",
+    "role": "device",
+    "pc": "0x4037df38",
+    "name": "input_apply_four_deltas",
+    "path": "controller/delta_delivery.c",
+    "ret": "void",
+    "params": "int x, int y, int wheel, int pan"
+  },
+  "d42028bbc": {
+    "key": "d42028bbc",
+    "role": "device",
+    "pc": "0x42028bbc",
+    "name": "feedback_group_active",
+    "path": "controller/feedback.c",
+    "ret": "int",
+    "params": "const volatile feedback_group *group"
+  },
+  "d42028c00": {
+    "key": "d42028c00",
+    "role": "device",
+    "pc": "0x42028c00",
+    "name": "feedback_write_indicator",
+    "path": "controller/feedback.c",
+    "ret": "int",
+    "params": "const volatile output_mode *mode, volatile uint16_t *fields, const volatile feedback *state, volatile uint8_t *bytes, uint16_t capacity"
+  },
+  "d42028c70": {
+    "key": "d42028c70",
+    "role": "device",
+    "pc": "0x42028c70",
+    "name": "feedback_refresh_indicator",
+    "path": "controller/feedback.c",
+    "ret": "void",
+    "params": "const volatile output_mode *mode, volatile uint8_t *bytes, uint16_t length, uint32_t fields, const volatile feedback *state"
+  },
+  "d42028cc4": {
+    "key": "d42028cc4",
+    "role": "device",
+    "pc": "0x42028cc4",
+    "name": "feedback_write_pair",
+    "path": "controller/feedback.c",
+    "ret": "int",
+    "params": "const volatile output_mode *mode, volatile uint8_t *bytes, uint16_t length, const volatile uint16_t *values"
+  },
+  "d42028d04": {
+    "key": "d42028d04",
+    "role": "device",
+    "pc": "0x42028d04",
+    "name": "feedback_observe_mode",
+    "path": "controller/feedback.c",
+    "ret": "int",
+    "params": "volatile output_mode *mode, const volatile uint8_t *bytes, uint16_t length"
+  },
+  "d42028d74": {
+    "key": "d42028d74",
+    "role": "device",
+    "pc": "0x42028d74",
+    "name": "feedback_refresh_parameter",
+    "path": "controller/feedback.c",
+    "ret": "void",
+    "params": "const volatile output_mode *mode, volatile uint8_t *bytes, uint16_t length, uint32_t fields, const volatile feedback *state"
+  },
+  "d42028a04": {
+    "key": "d42028a04",
+    "role": "device",
+    "pc": "0x42028a04",
+    "name": "controller_read_pair",
+    "path": "controller/fields.c",
+    "ret": "void",
+    "params": "const volatile controller_fields *s, unsigned index, volatile uint16_t *output"
+  },
+  "d40399a08": {
+    "key": "d40399a08",
+    "role": "device",
+    "pc": "0x40399a08",
+    "name": "sub_40399a08",
+    "path": "controller/pending_reports.c",
+    "ret": "int",
+    "params": "const uint8_t *layout, const uint8_t *a, const uint8_t *b, unsigned length"
+  },
+  "d4039a590": {
+    "key": "d4039a590",
+    "role": "device",
+    "pc": "0x4039a590",
+    "name": "sub_4039a590",
+    "path": "controller/pending_reports.c",
+    "ret": "int",
+    "params": "const uint8_t *state, unsigned usage"
+  },
+  "d4039cc54": {
+    "key": "d4039cc54",
+    "role": "device",
+    "pc": "0x4039cc54",
+    "name": "sub_4039cc54",
+    "path": "controller/pending_reports.c",
+    "ret": "void",
+    "params": "uint8_t *state, const uint16_t *keys, unsigned length"
+  },
+  "d4039cfd8": {
+    "key": "d4039cfd8",
+    "role": "device",
+    "pc": "0x4039cfd8",
+    "name": "sub_4039cfd8",
+    "path": "controller/pending_reports.c",
+    "ret": "void",
+    "params": "uint8_t *state, unsigned interval"
+  },
+  "d42037094": {
+    "key": "d42037094",
+    "role": "device",
+    "pc": "0x42037094",
+    "name": "sub_42037094",
+    "path": "controller/pending_reports.c",
+    "ret": "unsigned",
+    "params": "Controller *state, unsigned type, unsigned key"
+  },
+  "d420371a4": {
+    "key": "d420371a4",
+    "role": "device",
+    "pc": "0x420371a4",
+    "name": "sub_420371a4",
+    "path": "controller/pending_reports.c",
+    "ret": "int",
+    "params": "const uint8_t *state"
+  },
+  "d4203724c": {
+    "key": "d4203724c",
+    "role": "device",
+    "pc": "0x4203724c",
+    "name": "sub_4203724c",
+    "path": "controller/pending_reports.c",
+    "ret": "int",
+    "params": "const Controller *state"
+  },
+  "d4039aaf4": {
+    "key": "d4039aaf4",
+    "role": "device",
+    "pc": "0x4039aaf4",
+    "name": "sub_4039aaf4",
+    "path": "controller/report_filters.c",
+    "ret": "void",
+    "params": "void *state, const void *payload, unsigned length, void *output"
+  },
+  "d4039ab14": {
+    "key": "d4039ab14",
+    "role": "device",
+    "pc": "0x4039ab14",
+    "name": "sub_4039ab14",
+    "path": "controller/report_filters.c",
+    "ret": "void",
+    "params": "void *state, const void *payload, unsigned length, void *output, unsigned flags, uint64_t stamp"
+  },
+  "d4039cd1c": {
+    "key": "d4039cd1c",
+    "role": "device",
+    "pc": "0x4039cd1c",
+    "name": "sub_4039cd1c",
+    "path": "controller/report_filters.c",
+    "ret": "void",
+    "params": "void *state, uint32_t *keys"
+  },
+  "d403771fc": {
+    "key": "d403771fc",
+    "role": "device",
+    "pc": "0x403771fc",
+    "name": "sub_403771fc",
+    "path": "controller/report_queue.c",
+    "ret": "int",
+    "params": "unsigned endpoint"
+  },
+  "d4037ac84": {
+    "key": "d4037ac84",
+    "role": "device",
+    "pc": "0x4037ac84",
+    "name": "sub_4037ac84",
+    "path": "controller/report_queue.c",
+    "ret": "unsigned",
+    "params": "void"
+  },
+  "d4037b38c": {
+    "key": "d4037b38c",
+    "role": "device",
+    "pc": "0x4037b38c",
+    "name": "sub_4037b38c",
+    "path": "controller/report_queue.c",
+    "ret": "int64_t",
+    "params": "uint32_t period"
+  },
+  "d40377660": {
+    "key": "d40377660",
+    "role": "device",
+    "pc": "0x40377660",
+    "name": "sub_40377660",
+    "path": "controller/report_timing.c",
+    "ret": "int",
+    "params": "unsigned slot, unsigned value"
+  },
+  "d40378860": {
+    "key": "d40378860",
+    "role": "device",
+    "pc": "0x40378860",
+    "name": "sub_40378860",
+    "path": "controller/report_timing.c",
+    "ret": "void",
+    "params": "uint64_t now"
+  },
+  "d4037890c": {
+    "key": "d4037890c",
+    "role": "device",
+    "pc": "0x4037890c",
+    "name": "sub_4037890c",
+    "path": "controller/report_timing.c",
+    "ret": "int",
+    "params": "uint64_t now"
+  },
+  "d4037a2e8": {
+    "key": "d4037a2e8",
+    "role": "device",
+    "pc": "0x4037a2e8",
+    "name": "sub_4037a2e8",
+    "path": "controller/report_timing.c",
+    "ret": "unsigned",
+    "params": "unsigned index"
+  },
+  "d4037c630": {
+    "key": "d4037c630",
+    "role": "device",
+    "pc": "0x4037c630",
+    "name": "sub_4037c630",
+    "path": "controller/report_timing.c",
+    "ret": "void",
+    "params": "int slot, uint8_t *state, int64_t now, int64_t due"
+  },
+  "d4203d834": {
+    "key": "d4203d834",
+    "role": "device",
+    "pc": "0x4203d834",
+    "name": "sub_4203d834",
+    "path": "controller/report_updates.c",
+    "ret": "void",
+    "params": "unsigned mode"
+  },
+  "d42040884": {
+    "key": "d42040884",
+    "role": "device",
+    "pc": "0x42040884",
+    "name": "sub_42040884",
+    "path": "controller/report_updates.c",
+    "ret": "int",
+    "params": "unsigned a, unsigned b, unsigned c, unsigned d, unsigned disabled"
+  },
+  "d403884bc": {
+    "key": "d403884bc",
+    "role": "device",
+    "pc": "0x403884bc",
+    "name": "sub_403884bc",
+    "path": "controller/service_state.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d403887b4": {
+    "key": "d403887b4",
+    "role": "device",
+    "pc": "0x403887b4",
+    "name": "sub_403887b4",
+    "path": "controller/service_state.c",
+    "ret": "void",
+    "params": "int64_t now"
+  },
+  "d42010940": {
+    "key": "d42010940",
+    "role": "device",
+    "pc": "0x42010940",
+    "name": "sub_42010940",
+    "path": "gamepad/bindings.c",
+    "ret": "void",
+    "params": "ButtonState *state"
+  },
+  "d42010a10": {
+    "key": "d42010a10",
+    "role": "device",
+    "pc": "0x42010a10",
+    "name": "sub_42010a10",
+    "path": "gamepad/bindings.c",
+    "ret": "void",
+    "params": "ButtonState *state"
+  },
+  "d42017074": {
+    "key": "d42017074",
+    "role": "device",
+    "pc": "0x42017074",
+    "name": "sub_42017074",
+    "path": "gamepad/control_engine.c",
+    "ret": "void",
+    "params": "uint8_t *dst, const uint8_t *src, uint16_t mask"
+  },
+  "d420120ac": {
+    "key": "d420120ac",
+    "role": "device",
+    "pc": "0x420120ac",
+    "name": "sub_420120ac",
+    "path": "gamepad/control_session.c",
+    "ret": "void",
+    "params": "const void *field"
+  },
+  "d42012168": {
+    "key": "d42012168",
+    "role": "device",
+    "pc": "0x42012168",
+    "name": "sub_42012168",
+    "path": "gamepad/control_session.c",
+    "ret": "int",
+    "params": "uint32_t flags, uint8_t mode"
+  },
+  "d42012230": {
+    "key": "d42012230",
+    "role": "device",
+    "pc": "0x42012230",
+    "name": "sub_42012230",
+    "path": "gamepad/control_session.c",
+    "ret": "void",
+    "params": "uint16_t index, uint8_t pressed"
+  },
+  "d420122ac": {
+    "key": "d420122ac",
+    "role": "device",
+    "pc": "0x420122ac",
+    "name": "sub_420122ac",
+    "path": "gamepad/control_session.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4201280c": {
+    "key": "d4201280c",
+    "role": "device",
+    "pc": "0x4201280c",
+    "name": "sub_4201280c",
+    "path": "gamepad/control_session.c",
+    "ret": "void",
+    "params": "const void *field"
+  },
+  "d4202946c": {
+    "key": "d4202946c",
+    "role": "device",
+    "pc": "0x4202946c",
+    "name": "sub_4202946c",
+    "path": "gamepad/driver_capabilities.c",
+    "ret": "gamepad_report_caps",
+    "params": "const gamepad_device *pad, int report_index"
+  },
+  "d4202b0c0": {
+    "key": "d4202b0c0",
+    "role": "device",
+    "pc": "0x4202b0c0",
+    "name": "sub_4202b0c0",
+    "path": "gamepad/driver_capabilities.c",
+    "ret": "gamepad_driver_caps12",
+    "params": "const gamepad_device *pad"
+  },
+  "d4202c0c8": {
+    "key": "d4202c0c8",
+    "role": "device",
+    "pc": "0x4202c0c8",
+    "name": "sub_4202c0c8",
+    "path": "gamepad/driver_capabilities.c",
+    "ret": "gamepad_driver_caps12",
+    "params": "const gamepad_device *pad"
+  },
+  "d4202dce4": {
+    "key": "d4202dce4",
+    "role": "device",
+    "pc": "0x4202dce4",
+    "name": "sub_4202dce4",
+    "path": "gamepad/driver_capabilities.c",
+    "ret": "gamepad_report_caps",
+    "params": "const gamepad_device *pad, int report_index"
+  },
+  "d4201a2a0": {
+    "key": "d4201a2a0",
+    "role": "device",
+    "pc": "0x4201a2a0",
+    "name": "sub_4201a2a0",
+    "path": "gamepad/driver_fields.c",
+    "ret": "void",
+    "params": "uint8_t *pad"
+  },
+  "d4201a2f0": {
+    "key": "d4201a2f0",
+    "role": "device",
+    "pc": "0x4201a2f0",
+    "name": "sub_4201a2f0",
+    "path": "gamepad/driver_fields.c",
+    "ret": "void",
+    "params": "uint8_t *pad"
+  },
+  "d4201a920": {
+    "key": "d4201a920",
+    "role": "device",
+    "pc": "0x4201a920",
+    "name": "sub_4201a920",
+    "path": "gamepad/driver_fields.c",
+    "ret": "void",
+    "params": "gamepad_device *pad, const void *src, uint16_t length"
+  },
+  "d4201acf0": {
+    "key": "d4201acf0",
+    "role": "device",
+    "pc": "0x4201acf0",
+    "name": "sub_4201acf0",
+    "path": "gamepad/driver_fields.c",
+    "ret": "unsigned",
+    "params": "const uint8_t *driver, unsigned slot, const uint8_t *feedback, uint8_t *out"
+  },
+  "d4201b3dc": {
+    "key": "d4201b3dc",
+    "role": "device",
+    "pc": "0x4201b3dc",
+    "name": "sub_4201b3dc",
+    "path": "gamepad/driver_fields.c",
+    "ret": "int",
+    "params": "uint8_t *pad, uint8_t *packet, uint16_t length, const uint16_t *motor"
+  },
+  "d4202c0e8": {
+    "key": "d4202c0e8",
+    "role": "device",
+    "pc": "0x4202c0e8",
+    "name": "sub_4202c0e8",
+    "path": "gamepad/driver_input_helpers.c",
+    "ret": "int",
+    "params": "int native_format, const uint8_t *report, uint32_t length"
+  },
+  "d4201a95c": {
+    "key": "d4201a95c",
+    "role": "device",
+    "pc": "0x4201a95c",
+    "name": "sub_4201a95c",
+    "path": "gamepad/driver_selection.c",
+    "ret": "void",
+    "params": "gamepad_device *pad"
+  },
+  "d4201ac7c": {
+    "key": "d4201ac7c",
+    "role": "device",
+    "pc": "0x4201ac7c",
+    "name": "sub_4201ac7c",
+    "path": "gamepad/driver_selection.c",
+    "ret": "void",
+    "params": "gamepad_device *pad"
+  },
+  "d420196cc": {
+    "key": "d420196cc",
+    "role": "device",
+    "pc": "0x420196cc",
+    "name": "sub_420196cc",
+    "path": "gamepad/output_reports.c",
+    "ret": "unsigned",
+    "params": "const uint8_t *pad, unsigned mode, uint8_t *out, uint16_t capacity"
+  },
+  "d4201b9a4": {
+    "key": "d4201b9a4",
+    "role": "device",
+    "pc": "0x4201b9a4",
+    "name": "sub_4201b9a4",
+    "path": "gamepad/output_reports.c",
+    "ret": "unsigned",
+    "params": "const uint8_t *pad, const uint16_t *motor, const void *unused, uint8_t *out, uint16_t capacity"
+  },
+  "d42011ba8": {
+    "key": "d42011ba8",
+    "role": "device",
+    "pc": "0x42011ba8",
+    "name": "sub_42011ba8",
+    "path": "gamepad/report_session.c",
+    "ret": "void",
+    "params": "unsigned endpoint, void *packet, uint16_t size, uint32_t source"
+  },
+  "d42011c2c": {
+    "key": "d42011c2c",
+    "role": "device",
+    "pc": "0x42011c2c",
+    "name": "sub_42011c2c",
+    "path": "gamepad/report_session.c",
+    "ret": "void",
+    "params": "uint8_t interface, void *packet, uint16_t size, uint32_t source, uint8_t flags"
+  },
+  "d4202cf28": {
+    "key": "d4202cf28",
+    "role": "device",
+    "pc": "0x4202cf28",
+    "name": "sub_4202cf28",
+    "path": "gamepad/report_updates.c",
+    "ret": "gamepad_report_caps",
+    "params": "const gamepad_device *pad, unsigned primary_only"
+  },
+  "d4201a9a8": {
+    "key": "d4201a9a8",
+    "role": "device",
+    "pc": "0x4201a9a8",
+    "name": "sub_4201a9a8",
+    "path": "gamepad/xbox_input.c",
+    "ret": "unsigned",
+    "params": "const gamepad_device *pad, int report_index, uint8_t *report, uint16_t capacity"
+  },
+  "d420294b0": {
+    "key": "d420294b0",
+    "role": "device",
+    "pc": "0x420294b0",
+    "name": "sub_420294b0",
+    "path": "gamepad/xbox_input.c",
+    "ret": "uint16_t",
+    "params": "const uint8_t *bytes, uint16_t length"
+  },
+  "d4203aae0": {
+    "key": "d4203aae0",
+    "role": "device",
+    "pc": "0x4203aae0",
+    "name": "take_setup_packet",
+    "path": "hid/descriptor_scan.c",
+    "ret": "unsigned",
+    "params": "void *out"
+  },
+  "d4203acc0": {
+    "key": "d4203acc0",
+    "role": "device",
+    "pc": "0x4203acc0",
+    "name": "setup_packet_policy",
+    "path": "hid/descriptor_scan.c",
+    "ret": "int",
+    "params": "const uint8_t *setup"
+  },
+  "d4203cfc0": {
+    "key": "d4203cfc0",
+    "role": "device",
+    "pc": "0x4203cfc0",
+    "name": "capture_endpoint",
+    "path": "hid/descriptor_scan.c",
+    "ret": "void",
+    "params": "uint8_t *record, unsigned address, unsigned attributes, unsigned size"
+  },
+  "d4203d124": {
+    "key": "d4203d124",
+    "role": "device",
+    "pc": "0x4203d124",
+    "name": "reset_interface_endpoints",
+    "path": "hid/descriptor_scan.c",
+    "ret": "void",
+    "params": "unsigned interface_number"
+  },
+  "d40388cf8": {
+    "key": "d40388cf8",
+    "role": "device",
+    "pc": "0x40388cf8",
+    "name": "forward_config_value",
+    "path": "hid/dispatch.c",
+    "ret": "void",
+    "params": "const volatile uint32_t *config, uint32_t value"
+  },
+  "d4201ae84": {
+    "key": "d4201ae84",
+    "role": "device",
+    "pc": "0x4201ae84",
+    "name": "controller_update_report_flag",
+    "path": "hid/report_fields.c",
+    "ret": "uint32_t",
+    "params": "uint8_t *state, const uint8_t *report, uint16_t length"
+  },
+  "d4204db28": {
+    "key": "d4204db28",
+    "role": "device",
+    "pc": "0x4204db28",
+    "name": "append_tagged_word",
+    "path": "hid/report_fields.c",
+    "ret": "uint32_t",
+    "params": "uint8_t *record, uint32_t position, uint8_t tag, uint16_t value"
+  },
+  "d4203ce9c": {
+    "key": "d4203ce9c",
+    "role": "device",
+    "pc": "0x4203ce9c",
+    "name": "update_keyboard_kind",
+    "path": "hid/report_state.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4203c85c": {
+    "key": "d4203c85c",
+    "role": "device",
+    "pc": "0x4203c85c",
+    "name": "device_override_or_state",
+    "path": "hid/state_query.c",
+    "ret": "uint32_t",
+    "params": "void"
+  },
+  "d40392f38": {
+    "key": "d40392f38",
+    "role": "device",
+    "pc": "0x40392f38",
+    "name": "spi_flash_encryption_hal_done",
+    "path": "legacy/drivers/spi_flash_encryption_hal_done.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4037cb9c": {
+    "key": "d4037cb9c",
+    "role": "device",
+    "pc": "0x4037cb9c",
+    "name": "sub_4037cb9c",
+    "path": "platform/cycle_delay.c",
+    "ret": "unsigned",
+    "params": "void"
+  },
+  "d4037cbe4": {
+    "key": "d4037cbe4",
+    "role": "device",
+    "pc": "0x4037cbe4",
+    "name": "sub_4037cbe4",
+    "path": "platform/cycle_delay.c",
+    "ret": "int",
+    "params": "unsigned delay, uint8_t suspended"
+  },
+  "d40392ef4": {
+    "key": "d40392ef4",
+    "role": "device",
+    "pc": "0x40392ef4",
+    "name": "spi_flash_encryption_hal_prepare",
+    "path": "platform/device_flash.c",
+    "ret": "void",
+    "params": "unsigned address, const void *source, unsigned size"
+  },
+  "d42001ce4": {
+    "key": "d42001ce4",
+    "role": "device",
+    "pc": "0x42001ce4",
+    "name": "write_reg",
+    "path": "platform/device_flash.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4201f898": {
+    "key": "d4201f898",
+    "role": "device",
+    "pc": "0x4201f898",
+    "name": "sub_4201f898",
+    "path": "platform/device_flash.c",
+    "ret": "int",
+    "params": "void"
+  },
+  "d4201dbc4": {
+    "key": "d4201dbc4",
+    "role": "device",
+    "pc": "0x4201dbc4",
+    "name": "led_override_set",
+    "path": "power/indicators.c",
+    "ret": "void",
+    "params": "uint8_t command, uint8_t level"
+  },
+  "d420398f4": {
+    "key": "d420398f4",
+    "role": "device",
+    "pc": "0x420398f4",
+    "name": "sub_420398f4",
+    "path": "power/resume_timing.c",
+    "ret": "void",
+    "params": "uint32_t low, int32_t high"
+  },
+  "d4203d804": {
+    "key": "d4203d804",
+    "role": "device",
+    "pc": "0x4203d804",
+    "name": "clip_start_if_armed",
+    "path": "protocol/clip_commands.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4203e404": {
+    "key": "d4203e404",
+    "role": "device",
+    "pc": "0x4203e404",
+    "name": "clip_queue_read",
+    "path": "protocol/clip_commands.c",
+    "ret": "void",
+    "params": "uint32_t offset, uint8_t *out, uint32_t bytes"
+  },
+  "d4203e43c": {
+    "key": "d4203e43c",
+    "role": "device",
+    "pc": "0x4203e43c",
+    "name": "clip_queue_discard",
+    "path": "protocol/clip_commands.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4203e488": {
+    "key": "d4203e488",
+    "role": "device",
+    "pc": "0x4203e488",
+    "name": "clip_queue_write",
+    "path": "protocol/clip_commands.c",
+    "ret": "void",
+    "params": "const uint8_t *data, uint32_t bytes"
+  },
+  "d4204b85c": {
+    "key": "d4204b85c",
+    "role": "device",
+    "pc": "0x4204b85c",
+    "name": "clip_set",
+    "path": "protocol/clip_commands.c",
+    "ret": "void",
+    "params": "uint8_t setting, uint16_t value"
+  },
+  "d42037674": {
+    "key": "d42037674",
+    "role": "device",
+    "pc": "0x42037674",
+    "name": "sub_42037674",
+    "path": "protocol/clip_runtime.c",
+    "ret": "void",
+    "params": "uint8_t *state, uint8_t group, uint8_t axis, int16_t value"
+  },
+  "d4203e6ac": {
+    "key": "d4203e6ac",
+    "role": "device",
+    "pc": "0x4203e6ac",
+    "name": "sub_4203e6ac",
+    "path": "protocol/clip_runtime.c",
+    "ret": "void",
+    "params": "unsigned discard"
+  },
+  "d4203ec7c": {
+    "key": "d4203ec7c",
+    "role": "device",
+    "pc": "0x4203ec7c",
+    "name": "clone_rebuild_category_mask",
+    "path": "protocol/clone_records.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d420143f0": {
+    "key": "d420143f0",
+    "role": "device",
+    "pc": "0x420143f0",
+    "name": "control_flush_deferred_queries",
+    "path": "protocol/commands.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4203e1a0": {
+    "key": "d4203e1a0",
+    "role": "device",
+    "pc": "0x4203e1a0",
+    "name": "descriptor_refresh_needed",
+    "path": "protocol/descriptor_commands.c",
+    "ret": "int",
+    "params": "void"
+  },
+  "d4204c8bc": {
+    "key": "d4204c8bc",
+    "role": "device",
+    "pc": "0x4204c8bc",
+    "name": "descriptor_patch_clear",
+    "path": "protocol/descriptor_commands.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4203845c": {
+    "key": "d4203845c",
+    "role": "device",
+    "pc": "0x4203845c",
+    "name": "device_format_log",
+    "path": "protocol/device_events.c",
+    "ret": "void",
+    "params": "int level, const char *tag, const char *message"
+  },
+  "d4203f11c": {
+    "key": "d4203f11c",
+    "role": "device",
+    "pc": "0x4203f11c",
+    "name": "device_route_setup",
+    "path": "protocol/device_events.c",
+    "ret": "void",
+    "params": "const uint8_t *setup, uintptr_t data, uintptr_t token"
+  },
+  "d4204032c": {
+    "key": "d4204032c",
+    "role": "device",
+    "pc": "0x4204032c",
+    "name": "device_reset_endpoint_cache",
+    "path": "protocol/device_events.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4204996c": {
+    "key": "d4204996c",
+    "role": "device",
+    "pc": "0x4204996c",
+    "name": "device_clear_option_state",
+    "path": "protocol/device_events.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4204d334": {
+    "key": "d4204d334",
+    "role": "device",
+    "pc": "0x4204d334",
+    "name": "device_drain_pending",
+    "path": "protocol/device_events.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d40380054": {
+    "key": "d40380054",
+    "role": "device",
+    "pc": "0x40380054",
+    "name": "input_apply_link_36",
+    "path": "protocol/device_link.c",
+    "ret": "void",
+    "params": "const int16_t *record"
+  },
+  "d42047568": {
+    "key": "d42047568",
+    "role": "device",
+    "pc": "0x42047568",
+    "name": "device_receive_slot_4f",
+    "path": "protocol/device_link.c",
+    "ret": "void",
+    "params": "const uint8_t *p, uint16_t n"
+  },
+  "d420498fc": {
+    "key": "d420498fc",
+    "role": "device",
+    "pc": "0x420498fc",
+    "name": "status_signal_bit8",
+    "path": "protocol/device_link.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4203b23c": {
+    "key": "d4203b23c",
+    "role": "device",
+    "pc": "0x4203b23c",
+    "name": "publish_category_table",
+    "path": "protocol/input_publish.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4203b468": {
+    "key": "d4203b468",
+    "role": "device",
+    "pc": "0x4203b468",
+    "name": "input_transfer_ready",
+    "path": "protocol/input_publish.c",
+    "ret": "int",
+    "params": "void"
+  },
+  "d4203b49c": {
+    "key": "d4203b49c",
+    "role": "device",
+    "pc": "0x4203b49c",
+    "name": "input_map_value",
+    "path": "protocol/input_publish.c",
+    "ret": "unsigned",
+    "params": "unsigned key"
+  },
+  "d4203c300": {
+    "key": "d4203c300",
+    "role": "device",
+    "pc": "0x4203c300",
+    "name": "input_broadcast_value",
+    "path": "protocol/input_publish.c",
+    "ret": "void",
+    "params": "unsigned index, uint8_t field, int16_t value"
+  },
+  "d4203ca28": {
+    "key": "d4203ca28",
+    "role": "device",
+    "pc": "0x4203ca28",
+    "name": "input_send_buffer",
+    "path": "protocol/input_publish.c",
+    "ret": "int",
+    "params": "uint16_t length"
+  },
+  "d4203d988": {
+    "key": "d4203d988",
+    "role": "device",
+    "pc": "0x4203d988",
+    "name": "input_source_idle",
+    "path": "protocol/input_publish.c",
+    "ret": "unsigned",
+    "params": "uint8_t source"
+  },
+  "d4203e638": {
+    "key": "d4203e638",
+    "role": "device",
+    "pc": "0x4203e638",
+    "name": "input_refresh_channels",
+    "path": "protocol/input_publish.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d42040700": {
+    "key": "d42040700",
+    "role": "device",
+    "pc": "0x42040700",
+    "name": "input_poll_delay",
+    "path": "protocol/input_publish.c",
+    "ret": "uint64_t",
+    "params": "void"
+  },
+  "d4201d778": {
+    "key": "d4201d778",
+    "role": "device",
+    "pc": "0x4201d778",
+    "name": "ota_check_timeout",
+    "path": "protocol/ota_boot.c",
+    "ret": "void",
+    "params": "void *argument"
+  },
+  "d4201d7b0": {
+    "key": "d4201d7b0",
+    "role": "device",
+    "pc": "0x4201d7b0",
+    "name": "ota_select_boot_image",
+    "path": "protocol/ota_boot.c",
+    "ret": "int",
+    "params": "void"
+  },
+  "d4201d980": {
+    "key": "d4201d980",
+    "role": "device",
+    "pc": "0x4201d980",
+    "name": "ota_request_rollback",
+    "path": "protocol/ota_boot.c",
+    "ret": "void",
+    "params": "const char *reason"
+  },
+  "d42015830": {
+    "key": "d42015830",
+    "role": "device",
+    "pc": "0x42015830",
+    "name": "device_apply_idle_update",
+    "path": "protocol/ota_link.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d42015864": {
+    "key": "d42015864",
+    "role": "device",
+    "pc": "0x42015864",
+    "name": "device_pause_forwarding",
+    "path": "protocol/ota_link.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d420158ac": {
+    "key": "d420158ac",
+    "role": "device",
+    "pc": "0x420158ac",
+    "name": "device_stop_clone_for_update",
+    "path": "protocol/ota_link.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4201d548": {
+    "key": "d4201d548",
+    "role": "device",
+    "pc": "0x4201d548",
+    "name": "ota_end",
+    "path": "protocol/ota_writer.c",
+    "ret": "int",
+    "params": "void *context"
+  },
+  "d4201d6ec": {
+    "key": "d4201d6ec",
+    "role": "device",
+    "pc": "0x4201d6ec",
+    "name": "ota_digest_start",
+    "path": "protocol/ota_writer.c",
+    "ret": "void",
+    "params": "void *context"
+  },
+  "d4201d724": {
+    "key": "d4201d724",
+    "role": "device",
+    "pc": "0x4201d724",
+    "name": "ota_writer_cancel",
+    "path": "protocol/ota_writer.c",
+    "ret": "void",
+    "params": "void *context"
+  },
+  "d4201d75c": {
+    "key": "d4201d75c",
+    "role": "device",
+    "pc": "0x4201d75c",
+    "name": "ota_digest_update",
+    "path": "protocol/ota_writer.c",
+    "ret": "void",
+    "params": "void *context, const void *data, uint16_t size"
+  },
+  "d42015670": {
+    "key": "d42015670",
+    "role": "device",
+    "pc": "0x42015670",
+    "name": "sub_42015670",
+    "path": "protocol/peer_control.c",
+    "ret": "void",
+    "params": "unsigned command, unsigned channel, unsigned status, uint32_t value, unsigned sequence"
+  },
+  "d420156c8": {
+    "key": "d420156c8",
+    "role": "device",
+    "pc": "0x420156c8",
+    "name": "sub_420156c8",
+    "path": "protocol/peer_control.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4203c808": {
+    "key": "d4203c808",
+    "role": "device",
+    "pc": "0x4203c808",
+    "name": "sub_4203c808",
+    "path": "protocol/rule_storage.c",
+    "ret": "void",
+    "params": "int action"
+  },
+  "d4203e278": {
+    "key": "d4203e278",
+    "role": "device",
+    "pc": "0x4203e278",
+    "name": "sub_4203e278",
+    "path": "protocol/rule_storage.c",
+    "ret": "void",
+    "params": "unsigned index"
+  },
+  "d4203e7a0": {
+    "key": "d4203e7a0",
+    "role": "device",
+    "pc": "0x4203e7a0",
+    "name": "sub_4203e7a0",
+    "path": "protocol/rule_storage.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4203e800": {
+    "key": "d4203e800",
+    "role": "device",
+    "pc": "0x4203e800",
+    "name": "sub_4203e800",
+    "path": "protocol/rule_storage.c",
+    "ret": "void",
+    "params": "unsigned index"
+  },
+  "d4203ea04": {
+    "key": "d4203ea04",
+    "role": "device",
+    "pc": "0x4203ea04",
+    "name": "sub_4203ea04",
+    "path": "protocol/rule_storage.c",
+    "ret": "void",
+    "params": "unsigned index"
+  },
+  "d4203efdc": {
+    "key": "d4203efdc",
+    "role": "device",
+    "pc": "0x4203efdc",
+    "name": "sub_4203efdc",
+    "path": "protocol/rule_storage.c",
+    "ret": "void",
+    "params": "unsigned kind, unsigned index, unsigned subindex, uint8_t *data, unsigned size"
+  },
+  "d42021fb4": {
+    "key": "d42021fb4",
+    "role": "device",
+    "pc": "0x42021fb4",
+    "name": "bootloader_sha256_data",
+    "path": "runtime/boot_digest.c",
+    "ret": "void",
+    "params": "void *operation, const void *data, size_t length"
+  },
+  "d4039c914": {
+    "key": "d4039c914",
+    "role": "device",
+    "pc": "0x4039c914",
+    "name": "notify_level_change",
+    "path": "runtime/notify_state.c",
+    "ret": "void",
+    "params": "uint32_t *context, uint16_t *item, unsigned input, unsigned value"
+  },
+  "d420257f8": {
+    "key": "d420257f8",
+    "role": "device",
+    "pc": "0x420257f8",
+    "name": "esp_sha_dma_start",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "int",
+    "params": "void *input"
+  },
+  "d420259c8": {
+    "key": "d420259c8",
+    "role": "device",
+    "pc": "0x420259c8",
+    "name": "sha_hal_hash_dma",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "void",
+    "params": "unsigned blocks, uint8_t first"
+  },
+  "d42025a88": {
+    "key": "d42025a88",
+    "role": "device",
+    "pc": "0x42025a88",
+    "name": "sha_hal_sha512_init_hash",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "void",
+    "params": "uint32_t value, uint8_t length"
+  },
+  "d403969b8": {
+    "key": "d403969b8",
+    "role": "device",
+    "pc": "0x403969b8",
+    "name": "__stack_chk_fail",
+    "path": "runtime/stack_failure.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d42049c10": {
+    "key": "d42049c10",
+    "role": "device",
+    "pc": "0x42049c10",
+    "name": "factory_reset_storage",
+    "path": "settings/settings.c",
+    "ret": "uint32_t",
+    "params": "void"
+  },
+  "d4200c3a4": {
+    "key": "d4200c3a4",
+    "role": "device",
+    "pc": "0x4200c3a4",
+    "name": "fault_append_text",
+    "path": "startup/fault_record.c",
+    "ret": "uint32_t",
+    "params": "uint32_t offset, const char *text"
+  },
+  "d4200c3d4": {
+    "key": "d4200c3d4",
+    "role": "device",
+    "pc": "0x4200c3d4",
+    "name": "fault_collect_task_name",
+    "path": "startup/fault_record.c",
+    "ret": "void",
+    "params": "uint32_t *cursor, const char *fragment"
+  },
+  "d4037a110": {
+    "key": "d4037a110",
+    "role": "device",
+    "pc": "0x4037a110",
+    "name": "sub_4037a110",
+    "path": "tasks/input_coordination.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4037f8e4": {
+    "key": "d4037f8e4",
+    "role": "device",
+    "pc": "0x4037f8e4",
+    "name": "sub_4037f8e4",
+    "path": "usb/bus_override.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4038ccd8": {
+    "key": "d4038ccd8",
+    "role": "device",
+    "pc": "0x4038ccd8",
+    "name": "dwc2_wait_in_nak",
+    "path": "usb/dwc2_endpoint.c",
+    "ret": "void",
+    "params": "u32 bus, u32 number"
+  },
+  "d4038f7d4": {
+    "key": "d4038f7d4",
+    "role": "device",
+    "pc": "0x4038f7d4",
+    "name": "dwc2_is_iso_endpoint",
+    "path": "usb/dwc2_endpoint.c",
+    "ret": "u32",
+    "params": "u8 bus, u8 ep"
+  },
+  "d4038cc8c": {
+    "key": "d4038cc8c",
+    "role": "device",
+    "pc": "0x4038cc8c",
+    "name": "dwc2_endpoint_is_queued",
+    "path": "usb/dwc2_schedule.c",
+    "ret": "int",
+    "params": "u32 bus, u32 number"
+  },
+  "d4038d050": {
+    "key": "d4038d050",
+    "role": "device",
+    "pc": "0x4038d050",
+    "name": "dwc2_test_endpoint_mask",
+    "path": "usb/dwc2_transfer.c",
+    "ret": "u32",
+    "params": "u8 bus, u8 number"
+  },
+  "d4038efb4": {
+    "key": "d4038efb4",
+    "role": "device",
+    "pc": "0x4038efb4",
+    "name": "usbd_ep_is_stalled",
+    "path": "usb/dwc2_transfer.c",
+    "ret": "int",
+    "params": "u8 bus, u8 ep, u8 *stalled"
+  },
+  "d403a122c": {
+    "key": "d403a122c",
+    "role": "device",
+    "pc": "0x403a122c",
+    "name": "sub_403a122c",
+    "path": "usb/endpoint_slots.c",
+    "ret": "void",
+    "params": "unsigned mask"
+  },
+  "d403a1398": {
+    "key": "d403a1398",
+    "role": "device",
+    "pc": "0x403a1398",
+    "name": "sub_403a1398",
+    "path": "usb/endpoint_slots.c",
+    "ret": "void",
+    "params": "unsigned endpoint, unsigned status"
+  },
+  "d403a1840": {
+    "key": "d403a1840",
+    "role": "device",
+    "pc": "0x403a1840",
+    "name": "sub_403a1840",
+    "path": "usb/endpoint_slots.c",
+    "ret": "void",
+    "params": "unsigned endpoint"
+  },
+  "d403a1970": {
+    "key": "d403a1970",
+    "role": "device",
+    "pc": "0x403a1970",
+    "name": "sub_403a1970",
+    "path": "usb/endpoint_slots.c",
+    "ret": "unsigned",
+    "params": "unsigned endpoint"
+  },
+  "d4037a3a0": {
+    "key": "d4037a3a0",
+    "role": "device",
+    "pc": "0x4037a3a0",
+    "name": "ep0_decode_speed_replies",
+    "path": "usb/ep0_descriptors.c",
+    "ret": "u32",
+    "params": "u32 total, SpeedReply *qualifier, SpeedReply *other"
+  },
+  "d42046bac": {
+    "key": "d42046bac",
+    "role": "device",
+    "pc": "0x42046bac",
+    "name": "ep0_has_cached_hid_reply",
+    "path": "usb/ep0_dispatch.c",
+    "ret": "u32",
+    "params": "u8 number, u8 kind"
+  },
+  "d403a1ff0": {
+    "key": "d403a1ff0",
+    "role": "device",
+    "pc": "0x403a1ff0",
+    "name": "ep0_clear_stall_and_consume",
+    "path": "usb/ep0_override.c",
+    "ret": "void",
+    "params": "u8 bus"
+  },
+  "d40380720": {
+    "key": "d40380720",
+    "role": "device",
+    "pc": "0x40380720",
+    "name": "ep0_measure_in_interval",
+    "path": "usb/ep0_timing.c",
+    "ret": "u32",
+    "params": "Packet s, u32 configured, uint64_t now"
+  },
+  "d40382bb4": {
+    "key": "d40382bb4",
+    "role": "device",
+    "pc": "0x40382bb4",
+    "name": "ep0_match_late",
+    "path": "usb/ep0_timing.c",
+    "ret": "void",
+    "params": "Packet s, uint64_t now, u8 configured, u16 mps"
+  },
+  "d40383784": {
+    "key": "d40383784",
+    "role": "device",
+    "pc": "0x40383784",
+    "name": "ep0_wake_deferred_timer",
+    "path": "usb/ep0_timing.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4037798c": {
+    "key": "d4037798c",
+    "role": "device",
+    "pc": "0x4037798c",
+    "name": "device_report_admissible",
+    "path": "usb/input_events.c",
+    "ret": "int",
+    "params": "const uint8_t *header, unsigned length"
+  },
+  "d40377f68": {
+    "key": "d40377f68",
+    "role": "device",
+    "pc": "0x40377f68",
+    "name": "device_wait_for_idle",
+    "path": "usb/input_events.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d403784a8": {
+    "key": "d403784a8",
+    "role": "device",
+    "pc": "0x403784a8",
+    "name": "device_push_report",
+    "path": "usb/input_events.c",
+    "ret": "int",
+    "params": "ReportRing *ring, const void *data, unsigned length, int overwrite, uint8_t *lost"
+  },
+  "d40377614": {
+    "key": "d40377614",
+    "role": "device",
+    "pc": "0x40377614",
+    "name": "sub_40377614",
+    "path": "usb/input_reports.c",
+    "ret": "void",
+    "params": "int slot, unsigned value"
+  },
+  "d4037772c": {
+    "key": "d4037772c",
+    "role": "device",
+    "pc": "0x4037772c",
+    "name": "sub_4037772c",
+    "path": "usb/input_reports.c",
+    "ret": "PendingReport *",
+    "params": "int slot, const uint8_t *payload"
+  },
+  "d4037e524": {
+    "key": "d4037e524",
+    "role": "device",
+    "pc": "0x4037e524",
+    "name": "sub_4037e524",
+    "path": "usb/input_reports.c",
+    "ret": "int",
+    "params": "uint8_t *dest, int limit"
+  },
+  "d4037e6f4": {
+    "key": "d4037e6f4",
+    "role": "device",
+    "pc": "0x4037e6f4",
+    "name": "sub_4037e6f4",
+    "path": "usb/input_reports.c",
+    "ret": "unsigned",
+    "params": "const uint8_t *route, const uint8_t *data"
+  },
+  "d40384088": {
+    "key": "d40384088",
+    "role": "device",
+    "pc": "0x40384088",
+    "name": "sub_40384088",
+    "path": "usb/input_reports.c",
+    "ret": "unsigned",
+    "params": "unsigned endpoint"
+  },
+  "d403a1f9c": {
+    "key": "d403a1f9c",
+    "role": "device",
+    "pc": "0x403a1f9c",
+    "name": "usb_iso_in_complete",
+    "path": "usb/irq_hooks.c",
+    "ret": "void",
+    "params": "u8 bus, u8 ep"
+  },
+  "d4200df08": {
+    "key": "d4200df08",
+    "role": "device",
+    "pc": "0x4200df08",
+    "name": "sub_4200df08",
+    "path": "usb/slot_control.c",
+    "ret": "void",
+    "params": "void *thread"
+  },
+  "d403773c0": {
+    "key": "d403773c0",
+    "role": "device",
+    "pc": "0x403773c0",
+    "name": "sub_403773c0",
+    "path": "usb/slot_events.c",
+    "ret": "void",
+    "params": "uint32_t mask"
+  },
+  "d40377864": {
+    "key": "d40377864",
+    "role": "device",
+    "pc": "0x40377864",
+    "name": "sub_40377864",
+    "path": "usb/slot_events.c",
+    "ret": "void",
+    "params": "uint8_t *slot"
+  },
+  "d40377890": {
+    "key": "d40377890",
+    "role": "device",
+    "pc": "0x40377890",
+    "name": "sub_40377890",
+    "path": "usb/slot_events.c",
+    "ret": "unsigned",
+    "params": "unsigned address, uint8_t *stalled"
+  },
+  "d40378c64": {
+    "key": "d40378c64",
+    "role": "device",
+    "pc": "0x40378c64",
+    "name": "sub_40378c64",
+    "path": "usb/slot_events.c",
+    "ret": "void",
+    "params": "unsigned endpoint"
+  },
+  "d40378d58": {
+    "key": "d40378d58",
+    "role": "device",
+    "pc": "0x40378d58",
+    "name": "sub_40378d58",
+    "path": "usb/slot_events.c",
+    "ret": "void",
+    "params": "uint8_t *slot"
+  },
+  "d40379c70": {
+    "key": "d40379c70",
+    "role": "device",
+    "pc": "0x40379c70",
+    "name": "sub_40379c70",
+    "path": "usb/slot_events.c",
+    "ret": "void",
+    "params": "unsigned address"
+  },
+  "d4037aabc": {
+    "key": "d4037aabc",
+    "role": "device",
+    "pc": "0x4037aabc",
+    "name": "sub_4037aabc",
+    "path": "usb/slot_events.c",
+    "ret": "void",
+    "params": "int from_isr"
+  },
+  "d4037ab00": {
+    "key": "d4037ab00",
+    "role": "device",
+    "pc": "0x4037ab00",
+    "name": "sub_4037ab00",
+    "path": "usb/slot_events.c",
+    "ret": "int",
+    "params": "unsigned endpoint, unsigned enabled"
+  },
+  "d4037e6b4": {
+    "key": "d4037e6b4",
+    "role": "device",
+    "pc": "0x4037e6b4",
+    "name": "sub_4037e6b4",
+    "path": "usb/slot_events.c",
+    "ret": "void",
+    "params": "uint8_t *state, const void *data, uint8_t length"
+  },
+  "d40384044": {
+    "key": "d40384044",
+    "role": "device",
+    "pc": "0x40384044",
+    "name": "sub_40384044",
+    "path": "usb/slot_events.c",
+    "ret": "unsigned",
+    "params": "unsigned endpoint"
+  },
+  "d403a3374": {
+    "key": "d403a3374",
+    "role": "device",
+    "pc": "0x403a3374",
+    "name": "sub_403a3374",
+    "path": "usb/transfer_accounting.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d403a3c90": {
+    "key": "d403a3c90",
+    "role": "device",
+    "pc": "0x403a3c90",
+    "name": "sub_403a3c90",
+    "path": "usb/transfer_accounting.c",
+    "ret": "void",
+    "params": "unsigned endpoint"
+  },
+  "d4203008c": {
+    "key": "d4203008c",
+    "role": "device",
+    "pc": "0x4203008c",
+    "name": "usbd_send_remote_wakeup",
+    "path": "usb/usb_core.c",
+    "ret": "int",
+    "params": "u8 bus"
+  },
+  "h42034d04": {
+    "key": "h42034d04",
+    "role": "host",
+    "pc": "0x42034d04",
+    "name": "capture_recall_setup",
+    "path": "controls/control_io.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "h420390a8": {
+    "key": "h420390a8",
+    "role": "host",
+    "pc": "0x420390a8",
+    "name": "host_gamepad_restart",
+    "path": "controls/peer_controls.c",
+    "ret": "int",
+    "params": "void *context"
+  },
+  "h420146e4": {
+    "key": "h420146e4",
+    "role": "host",
+    "pc": "0x420146e4",
+    "name": "sub_420146e4",
+    "path": "enumeration/capture_helpers.c",
+    "ret": "void",
+    "params": "CaptureEntry *entry"
+  },
+  "h420234e8": {
+    "key": "h420234e8",
+    "role": "host",
+    "pc": "0x420234e8",
+    "name": "esp_sha_read_digest_state",
+    "path": "legacy/drivers/esp_sha_read_digest_state.c",
+    "ret": "void",
+    "params": "unsigned int mode,void *state"
+  },
+  "h420234d8": {
+    "key": "h420234d8",
+    "role": "host",
+    "pc": "0x420234d8",
+    "name": "esp_sha_write_digest_state",
+    "path": "legacy/drivers/esp_sha_write_digest_state.c",
+    "ret": "void",
+    "params": "unsigned int mode,const void *state"
+  },
+  "h42023b00": {
+    "key": "h42023b00",
+    "role": "host",
+    "pc": "0x42023b00",
+    "name": "sha_hal_wait_idle",
+    "path": "legacy/drivers/sha_hal_wait_idle.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "h42023b74": {
+    "key": "h42023b74",
+    "role": "host",
+    "pc": "0x42023b74",
+    "name": "sha_hal_write_digest",
+    "path": "legacy/drivers/sha_hal_write_digest.c",
+    "ret": "void",
+    "params": "unsigned int mode,const void *state"
+  },
+  "h4038450c": {
+    "key": "h4038450c",
+    "role": "host",
+    "pc": "0x4038450c",
+    "name": "spi_flash_encryption_hal_done",
+    "path": "legacy/drivers/spi_flash_encryption_hal_done.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "h403844cc": {
+    "key": "h403844cc",
+    "role": "host",
+    "pc": "0x403844cc",
+    "name": "spi_flash_encryption_hal_prepare",
+    "path": "legacy/drivers/spi_flash_encryption_hal_prepare.c",
+    "ret": "void",
+    "params": "unsigned int flash_address,const unsigned int *source_words, unsigned int length_bytes"
+  },
+  "h42020c44": {
+    "key": "h42020c44",
+    "role": "host",
+    "pc": "0x42020c44",
+    "name": "bootloader_sha256_data",
+    "path": "legacy/platform/bootloader_sha256_data.c",
+    "ret": "void",
+    "params": "Sha256Context *sha,const void *data,unsigned int size"
+  },
+  "h4202eea4": {
+    "key": "h4202eea4",
+    "role": "host",
+    "pc": "0x4202eea4",
+    "name": "sub_4202eea4",
+    "path": "power/stream_power.c",
+    "ret": "void",
+    "params": "PowerStream *stream"
+  },
+  "h420293c4": {
+    "key": "h420293c4",
+    "role": "host",
+    "pc": "0x420293c4",
+    "name": "link_snapshot_tx_counts",
+    "path": "protocol/link_tx.c",
+    "ret": "void",
+    "params": "uint32_t *counts"
+  },
+  "h420293e0": {
+    "key": "h420293e0",
+    "role": "host",
+    "pc": "0x420293e0",
+    "name": "link_tx_counts_reached",
+    "path": "protocol/link_tx.c",
+    "ret": "int",
+    "params": "const uint32_t *target"
+  },
+  "h4201ba68": {
+    "key": "h4201ba68",
+    "role": "host",
+    "pc": "0x4201ba68",
+    "name": "ota_digest_start",
+    "path": "protocol/ota_writer.c",
+    "ret": "void",
+    "params": "void *context"
+  },
+  "h4201baa4": {
+    "key": "h4201baa4",
+    "role": "host",
+    "pc": "0x4201baa4",
+    "name": "ota_writer_cancel",
+    "path": "protocol/ota_writer.c",
+    "ret": "void",
+    "params": "void *context"
+  },
+  "h4201bae4": {
+    "key": "h4201bae4",
+    "role": "host",
+    "pc": "0x4201bae4",
+    "name": "ota_digest_update",
+    "path": "protocol/ota_writer.c",
+    "ret": "void",
+    "params": "void *context, const void *data, uint16_t size"
+  },
+  "h42026560": {
+    "key": "h42026560",
+    "role": "host",
+    "pc": "0x42026560",
+    "name": "is_partition_encrypted",
+    "path": "runtime/partition_policy.c",
+    "ret": "unsigned",
+    "params": "unsigned encrypted, unsigned type, unsigned subtype"
+  },
+  "h42023bfc": {
+    "key": "h42023bfc",
+    "role": "host",
+    "pc": "0x42023bfc",
+    "name": "esp_mbedtls_mem_free",
+    "path": "runtime/platform_hooks.c",
+    "ret": "void",
+    "params": "void *block"
+  },
+  "h420234f8": {
+    "key": "h420234f8",
+    "role": "host",
+    "pc": "0x420234f8",
+    "name": "esp_sha_acquire_hardware",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "h42023508": {
+    "key": "h42023508",
+    "role": "host",
+    "pc": "0x42023508",
+    "name": "esp_sha_release_hardware",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "h42023518": {
+    "key": "h42023518",
+    "role": "host",
+    "pc": "0x42023518",
+    "name": "esp_sha_set_mode",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "void",
+    "params": "unsigned mode"
+  },
+  "h42023528": {
+    "key": "h42023528",
+    "role": "host",
+    "pc": "0x42023528",
+    "name": "esp_sha_block",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "void",
+    "params": "unsigned mode, const uint32_t *data, uint8_t first"
+  },
+  "h42023a8c": {
+    "key": "h42023a8c",
+    "role": "host",
+    "pc": "0x42023a8c",
+    "name": "sha_hal_hash_block",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "void",
+    "params": "unsigned mode, const uint32_t *data, unsigned words, uint8_t first"
+  },
+  "h42023ad4": {
+    "key": "h42023ad4",
+    "role": "host",
+    "pc": "0x42023ad4",
+    "name": "sha_hal_hash_dma",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "void",
+    "params": "unsigned blocks, uint8_t first"
+  },
+  "h42023bb4": {
+    "key": "h42023bb4",
+    "role": "host",
+    "pc": "0x42023bb4",
+    "name": "sha_hal_sha512_init_hash",
+    "path": "runtime/sha_peripheral.c",
+    "ret": "void",
+    "params": "uint32_t value, uint8_t length"
+  },
+  "h40387578": {
+    "key": "h40387578",
+    "role": "host",
+    "pc": "0x40387578",
+    "name": "__stack_chk_fail",
+    "path": "runtime/stack_failure.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "h4038f43c": {
+    "key": "h4038f43c",
+    "role": "host",
+    "pc": "0x4038f43c",
+    "name": "vendor_find_by_endpoint",
+    "path": "tasks/link_workers.c",
+    "ret": "VendorSlot *",
+    "params": "u32 endpoint"
+  },
+  "h40382e20": {
+    "key": "h40382e20",
+    "role": "host",
+    "pc": "0x40382e20",
+    "name": "host_retry_interrupt_read",
+    "path": "usb/channel_callbacks.c",
+    "ret": "int",
+    "params": "HostBus *bus, unsigned channel, DwcChannel *state, HostUrb *urb"
+  },
+  "h420282f0": {
+    "key": "h420282f0",
+    "role": "host",
+    "pc": "0x420282f0",
+    "name": "dwc2_host_clock_gate",
+    "path": "usb/dwc2.c",
+    "ret": "void",
+    "params": "HostBus *bus, u8 gated"
+  },
+  "h4203457c": {
+    "key": "h4203457c",
+    "role": "host",
+    "pc": "0x4203457c",
+    "name": "host_set_frame_clock_blocked",
+    "path": "usb/lifecycle.c",
+    "ret": "void",
+    "params": "u8 blocked"
+  },
+  "h4200bd74": {
+    "key": "h4200bd74",
+    "role": "host",
+    "pc": "0x4200bd74",
+    "name": "vendor_clear_interface",
+    "path": "usb/vendor.c",
+    "ret": "void",
+    "params": "VendorInterface *object"
+  },
+  "h4038e08c": {
+    "key": "h4038e08c",
+    "role": "host",
+    "pc": "0x4038e08c",
+    "name": "vendor_history_drop",
+    "path": "usb/vendor_streams.c",
+    "ret": "void",
+    "params": "HostStream *stream, u32 sequence, int dropped"
+  }
+}

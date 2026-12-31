@@ -1,0 +1,290 @@
+{
+  "role": "host",
+  "size": 13088,
+  "sha256": "c69a72f02b49023a795f35ed83cf37b7c345d16982ecead8ec3fd750e2aa9117",
+  "entry": "0x403c8848",
+  "ld_scripts": [
+    "idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ld",
+    "idf/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld",
+    "idf/components/esp_rom/esp32s3/ld/esp32s3.rom.bt_funcs.ld",
+    "idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld",
+    "idf/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld",
+    "idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libc.ld",
+    "idf/components/soc/esp32s3/ld/esp32s3.peripherals.ld",
+    "idf/components/esp_hal_regi2c/esp32s3/rom.regi2c.ld",
+    "idf/components/esp_hal_wdt/esp32s3/rom.wdt.ld",
+    "config/host/bootloader.memory.ld",
+    "config/host/bootloader.sections.ld"
+  ],
+  "libs": [
+    "libhal.a",
+    "libesp_bootloader_format.a",
+    "libesp_hal_security.a",
+    "libbootloader_support.a",
+    "libefuse.a",
+    "libesp_hw_support.a",
+    "libesp_rom.a",
+    "libmain.a",
+    "libhal.a",
+    "libesp_bootloader_format.a",
+    "libesp_hal_security.a",
+    "libbootloader_support.a",
+    "libefuse.a",
+    "libesp_hw_support.a",
+    "libesp_rom.a",
+    "libhal.a",
+    "libesp_bootloader_format.a",
+    "libesp_hal_security.a",
+    "libbootloader_support.a",
+    "libefuse.a",
+    "libesp_hw_support.a",
+    "libesp_rom.a",
+    "libhal.a",
+    "libesp_bootloader_format.a",
+    "libesp_hal_security.a",
+    "libbootloader_support.a",
+    "libefuse.a",
+    "libesp_hw_support.a",
+    "libesp_rom.a",
+    "libhal.a",
+    "libesp_bootloader_format.a",
+    "libesp_hal_security.a",
+    "libbootloader_support.a",
+    "libefuse.a",
+    "libesp_hw_support.a",
+    "libesp_rom.a"
+  ],
+  "cflags": [
+    "-DBOOTLOADER_BUILD=1",
+    "-DESP_PLATFORM",
+    "-DIDF_VER=\"v6.1\"",
+    "-DNON_OS_BUILD=1",
+    "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+    "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+    "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+    "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+    "-D_GNU_SOURCE",
+    "-specs=config/picolibc.specs",
+    "-mlongcalls",
+    "-fno-builtin-memcpy",
+    "-fno-builtin-memset",
+    "-fno-builtin-bzero",
+    "-ffunction-sections",
+    "-fdata-sections",
+    "-gdwarf-4",
+    "-ggdb",
+    "-Os",
+    "-freorder-blocks",
+    "-mno-target-align",
+    "-fstrict-volatile-bitfields",
+    "-fno-jump-tables",
+    "-fno-tree-switch-conversion",
+    "-fno-stack-protector",
+    "-std=gnu23",
+    "-fzero-init-padding-bits=all",
+    "-fno-malloc-dce",
+    "-fmacro-prefix-map=idf=/IDF"
+  ],
+  "sources": [
+    {
+      "source": "idf/components/hal/efuse_hal.c",
+      "library": "libhal.a",
+      "includes": "config/host/include-0.rsp"
+    },
+    {
+      "source": "idf/components/hal/esp32s3/efuse_hal.c",
+      "library": "libhal.a",
+      "includes": "config/host/include-0.rsp"
+    },
+    {
+      "source": "idf/components/hal/mmu_hal.c",
+      "library": "libhal.a",
+      "includes": "config/host/include-0.rsp"
+    },
+    {
+      "source": "idf/components/hal/cache_hal.c",
+      "library": "libhal.a",
+      "includes": "config/host/include-0.rsp"
+    },
+    {
+      "source": "idf/components/esp_bootloader_format/esp_bootloader_desc.c",
+      "library": "libesp_bootloader_format.a",
+      "includes": "config/host/include-1.rsp"
+    },
+    {
+      "source": "idf/components/esp_hal_security/mpu_hal.c",
+      "library": "libesp_hal_security.a",
+      "includes": "config/host/include-2.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_common_loader.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_clock_init.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_mem.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_random.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_random_esp32s3.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32s3.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/flash_partitions.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/esp_image_format.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_sha.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_reset_common.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_init.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_console.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_console_loader.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/esp32s3/bootloader_soc.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/esp32s3/bootloader_esp32s3.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/bootloader_support/src/bootloader_panic.c",
+      "library": "libbootloader_support.a",
+      "includes": "config/host/include-3.rsp"
+    },
+    {
+      "source": "idf/components/efuse/esp32s3/esp_efuse_table.c",
+      "library": "libefuse.a",
+      "includes": "config/host/include-4.rsp"
+    },
+    {
+      "source": "idf/components/efuse/esp32s3/esp_efuse_fields.c",
+      "library": "libefuse.a",
+      "includes": "config/host/include-4.rsp"
+    },
+    {
+      "source": "idf/components/efuse/esp32s3/esp_efuse_utility.c",
+      "library": "libefuse.a",
+      "includes": "config/host/include-4.rsp"
+    },
+    {
+      "source": "idf/components/efuse/src/esp_efuse_api.c",
+      "library": "libefuse.a",
+      "includes": "config/host/include-4.rsp"
+    },
+    {
+      "source": "idf/components/efuse/src/esp_efuse_fields.c",
+      "library": "libefuse.a",
+      "includes": "config/host/include-4.rsp"
+    },
+    {
+      "source": "idf/components/efuse/src/esp_efuse_utility.c",
+      "library": "libefuse.a",
+      "includes": "config/host/include-4.rsp"
+    },
+    {
+      "source": "idf/components/efuse/src/efuse_controller/keys/with_key_purposes/esp_efuse_api_key.c",
+      "library": "libefuse.a",
+      "includes": "config/host/include-4.rsp"
+    },
+    {
+      "source": "idf/components/esp_hw_support/port/esp32s3/cpu_region_protect.c",
+      "library": "libesp_hw_support.a",
+      "includes": "config/host/include-5.rsp"
+    },
+    {
+      "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+      "library": "libesp_hw_support.a",
+      "includes": "config/host/include-5.rsp"
+    },
+    {
+      "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk_init.c",
+      "library": "libesp_hw_support.a",
+      "includes": "config/host/include-5.rsp"
+    },
+    {
+      "source": "idf/components/esp_hw_support/port/esp32s3/rtc_init.c",
+      "library": "libesp_hw_support.a",
+      "includes": "config/host/include-5.rsp"
+    },
+    {
+      "source": "idf/components/esp_hw_support/port/esp32s3/rtc_sleep.c",
+      "library": "libesp_hw_support.a",
+      "includes": "config/host/include-5.rsp"
+    },
+    {
+      "source": "idf/components/esp_hw_support/port/esp32s3/rtc_time.c",
+      "library": "libesp_hw_support.a",
+      "includes": "config/host/include-5.rsp"
+    },
+    {
+      "source": "idf/components/esp_rom/patches/esp_rom_sys.c",
+      "library": "libesp_rom.a",
+      "includes": "config/host/include-6.rsp"
+    },
+    {
+      "source": "idf/components/esp_rom/patches/esp_rom_cache_esp32s2_esp32s3.c",
+      "library": "libesp_rom.a",
+      "includes": "config/host/include-6.rsp"
+    },
+    {
+      "source": "idf/components/bootloader/subproject/main/bootloader_start.c",
+      "library": "libmain.a",
+      "includes": "config/host/include-7.rsp"
+    }
+  ]
+}

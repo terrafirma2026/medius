@@ -1,0 +1,946 @@
+[
+  {
+    "entry": "0x403c8848",
+    "name": "call_start_cpu0",
+    "sdk_symbol": "call_start_cpu0",
+    "source": "idf/components/bootloader/subproject/main/bootloader_start.c",
+    "length": 89,
+    "sha256": "0d44da646f82020c8aec85f932753008d70f216725d072952f55ababb00305af"
+  },
+  {
+    "entry": "0x403c88a4",
+    "name": "bootloader_enable_cpu0_recording",
+    "sdk_symbol": "bootloader_enable_cpu_reset_info",
+    "source": "idf/components/bootloader_support/src/esp32s3/bootloader_esp32s3.c",
+    "length": 60,
+    "sha256": "4f2021436e5a24fc8bbbf4ef3a576b6794233ef184be95c14d742076a5b464d5"
+  },
+  {
+    "entry": "0x403c88e0",
+    "name": "bootloader_read_cpu_record",
+    "sdk_symbol": "bootloader_dump_wdt_reset_info",
+    "source": "idf/components/bootloader_support/src/esp32s3/bootloader_esp32s3.c",
+    "length": 117,
+    "sha256": "f0b642d99fb2de46d68291d163f94fd9aaf9644b31cf8ff01bd329c013233010"
+  },
+  {
+    "entry": "0x403c8958",
+    "name": "bootloader_init",
+    "sdk_symbol": "bootloader_init",
+    "source": "idf/components/bootloader_support/src/esp32s3/bootloader_esp32s3.c",
+    "length": 193,
+    "sha256": "90808f618447a892fd407d313d5ca15c62c91e9f7477dfcddb09f83fa5bfbf7c"
+  },
+  {
+    "entry": "0x403c8a1c",
+    "name": "bootloader_clock_configure",
+    "sdk_symbol": "bootloader_clock_configure",
+    "source": "idf/components/bootloader_support/src/bootloader_clock_init.c",
+    "length": 178,
+    "sha256": "06a054d3151fd3e23ac02385e48218bcbee4383fc2cf4a111f044023ed4191f4"
+  },
+  {
+    "entry": "0x403c8ad0",
+    "name": "bootloader_init_mem",
+    "sdk_symbol": "bootloader_init_mem",
+    "source": "idf/components/bootloader_support/src/bootloader_mem.c",
+    "length": 8,
+    "sha256": "7ec1f9697b8b69356d9c857b31b7cc84c76f5e1907ef38b977392c7279d5a01f"
+  },
+  {
+    "entry": "0x403c8ad8",
+    "name": "bootloader_random_enable",
+    "sdk_symbol": "bootloader_random_enable",
+    "source": "idf/components/bootloader_support/src/bootloader_random_esp32s3.c",
+    "length": 714,
+    "sha256": "9580e11e194793ba93819f6e5441d57d86c3b041fc8c8faa30584bb4fff2c3b2"
+  },
+  {
+    "entry": "0x403c8da4",
+    "name": "bootloader_flash_update_id",
+    "sdk_symbol": "bootloader_flash_update_id",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32s3.c",
+    "length": 18,
+    "sha256": "c4b583b57c0bed04e15751784296d1f626ec0eed91bf3d942f178c7bf3d6c62d"
+  },
+  {
+    "entry": "0x403c8db8",
+    "name": "bootloader_init_spi_flash",
+    "sdk_symbol": "bootloader_init_spi_flash",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32s3.c",
+    "length": 153,
+    "sha256": "41b1c6d9fcb6e436a48d73ff85174dae6500a671497644e1b544a0fb015d3ae0"
+  },
+  {
+    "entry": "0x403c8e54",
+    "name": "bootloader_check_wdt_reset",
+    "sdk_symbol": "bootloader_check_reset",
+    "source": "idf/components/bootloader_support/src/bootloader_reset_common.c",
+    "length": 58,
+    "sha256": "051a6769ac6ce54a59a4a836f32aa3d395de1bd4984d4258e5eb752194311255"
+  },
+  {
+    "entry": "0x403c8e90",
+    "name": "bootloader_clear_bss_section",
+    "sdk_symbol": "bootloader_clear_bss_section",
+    "source": "idf/components/bootloader_support/src/bootloader_init.c",
+    "length": 22,
+    "sha256": "4fe820ecbbe12143d8fbb473ecff32aa5a97e9a51c67490186092fb1b230ca9f"
+  },
+  {
+    "entry": "0x403c8ea8",
+    "name": "bootloader_read_bootloader_header",
+    "sdk_symbol": "bootloader_read_bootloader_header",
+    "source": "idf/components/bootloader_support/src/bootloader_init.c",
+    "length": 28,
+    "sha256": "470386733c632b6301388bdce35bdfa7031bb6f2ad5e3704fa14a8b89d39ac8e"
+  },
+  {
+    "entry": "0x403c8ec4",
+    "name": "bootloader_check_bootloader_validity",
+    "sdk_symbol": "bootloader_check_bootloader_validity",
+    "source": "idf/components/bootloader_support/src/bootloader_init.c",
+    "length": 28,
+    "sha256": "d78d9a341cec15bd45189c588a98c8bec9ea4fb9dc0b79fc35e122f9b9b8a216"
+  },
+  {
+    "entry": "0x403c8ee0",
+    "name": "bootloader_config_wdt",
+    "sdk_symbol": "bootloader_config_wdt",
+    "source": "idf/components/bootloader_support/src/bootloader_init.c",
+    "length": 140,
+    "sha256": "3cc035ad72d4c97e083af81f401f7f66c01ef693a218af7d2cc606f2c5cb3e3b"
+  },
+  {
+    "entry": "0x403c8f6c",
+    "name": "bootloader_enable_random",
+    "sdk_symbol": "bootloader_enable_random",
+    "source": "idf/components/bootloader_support/src/bootloader_init.c",
+    "length": 8,
+    "sha256": "02fa5fe4c0f91bae4be3b47ceff252b0410400cad545e247114c44884b95494c"
+  },
+  {
+    "entry": "0x403c8f74",
+    "name": "bootloader_init_cache_mmu",
+    "sdk_symbol": "bootloader_init_ext_mem",
+    "source": "idf/components/bootloader_support/src/bootloader_init.c",
+    "length": 41,
+    "sha256": "ba4364faf853d4a94c6063cfa55f784ec5d3f635967a7b17a0801a5a5ba24896"
+  },
+  {
+    "entry": "0x403c8fa0",
+    "name": "bootloader_console_init",
+    "sdk_symbol": "bootloader_console_init",
+    "source": "idf/components/bootloader_support/src/bootloader_console.c",
+    "length": 177,
+    "sha256": "b976bb06b2d20e0907440556b7bdd8d4985dbda6a26c8e75d713d3049d286ede"
+  },
+  {
+    "entry": "0x403c9054",
+    "name": "esp_cpu_configure_region_protection",
+    "sdk_symbol": "esp_cpu_configure_region_protection",
+    "source": "idf/components/esp_hw_support/port/esp32s3/cpu_region_protect.c",
+    "length": 45,
+    "sha256": "3a52df0feff3c407e7ad12e7ed02b5d510b4dbf86235bb7107069f5c35526172"
+  },
+  {
+    "entry": "0x403c9084",
+    "name": "rtc_clk_init",
+    "sdk_symbol": "rtc_clk_init",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk_init.c",
+    "length": 266,
+    "sha256": "fea143fea61d4cb01c947a1a8bd30c55bf8c240659cc8943790723f263d87e22"
+  },
+  {
+    "entry": "0x403c9190",
+    "name": "esp_rom_install_uart_printf",
+    "sdk_symbol": "esp_rom_install_uart_printf",
+    "source": "idf/components/esp_rom/patches/esp_rom_sys.c",
+    "length": 33,
+    "sha256": "c3d9ac8e2fd90a38a2e9c663d252c8b9c0aa7c53434e4646c1f868e5cb42f856"
+  },
+  {
+    "entry": "0x403c91b4",
+    "name": "bootloader_is_wdt_reset",
+    "sdk_symbol": "bootloader_check_if_wdt_reset",
+    "source": "idf/components/bootloader_support/src/esp32s3/bootloader_esp32s3.c",
+    "length": 49,
+    "sha256": "1346414f791f9cd52123f7a9a8cdd367004e2b376b081bbaa1a6646f24cde906"
+  },
+  {
+    "entry": "0x403c91e8",
+    "name": "bootloader_print_banner",
+    "sdk_symbol": "bootloader_print_banner",
+    "source": "idf/components/bootloader_support/src/bootloader_init.c",
+    "length": 5,
+    "sha256": "a50f595a12cc6e7e90d28fa2424790fbfac53a684610d6fe5637b2112f16f23d"
+  },
+  {
+    "entry": "0x403c91f0",
+    "name": "mpu_hal_set_region_access",
+    "sdk_symbol": "mpu_hal_set_region_access",
+    "source": "idf/components/esp_hal_security/mpu_hal.c",
+    "length": 51,
+    "sha256": "798dea67a7e566657a48c67d8c451f3c25cd610b1e3a0948be7e023f3ecb5d3c"
+  },
+  {
+    "entry": "0x403cb94c",
+    "name": "bootloader_flash_execute_command_common",
+    "sdk_symbol": "bootloader_flash_execute_command_common",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 582,
+    "sha256": "0aad56336ede4d6e826af8a405f93e52873182b2c9ef17fb7e6bacd31a755ad6"
+  },
+  {
+    "entry": "0x403cbb94",
+    "name": "bootloader_execute_flash_command",
+    "sdk_symbol": "bootloader_execute_flash_command",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 32,
+    "sha256": "74b468241e518d06f4eb424a3e57c6adbc74ac311a6362e5abdfdc24ecb2c899"
+  },
+  {
+    "entry": "0x403cbbb4",
+    "name": "bootloader_flash_unlock",
+    "sdk_symbol": "bootloader_flash_unlock",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 313,
+    "sha256": "8b5a66890b52c06b8d1c988baf3dcffdf035bde18781e2b439e7eb80b065d230"
+  },
+  {
+    "entry": "0x403cbcf0",
+    "name": "bootloader_flash_read_sfdp",
+    "sdk_symbol": "bootloader_flash_read_sfdp",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 46,
+    "sha256": "6579e20f5703a8d3cea3b4070a18d362f720d7472f0294b17e31fa7194704010"
+  },
+  {
+    "entry": "0x403cbd20",
+    "name": "bootloader_read_flash_id",
+    "sdk_symbol": "bootloader_read_flash_id",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 38,
+    "sha256": "29591eafb42b963b9f1395eac8f5ff2fd022159eeb7198f8e059f68bc71c99ec"
+  },
+  {
+    "entry": "0x403cbd48",
+    "name": "bootloader_flash_xmc_startup",
+    "sdk_symbol": "bootloader_flash_xmc_startup",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 120,
+    "sha256": "d6bd595542a136dbdb7f53f4408735799a9c1509bf2f87a92a10ab730006a506"
+  },
+  {
+    "entry": "0x403cbdc0",
+    "name": "bootloader_flash_is_octal_mode_enabled",
+    "sdk_symbol": "bootloader_flash_is_octal_mode_enabled",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 16,
+    "sha256": "87bca21e847e5830c739c1466c3336501fdf9a8595917f099539e7bcb68518f4"
+  },
+  {
+    "entry": "0x403cbdd0",
+    "name": "bootloader_flash_cs_timing_config",
+    "sdk_symbol": "bootloader_flash_cs_timing_config",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32s3.c",
+    "length": 152,
+    "sha256": "d620446f00ad63baa16aa13576e9d2088936a167b1e5b64d9e5efa5507218df4"
+  },
+  {
+    "entry": "0x403cbe68",
+    "name": "bootloader_flash_set_dummy_out",
+    "sdk_symbol": "bootloader_flash_set_dummy_out",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32s3.c",
+    "length": 40,
+    "sha256": "ca383e1e4f746b4fe0a0ff258af6f05e35d77d03acda7a940a1196f2d7c93043"
+  },
+  {
+    "entry": "0x403cbe90",
+    "name": "bootloader_configure_spi_pins",
+    "sdk_symbol": "bootloader_configure_spi_pins",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32s3.c",
+    "length": 125,
+    "sha256": "a69d005e2b1405d69a8d55c28f40a6163dce432733717c08722270d5cd82a195"
+  },
+  {
+    "entry": "0x403cbf10",
+    "name": "esp_flash_encryption_enabled",
+    "sdk_symbol": "esp_efuse_is_flash_encryption_enabled",
+    "source": "idf/components/efuse/src/esp_efuse_fields.c",
+    "length": 10,
+    "sha256": "8e0e0d63258d44aca07b51223f1ab7146d129560dcf47cc44024ab130b5ce15c"
+  },
+  {
+    "entry": "0x403cbf1c",
+    "name": "rtc_clk_xtal_freq_get",
+    "sdk_symbol": "rtc_clk_xtal_freq_get",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 41,
+    "sha256": "d1df71b92bfbb8aaba8455893870e38372a4a6b9e3ce332db73c56f0e6fbe2c1"
+  },
+  {
+    "entry": "0x403cbf48",
+    "name": "rtc_clk_cpu_freq_get_config",
+    "sdk_symbol": "rtc_clk_cpu_freq_get_config",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 166,
+    "sha256": "2124ebde3608bbf255f090807f72fc4536325d031fe34a3a30055be4ac60516e"
+  },
+  {
+    "entry": "0x403cbff0",
+    "name": "rtc_clk_apb_freq_update",
+    "sdk_symbol": "rtc_clk_apb_freq_update",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 10,
+    "sha256": "89d6f0998ac7e606d6f23d0e72db0920bcb13c6ce47f8b83861462ede4422c4c"
+  },
+  {
+    "entry": "0x403cbffc",
+    "name": "rtc_clk_cpu_freq_to_xtal",
+    "sdk_symbol": "rtc_clk_cpu_freq_to_xtal",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 183,
+    "sha256": "211e21370a895f211c4b2eae9f02702a2579367ebe06100f0b1a314de5633c3b"
+  },
+  {
+    "entry": "0x403cc0b4",
+    "name": "efuse_hal_chip_revision",
+    "sdk_symbol": "efuse_hal_chip_revision",
+    "source": "idf/components/hal/efuse_hal.c",
+    "length": 24,
+    "sha256": "dd61e4a65c6dd0d9aabbde40ea7a4498f6a71fc73055dc3fdeba4f7f6f71ec9e"
+  },
+  {
+    "entry": "0x403cc0cc",
+    "name": "efuse_hal_blk_version",
+    "sdk_symbol": "efuse_hal_blk_version",
+    "source": "idf/components/hal/efuse_hal.c",
+    "length": 35,
+    "sha256": "91b79c26dcc4e7ad6f963334946e853b5a1abb02c252341f935e8ad9577aa29d"
+  },
+  {
+    "entry": "0x403cc0f0",
+    "name": "efuse_hal_get_disable_wafer_version_major",
+    "sdk_symbol": "efuse_hal_get_disable_wafer_version_major",
+    "source": "idf/components/hal/efuse_hal.c",
+    "length": 17,
+    "sha256": "5411f614df768755390b41c8c7d3dfe0dfb6c758b60a32aab42c2573dbabc57a"
+  },
+  {
+    "entry": "0x403cc104",
+    "name": "efuse_hal_get_disable_blk_version_major",
+    "sdk_symbol": "efuse_hal_get_disable_blk_version_major",
+    "source": "idf/components/hal/efuse_hal.c",
+    "length": 17,
+    "sha256": "0559157bdd6c66276d26b8899d1453537d7448421f369682c92f88581ec32a08"
+  },
+  {
+    "entry": "0x403cc118",
+    "name": "efuse_hal_flash_encryption_enabled",
+    "sdk_symbol": "efuse_hal_flash_encryption_enabled",
+    "source": "idf/components/hal/efuse_hal.c",
+    "length": 32,
+    "sha256": "2a8e7cc493b72428199190c0967ea78d5bf8f3a3579c0f9f33435f4aab890ccf"
+  },
+  {
+    "entry": "0x403cc138",
+    "name": "efuse_hal_get_major_chip_version",
+    "sdk_symbol": "efuse_hal_get_major_chip_version",
+    "source": "idf/components/hal/esp32s3/efuse_hal.c",
+    "length": 63,
+    "sha256": "5d9917aa15b13aba518c8572720a6a2b59cb62a97cd7942bce072fb2f7813ac9"
+  },
+  {
+    "entry": "0x403cc178",
+    "name": "efuse_hal_get_minor_chip_version",
+    "sdk_symbol": "efuse_hal_get_minor_chip_version",
+    "source": "idf/components/hal/esp32s3/efuse_hal.c",
+    "length": 57,
+    "sha256": "05b314ba93780a86b18653f1551124d66ad1036e4571338ab48ea78b31639f93"
+  },
+  {
+    "entry": "0x403cc1b4",
+    "name": "is_xmc_chip_strict",
+    "sdk_symbol": "is_xmc_chip_strict",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 73,
+    "sha256": "a23e61e107e6c44b5b2cfb4aa87b5c97f9f4ef1291f43cc2c9fe81e965c8e656"
+  },
+  {
+    "entry": "0x403cc200",
+    "name": "bootloader_chip_revision_valid",
+    "sdk_symbol": "bootloader_common_check_chip_revision_validity",
+    "source": "idf/components/bootloader_support/src/bootloader_common_loader.c",
+    "length": 86,
+    "sha256": "c8a0b8e9b60f0254e2c731023ba0328a177b139a15af6586f27aab59d372a809"
+  },
+  {
+    "entry": "0x403cc258",
+    "name": "bootloader_common_ota_select_crc",
+    "sdk_symbol": "bootloader_common_ota_select_crc",
+    "source": "idf/components/bootloader_support/src/bootloader_common_loader.c",
+    "length": 19,
+    "sha256": "5982237e818ecbd8a39bde1fc5b1a8769131846cf3f419e63665dfab266ea4ed"
+  },
+  {
+    "entry": "0x403cc26c",
+    "name": "bootloader_common_ota_select_valid",
+    "sdk_symbol": "bootloader_common_ota_select_valid",
+    "source": "idf/components/bootloader_support/src/bootloader_common_loader.c",
+    "length": 34,
+    "sha256": "bc5b36331c1471163c818035c7e9028bbf2059fff0a6c36708b7dd5e3a3b98e9"
+  },
+  {
+    "entry": "0x403cc290",
+    "name": "bootloader_common_check_efuse_blk_validity",
+    "sdk_symbol": "bootloader_common_check_efuse_blk_validity",
+    "source": "idf/components/bootloader_support/src/bootloader_common_loader.c",
+    "length": 71,
+    "sha256": "22595b15078f9943d0afad60029f3b0a47aeba781596a160f527e497d1e58c5f"
+  },
+  {
+    "entry": "0x403cc2d8",
+    "name": "bootloader_common_check_chip_validity",
+    "sdk_symbol": "bootloader_common_check_chip_validity",
+    "source": "idf/components/bootloader_support/src/bootloader_common_loader.c",
+    "length": 45,
+    "sha256": "27ec45d7edf5857839406613bb8ef993682bde5a11ad98c2c198c14784462a92"
+  },
+  {
+    "entry": "0x403cc308",
+    "name": "bootloader_common_get_active_otadata",
+    "sdk_symbol": "bootloader_common_get_active_otadata",
+    "source": "idf/components/bootloader_support/src/bootloader_common_loader.c",
+    "length": 38,
+    "sha256": "95dd6c24bbade44474e9ed9c3b4dcadc88f36d81983e8988caa9114040d8cc2a"
+  },
+  {
+    "entry": "0x403cc330",
+    "name": "bootloader_common_ota_select_invalid",
+    "sdk_symbol": "bootloader_common_ota_select_invalid",
+    "source": "idf/components/bootloader_support/src/bootloader_common_loader.c",
+    "length": 30,
+    "sha256": "135fdbac3bb1bc1d6a5f9e91de0c1f337bd684d5a1db9152634e4387579373a1"
+  },
+  {
+    "entry": "0x403cc350",
+    "name": "bootloader_common_select_otadata",
+    "sdk_symbol": "bootloader_common_select_otadata",
+    "source": "idf/components/bootloader_support/src/bootloader_common_loader.c",
+    "length": 69,
+    "sha256": "ba24dc7d91ae52fa00195f383b7cfe66cb094525a9d802444760781fddcfd47e"
+  },
+  {
+    "entry": "0x403cc398",
+    "name": "bootloader_mmap",
+    "sdk_symbol": "bootloader_mmap",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 97,
+    "sha256": "96e5abf20b8ffe0292fba3b7e1772f5395323d75bc269d09ead5c3941e75ba15"
+  },
+  {
+    "entry": "0x403cc3fc",
+    "name": "bootloader_munmap",
+    "sdk_symbol": "bootloader_munmap",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 33,
+    "sha256": "766b39b1ddf888bc22aca26d03a2423b1621f456b82f40f25d8a846698c8c0c8"
+  },
+  {
+    "entry": "0x403cc420",
+    "name": "bootloader_flash_read",
+    "sdk_symbol": "bootloader_flash_read",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 164,
+    "sha256": "e83aadb57e0d00cf1f81c200a9b884d6378186f482f244903f50041fcd605ee4"
+  },
+  {
+    "entry": "0x403cc4c4",
+    "name": "bootloader_flash_erase_sector",
+    "sdk_symbol": "bootloader_flash_erase_sector",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 21,
+    "sha256": "f64afc1e1cfa5ecf24c06385eab4a9cf1562fcc8682558cbb7f62306ce1d31ad"
+  },
+  {
+    "entry": "0x403cc4dc",
+    "name": "bootloader_flash_write",
+    "sdk_symbol": "bootloader_flash_write",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 72,
+    "sha256": "088fefdb43a0cf46624ef069809491d9c4b002060f63a089fe0a7439e0b539fa"
+  },
+  {
+    "entry": "0x403cc524",
+    "name": "bootloader_flash_write_disable",
+    "sdk_symbol": "bootloader_enable_wp",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 19,
+    "sha256": "1dded0f05312c962ad64bf1c717cc1600e9e73deeb02f1c9f10c3e0b276badc7"
+  },
+  {
+    "entry": "0x403cc538",
+    "name": "bootloader_flash_get_spi_mode",
+    "sdk_symbol": "bootloader_flash_get_spi_mode",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 46,
+    "sha256": "8617f52a98863dacc7a3876559f95b1ec3e5c8bb70ddc66c21ea280e1d6d5b49"
+  },
+  {
+    "entry": "0x403cc568",
+    "name": "spi_to_esp_err",
+    "sdk_symbol": "spi_to_esp_err",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 31,
+    "sha256": "9cf3794c0465e8d0c22f113ec8c120564422ac9e1a6b3d4ae05023c4f2c2a373"
+  },
+  {
+    "entry": "0x403cc588",
+    "name": "bootloader_mmap_get_free_pages",
+    "sdk_symbol": "bootloader_mmap_get_free_pages",
+    "source": "idf/components/bootloader_support/bootloader_flash/src/bootloader_flash.c",
+    "length": 8,
+    "sha256": "d88b671510561e43f449f1fe64c0281f85ce1fa93894b8b212709f83182aca31"
+  },
+  {
+    "entry": "0x403cc590",
+    "name": "bootloader_fill_random",
+    "sdk_symbol": "bootloader_fill_random",
+    "source": "idf/components/bootloader_support/src/bootloader_random.c",
+    "length": 80,
+    "sha256": "115a7f2f6acb226e4489b0fed8e239201195edb7bbdce4f695c8e5274730c718"
+  },
+  {
+    "entry": "0x403cc5e0",
+    "name": "bootloader_random_disable",
+    "sdk_symbol": "bootloader_random_disable",
+    "source": "idf/components/bootloader_support/src/bootloader_random_esp32s3.c",
+    "length": 319,
+    "sha256": "3c641c8f00e0f8871160e622edcf1825e8ace85b03a5b9955c92ead4ae0032a8"
+  },
+  {
+    "entry": "0x403cc720",
+    "name": "try_load_partition",
+    "sdk_symbol": "try_load_partition",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 27,
+    "sha256": "c40c41593ed869665c6baf0780bfe84dac26d9b2e16339815e053b598392c5f3"
+  },
+  {
+    "entry": "0x403cc73c",
+    "name": "cache_ll_l1_enable_bus",
+    "sdk_symbol": "cache_ll_l1_enable_bus",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 62,
+    "sha256": "fa659acd608824eafce230e71d28de0480e276720a03b261f730f3757853dad9"
+  },
+  {
+    "entry": "0x403cc77c",
+    "name": "write_otadata",
+    "sdk_symbol": "write_otadata$isra$0",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 26,
+    "sha256": "76fcb239c45e923fdc5c2bc6ff48905ef36a1ac781005fed07557a0f0a9c08e5"
+  },
+  {
+    "entry": "0x403cc798",
+    "name": "set_actual_ota_seq",
+    "sdk_symbol": "set_actual_ota_seq",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 57,
+    "sha256": "add9437a6cde813ed6f7b2e60ea2103f118982b3ab1a8fce7ee5691dfc75fd12"
+  },
+  {
+    "entry": "0x403cc7d4",
+    "name": "cache_ll_l1_get_bus",
+    "sdk_symbol": "cache_ll_l1_get_bus$isra$0",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 62,
+    "sha256": "c33a1c74756d7db6ca1d8a9181d3591fc323c946c4e515b424a7653e1b7c9c37"
+  },
+  {
+    "entry": "0x403cc814",
+    "name": "load_image",
+    "sdk_symbol": "load_image",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 279,
+    "sha256": "7f6d3080d823798547d9f8ff9ae7b7dfc0bf892dc16fa1d3f18eba42db57191f"
+  },
+  {
+    "entry": "0x403cc92c",
+    "name": "bootloader_common_read_otadata",
+    "sdk_symbol": "bootloader_common_read_otadata",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 72,
+    "sha256": "5c4299896dcf3204c5448b74f6fb0816e9393f6c2cbaf2cc7b9e06372f824aec"
+  },
+  {
+    "entry": "0x403cc974",
+    "name": "bootloader_utility_load_partition_table",
+    "sdk_symbol": "bootloader_utility_load_partition_table",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 160,
+    "sha256": "4ed64482104e70183481c5d5a8f0d97febcd869030943feb10cbc58323ba8d30"
+  },
+  {
+    "entry": "0x403cca14",
+    "name": "bootloader_utility_get_selected_boot_partition",
+    "sdk_symbol": "bootloader_utility_get_selected_boot_partition",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 212,
+    "sha256": "84b0a7c74f5f6a38698947b7f64ecfa2d74224962532da44c5fcbc020f6ea1e9"
+  },
+  {
+    "entry": "0x403ccae8",
+    "name": "bootloader_reset",
+    "sdk_symbol": "bootloader_reset",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 24,
+    "sha256": "6904585b97f04cf0f7d9bc1bf638031225301d956ad968010fc8836e0ae1c62d"
+  },
+  {
+    "entry": "0x403ccb00",
+    "name": "bootloader_utility_load_boot_image",
+    "sdk_symbol": "bootloader_utility_load_boot_image",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 158,
+    "sha256": "899bcb2501bfa05fee0d2a3def78fba19c09e864309decf2501936c0136be719"
+  },
+  {
+    "entry": "0x403ccba0",
+    "name": "index_to_partition",
+    "sdk_symbol": "index_to_partition",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 62,
+    "sha256": "2aae2893dd44f38b643aa9498ac9530583328abdfc7b49e64d35e0a010a56016"
+  },
+  {
+    "entry": "0x403ccbe0",
+    "name": "bootloader_debug_buffer",
+    "sdk_symbol": "bootloader_debug_buffer",
+    "source": "idf/components/bootloader_support/src/bootloader_utility.c",
+    "length": 5,
+    "sha256": "a50f595a12cc6e7e90d28fa2424790fbfac53a684610d6fe5637b2112f16f23d"
+  },
+  {
+    "entry": "0x403ccbe8",
+    "name": "bootloader_sha256_start",
+    "sdk_symbol": "bootloader_sha256_start",
+    "source": "idf/components/bootloader_support/src/bootloader_sha.c",
+    "length": 24,
+    "sha256": "3c85226d0800bc25b8a3b25b6e793cfa466f8ab3b01bb679fe2d2523889e0798"
+  },
+  {
+    "entry": "0x403ccc00",
+    "name": "bootloader_sha256_data",
+    "sdk_symbol": "bootloader_sha256_data",
+    "source": "idf/components/bootloader_support/src/bootloader_sha.c",
+    "length": 34,
+    "sha256": "469e104123f248ce8518c61ecc6028c0c71cf665ac8fae6747ea04cbcfe0cf51"
+  },
+  {
+    "entry": "0x403ccc24",
+    "name": "bootloader_sha256_finish",
+    "sdk_symbol": "bootloader_sha256_finish",
+    "source": "idf/components/bootloader_support/src/bootloader_sha.c",
+    "length": 46,
+    "sha256": "7c5a0a4e68296bf95c2d4c503aeaeed1dcda5b692239eb5fcd990dbefea96b16"
+  },
+  {
+    "entry": "0x403ccc54",
+    "name": "bootloader_console_deinit",
+    "sdk_symbol": "bootloader_console_deinit",
+    "source": "idf/components/bootloader_support/src/bootloader_console_loader.c",
+    "length": 13,
+    "sha256": "1b1f5219b5336e588d5aeccc0ea389d877456cec070bb700f3f30e4e10698307"
+  },
+  {
+    "entry": "0x403ccc64",
+    "name": "abort",
+    "sdk_symbol": "abort",
+    "source": "idf/components/bootloader_support/src/bootloader_panic.c",
+    "length": 45,
+    "sha256": "928bdf8376c9acff790ace82ad0c097f065bf79dc5348736f3303c51c289ab62"
+  },
+  {
+    "entry": "0x403ccc94",
+    "name": "__assert_func",
+    "sdk_symbol": "__assert_func",
+    "source": "idf/components/bootloader_support/src/bootloader_panic.c",
+    "length": 6,
+    "sha256": "83d5c5b3ae4d998d422594055fecf41b387cc61411bc96facf60278430f0e01b"
+  },
+  {
+    "entry": "0x403ccc9c",
+    "name": "bootloader_ana_super_wdt_reset_config",
+    "sdk_symbol": "bootloader_ana_super_wdt_reset_config",
+    "source": "idf/components/bootloader_support/src/esp32s3/bootloader_soc.c",
+    "length": 58,
+    "sha256": "e9a07f8b58391e733ea355fd06496d348fc61a1d87e19ee6acf3640c36827122"
+  },
+  {
+    "entry": "0x403cccd8",
+    "name": "bootloader_ana_clock_glitch_reset_config",
+    "sdk_symbol": "bootloader_ana_clock_glitch_reset_config",
+    "source": "idf/components/bootloader_support/src/esp32s3/bootloader_soc.c",
+    "length": 58,
+    "sha256": "616eeae23798e4146651d0218a866ac07d9aca08bdaa18a68b9f38e4c64c226f"
+  },
+  {
+    "entry": "0x403ccd14",
+    "name": "bootloader_util_regions_overlap",
+    "sdk_symbol": "bootloader_util_regions_overlap",
+    "source": "idf/components/bootloader_support/src/esp_image_format.c",
+    "length": 34,
+    "sha256": "4b4c939b2fdd234f96e65480b89ad184c3a12175120f63626221a93270e66492"
+  },
+  {
+    "entry": "0x403ccd38",
+    "name": "verify_load_addresses",
+    "sdk_symbol": "verify_load_addresses$constprop$0$isra$0",
+    "source": "idf/components/bootloader_support/src/esp_image_format.c",
+    "length": 312,
+    "sha256": "c11e881c7be9257cdd1ebf899d90051e84c5bd4436f6ca7c263a672569cb984f"
+  },
+  {
+    "entry": "0x403cce70",
+    "name": "process_checksum",
+    "sdk_symbol": "process_checksum$isra$0",
+    "source": "idf/components/bootloader_support/src/esp_image_format.c",
+    "length": 123,
+    "sha256": "91d36ed7c13194ec744d1b14722bcfbc42f895d4b69afe542dff75c9bbb9f93a"
+  },
+  {
+    "entry": "0x403cceec",
+    "name": "should_load",
+    "sdk_symbol": "should_load",
+    "source": "idf/components/bootloader_support/src/esp_image_format.c",
+    "length": 111,
+    "sha256": "26d4176182766fcbe210eb3ce0ae2ff4c972f5910f77d51d570989965dd5f226"
+  },
+  {
+    "entry": "0x403ccf5c",
+    "name": "process_segments",
+    "sdk_symbol": "process_segments$isra$0",
+    "source": "idf/components/bootloader_support/src/esp_image_format.c",
+    "length": 535,
+    "sha256": "85f92aec30e772b44faf167a773b6e9c6e52a121f0e918ce0f77582eee3e098c"
+  },
+  {
+    "entry": "0x403cd174",
+    "name": "process_image_header",
+    "sdk_symbol": "process_image_header$isra$0",
+    "source": "idf/components/bootloader_support/src/esp_image_format.c",
+    "length": 143,
+    "sha256": "3dbefea2bcb98a012a741eed599471aea27386127f820453b808afe20ba6bf88"
+  },
+  {
+    "entry": "0x403cd204",
+    "name": "image_load",
+    "sdk_symbol": "image_load",
+    "source": "idf/components/bootloader_support/src/esp_image_format.c",
+    "length": 439,
+    "sha256": "59f0fe53840ac5d80763b81b0c6fc55a5b96abd7a50ca21b6fd628ebde1ebf63"
+  },
+  {
+    "entry": "0x403cd3bc",
+    "name": "bootloader_load_image",
+    "sdk_symbol": "bootloader_load_image",
+    "source": "idf/components/bootloader_support/src/esp_image_format.c",
+    "length": 19,
+    "sha256": "b3641bd01a4ff56bcdeccb47e1273eb1ecb04e7b1e419bdc28447b67d0d2ca62"
+  },
+  {
+    "entry": "0x403cd3d0",
+    "name": "esp_partition_table_verify",
+    "sdk_symbol": "esp_partition_table_verify",
+    "source": "idf/components/bootloader_support/src/flash_partitions.c",
+    "length": 170,
+    "sha256": "d9ba2bf6c2c73a412a9e34716e6c813d791e17cf58c84b0e6ae6228c3c5f9e5f"
+  },
+  {
+    "entry": "0x403cd47c",
+    "name": "mmu_hal_unmap_all",
+    "sdk_symbol": "mmu_hal_unmap_all",
+    "source": "idf/components/hal/mmu_hal.c",
+    "length": 50,
+    "sha256": "939502ab0bc1102a7a640af7c811d1d5af400624b8fb9b85a2271a8fe9302b92"
+  },
+  {
+    "entry": "0x403cd4b0",
+    "name": "mmu_hal_init",
+    "sdk_symbol": "mmu_hal_init",
+    "source": "idf/components/hal/mmu_hal.c",
+    "length": 38,
+    "sha256": "cdc5fb65959e2f7ba9d9a52532f8dba47e157d355d151ce1abaefface5a1731d"
+  },
+  {
+    "entry": "0x403cd4d8",
+    "name": "mmu_hal_check_valid_ext_vaddr_region",
+    "sdk_symbol": "mmu_hal_check_valid_ext_vaddr_region",
+    "source": "idf/components/hal/mmu_hal.c",
+    "length": 79,
+    "sha256": "3cb256f12c2b2532b2083214ae1de8dbe1b38ddb0602521e437bab0c660c0415"
+  },
+  {
+    "entry": "0x403cd528",
+    "name": "mmu_hal_map_region",
+    "sdk_symbol": "mmu_hal_map_region",
+    "source": "idf/components/hal/mmu_hal.c",
+    "length": 111,
+    "sha256": "0a986c86b62b0ef97ffaf64b347fc9631cbe0841964ccb178fefcaa24609f0c7"
+  },
+  {
+    "entry": "0x403cd598",
+    "name": "s_cache_hal_init_ctx",
+    "sdk_symbol": "s_cache_hal_init_ctx",
+    "source": "idf/components/hal/cache_hal.c",
+    "length": 58,
+    "sha256": "cffb90e926d5f322e1ceb242871adf3fd441e1ffc7ccd55993999f9f5797de48"
+  },
+  {
+    "entry": "0x403cd5d4",
+    "name": "cache_hal_init",
+    "sdk_symbol": "cache_hal_init",
+    "source": "idf/components/hal/cache_hal.c",
+    "length": 123,
+    "sha256": "d37ad13d3c554bde2b66431776d14d04cf85b0372a328f3a9f4882d91ea0ff86"
+  },
+  {
+    "entry": "0x403cd650",
+    "name": "cache_hal_disable",
+    "sdk_symbol": "cache_hal_disable",
+    "source": "idf/components/hal/cache_hal.c",
+    "length": 40,
+    "sha256": "17ed085d271cfe9f2b3d9c3ceb4f5802ac4e32adc9fa6c61afccc6ca70179b3e"
+  },
+  {
+    "entry": "0x403cd678",
+    "name": "cache_hal_enable",
+    "sdk_symbol": "cache_hal_enable",
+    "source": "idf/components/hal/cache_hal.c",
+    "length": 55,
+    "sha256": "3dba34a7841219c316c3f31bee5c6b59e2d8da3a6d89c72a2bb4b77032c91442"
+  },
+  {
+    "entry": "0x403cd6b0",
+    "name": "rtc_clk_32k_enable",
+    "sdk_symbol": "rtc_clk_32k_enable",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 205,
+    "sha256": "66fb82819d382ea10af9af4d5c7bae94709c13604be9900a80193787beaedf44"
+  },
+  {
+    "entry": "0x403cd780",
+    "name": "rtc_clk_8m_enable",
+    "sdk_symbol": "rtc_clk_8m_enable",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 131,
+    "sha256": "0aa8093f0ee9bafa0eb9823cf92b5cefdbc6ced7dfa17034005522bf92fce434"
+  },
+  {
+    "entry": "0x403cd804",
+    "name": "rtc_clk_slow_src_set",
+    "sdk_symbol": "rtc_clk_slow_src_set",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 121,
+    "sha256": "ec32ff5876bc8f179856fcf7377711348e14e6b5698677e33cacb1cdd5fa43ab"
+  },
+  {
+    "entry": "0x403cd880",
+    "name": "rtc_clk_slow_src_get",
+    "sdk_symbol": "rtc_clk_slow_src_get",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 30,
+    "sha256": "47d4104b71abcde0b692cd15a0718848824b7ee9a31492aa3faff2ca25539e30"
+  },
+  {
+    "entry": "0x403cd8a0",
+    "name": "rtc_clk_slow_freq_get_hz",
+    "sdk_symbol": "rtc_clk_slow_freq_get_hz",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 28,
+    "sha256": "d573b89d33c402de5ea5a15f28c161a531c878e41bdcfe5e059b50210f46d560"
+  },
+  {
+    "entry": "0x403cd8bc",
+    "name": "rtc_clk_fast_src_set",
+    "sdk_symbol": "rtc_clk_fast_src_set",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 59,
+    "sha256": "76d18d862d0c189b6ad39b44a1699f580843a03e1a73f7141025f099a591da08"
+  },
+  {
+    "entry": "0x403cd8f8",
+    "name": "rtc_clk_fast_src_get",
+    "sdk_symbol": "rtc_clk_fast_src_get",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 16,
+    "sha256": "6b5c34643df5a1ced66fb039c3fed78679f695db4f29a777289bc4040cce95b8"
+  },
+  {
+    "entry": "0x403cd908",
+    "name": "rtc_clk_cpu_freq_mhz_to_config",
+    "sdk_symbol": "rtc_clk_cpu_freq_mhz_to_config",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 85,
+    "sha256": "7bb14ce91fca408d89d2bef14ea8a4a3e80c11b9034ca85cae5b6e869a08c242"
+  },
+  {
+    "entry": "0x403cd960",
+    "name": "rtc_clk_xtal_freq_update",
+    "sdk_symbol": "rtc_clk_xtal_freq_update",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 38,
+    "sha256": "9876de4d4b5646094b476cc569b84e44266f6c72af5fed66c636c48ca5d7fb88"
+  },
+  {
+    "entry": "0x403cd988",
+    "name": "rtc_clk_cpu_freq_to_pll_mhz",
+    "sdk_symbol": "rtc_clk_cpu_freq_to_pll_mhz",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 360,
+    "sha256": "a4bc917f85dc493a729105730801162a8b5f81c429069e897154cdaae92d00e0"
+  },
+  {
+    "entry": "0x403cdaf0",
+    "name": "rtc_clk_cpu_freq_set_config",
+    "sdk_symbol": "rtc_clk_cpu_freq_set_config",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 487,
+    "sha256": "269549ff560e9e27ad668b84e2582508e7be6a018ab8ed18a041317e7ec848ae"
+  },
+  {
+    "entry": "0x403cdcd8",
+    "name": "rtc_clk_apb_freq_get",
+    "sdk_symbol": "rtc_clk_apb_freq_get",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 10,
+    "sha256": "5ffeb5e08006ce825c3e38b1b791b2bec1cc9db1e9cb5c99c56e0e55f1453c54"
+  },
+  {
+    "entry": "0x403cdce4",
+    "name": "rtc_clk_divider_set",
+    "sdk_symbol": "rtc_clk_divider_set",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 76,
+    "sha256": "0a07eee3ef67d8b1f07ab6d58849357bfd9dfb4171d4797ebfd28fdd5b141fe7"
+  },
+  {
+    "entry": "0x403cdd30",
+    "name": "rtc_clk_8m_divider_set",
+    "sdk_symbol": "rtc_clk_8m_divider_set",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_clk.c",
+    "length": 74,
+    "sha256": "e850cdf4ba47ebe9ac9449c74f5f00cacd4c0e5202e2cd5947f11a85c5caed73"
+  },
+  {
+    "entry": "0x403cdd7c",
+    "name": "enable_timer_group0_for_calibration",
+    "sdk_symbol": "enable_timer_group0_for_calibration",
+    "source": "idf/components/esp_hw_support/port/esp32s3/rtc_time.c",
+    "length": 80,
+    "sha256": "9e69d63884d2f56b2e84cbbfab38f4966871ccee412d1264949ef2c5fd31b237"
+  }
+]

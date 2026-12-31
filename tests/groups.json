@@ -1,0 +1,398 @@
+{
+  "usb": {
+    "host": {
+      "selections": {
+        "0x4200a428": "usb/hid.c:host_hid_class_connect",
+        "0x4200a668": "usb/hub.c:usbh_find_port_in_hub",
+        "0x4200a72c": "usb/enumeration.c:usbh_valid_ep0_packet_size",
+        "0x4200a7f8": "usb/configuration.c:parse_configuration",
+        "0x4200ac3c": "usb/configuration.c:usbh_bind_interfaces",
+        "0x4200adfc": "usb/hub.c:usbh_hubport_release",
+        "0x4200aefc": "usb/enumeration.c:usbh_initialize",
+        "0x4200b1a0": "usb/enumeration.c:usbh_enumerate",
+        "0x4200b680": "usb/hub.c:usbh_hub_get_port_status",
+        "0x4200b874": "usb/hub.c:usbh_hub_thread",
+        "0x4200bfb4": "usb/vendor.c:vendor_initialize_interface",
+        "0x4200c578": "usb/vendor.c:vendor_restore_configuration",
+        "0x4200c740": "usb/outbound.c:out_submit",
+        "0x4200c87c": "usb/outbound.c:out_ack_head",
+        "0x4200c9c0": "usb/outbound.c:out_try_submit",
+        "0x4200cb0c": "usb/outbound.c:out_discard_through",
+        "0x4200cc28": "usb/outbound.c:out_enqueue",
+        "0x4200cfec": "usb/outbound.c:out_worker",
+        "0x4200d258": "usb/outbound.c:out_quiesce",
+        "0x4200d380": "usb/outbound.c:out_complete",
+        "0x4200d764": "usb/outbound.c:out_register",
+        "0x4200dae8": "usb/outbound.c:out_pending_through",
+        "0x4200dbac": "usb/outbound.c:out_pending",
+        "0x4200dcc4": "usb/lifecycle.c:out_reset_toggles_resume",
+        "0x4200e094": "usb/lifecycle.c:host_has_vendor_47d0",
+        "0x4200e824": "enumeration/capture_descriptors.c:sub_4200e824",
+        "0x4200e958": "enumeration/capture_statistics.c:sub_4200e958",
+        "0x4200eae0": "enumeration/capture_statistics.c:sub_4200eae0",
+        "0x4200eb30": "enumeration/capture_statistics.c:sub_4200eb30",
+        "0x42011160": "enumeration/capture_process.c:capture_process_entries",
+        "0x42014cd8": "enumeration/capture_helpers.c:sub_42014cd8",
+        "0x42026298": "usb/lifecycle.c:host_find_vendor_47d0",
+        "0x42026978": "usb/dwc2.c:usbh_cancel_urb",
+        "0x42026ba0": "usb/dwc2.c:dwc2_host_start_control",
+        "0x42027290": "usb/dwc2.c:dwc2_host_split_fifos",
+        "0x42027438": "usb/dwc2.c:dwc2_host_close_periodic",
+        "0x4202e570": "usb/vendor_streams.c:vendor_wait_activity",
+        "0x4202e5d0": "usb/streams.c:host_stream_initial_halt",
+        "0x420304ec": "usb/streams.c:host_configure_stream",
+        "0x420306e4": "usb/streams.c:hid_allocate_stream",
+        "0x4203154c": "usb/vendor_streams.c:vendor_resume_port_streams",
+        "0x42031684": "usb/vendor_streams.c:vendor_reset_saved_state",
+        "0x420318d0": "usb/outbound.c:host_reserved_input_slots",
+        "0x42031988": "usb/periodic.c:host_count_endpoint_channels",
+        "0x42031a84": "usb/periodic.c:host_iso_wait_idle",
+        "0x42031adc": "usb/periodic.c:host_allocate_iso_packet_memory",
+        "0x4203227c": "usb/periodic.c:host_pause_iso",
+        "0x420345cc": "usb/streams.c:host_set_sof_interrupt",
+        "0x42034b28": "usb/hid.c:hid_fetch_report_descriptor",
+        "0x42034ea8": "usb/hid.c:hid_max_input_report_size",
+        "0x420355f8": "usb/hid.c:pick_interrupt_endpoints",
+        "0x420362d0": "usb/enumeration.c:select_enumeration_configuration",
+        "0x42036a14": "usb/hid.c:hid_store_report_descriptor",
+        "0x42039b38": "usb/streams.c:hid_initialize_endpoint",
+        "0x4203c980": "usb/lifecycle.c:usb_host_event_callback",
+        "0x4203ca60": "usb/lifecycle.c:host_forwarding_indicator",
+        "0x4203d614": "usb/lifecycle.c:host_prepare_enumeration",
+        "0x4203d67c": "usb/hid.c:hid_attach_interface",
+        "0x4203d920": "usb/enumeration.c:host_enumeration_timer_restart"
+      },
+      "sha256": {
+        "app.bin": "a6b0a3e7d0c47e45a4fbf47c76fc2580595932f9f24c73288722956654bbe9cf",
+        "bootloader.bin": "c69a72f02b49023a795f35ed83cf37b7c345d16982ecead8ec3fd750e2aa9117",
+        "factory.bin": "06638f68b4b31efcb4d1dedbf2e25b07e454188930560787a00abf3c52641410"
+      }
+    },
+    "device": {
+      "selections": {
+        "0x4202fea0": "usb/usb_core.c:usbd_reset_event",
+        "0x4202ff9c": "usb/usb_core.c:usbd_desc_register",
+        "0x4202fff4": "usb/usb_core.c:usbd_add_interface",
+        "0x4203002c": "usb/usb_core.c:usbd_add_endpoint",
+        "0x420300cc": "usb/ep0_events.c:usbd_wait_late_sync_setup",
+        "0x42030128": "usb/ep0_events.c:usbd_submit_sync_setup",
+        "0x420301e0": "usb/usb_core.c:usbd_initialize",
+        "0x4203ad00": "usb/ep0_policy.c:ep0_dispatch_sync_route"
+      },
+      "sha256": {
+        "app.bin": "1e3e0ca210da5a80385b1951b68e993391b4315bb184265afebf56d499dfb299",
+        "bootloader.bin": "d38d39b00926e6292e89a47e6e2dfac9a6e53c868ae82ffd193f7119f6f48844",
+        "factory.bin": "07723b97f47606d1740bfc6868f34f49e9c2e41a4253f0333920c307965f03c7"
+      }
+    }
+  },
+  "startup": {
+    "host": {
+      "selections": {
+        "0x4200d724": "startup/workers.c:out_init",
+        "0x4200e510": "startup/main.c:host_send_image_status",
+        "0x4201bed8": "power/indicators.c:sub_4201bed8",
+        "0x4201bfd8": "power/indicators.c:sub_4201bfd8",
+        "0x420290bc": "tasks/link_workers.c:link_configure_receive",
+        "0x42029140": "tasks/link_workers.c:link_configure_soft_receive",
+        "0x42029450": "startup/link.c:link_init",
+        "0x4202dca4": "startup/workers.c:host_control_pipe_initialize",
+        "0x4202dd6c": "tasks/link_workers.c:host_pipe_submit_event1",
+        "0x4202e240": "tasks/link_workers.c:host_pipe_submit_event4",
+        "0x4202ead8": "tasks/link_workers.c:vendor_forward_task",
+        "0x4202ef08": "power/polling_resume.c:host_resume_stream_polling",
+        "0x4202fce4": "startup/workers.c:vendor_start_workers",
+        "0x42031308": "power/stream_power.c:sub_42031308",
+        "0x42031488": "power/stream_power.c:sub_42031488",
+        "0x420314dc": "power/stream_power.c:sub_420314dc",
+        "0x42032300": "startup/main.c:host_heartbeat_task",
+        "0x42032540": "startup/workers.c:host_motion_initialize",
+        "0x42035054": "tasks/link_workers.c:host_admit_link_frame",
+        "0x42035478": "power/control_power.c:sub_42035478",
+        "0x4203d3f0": "tasks/link_workers.c:hid_get_report_enqueue",
+        "0x4203d4cc": "startup/workers.c:host_workers_initialize",
+        "0x4203ef1c": "startup/workers.c:motion_start_renderer"
+      },
+      "sha256": {
+        "app.bin": "8a3963095e04c5d5d0208d52aeefe1de9ba2a8c468cce4090ccc0489d059be45",
+        "bootloader.bin": "c69a72f02b49023a795f35ed83cf37b7c345d16982ecead8ec3fd750e2aa9117",
+        "factory.bin": "4a46f8fe2216b7f418ead96397810d587c795c23e7296c3689ca8052d1d97b45"
+      }
+    },
+    "device": {
+      "selections": {
+        "0x4200dd44": "startup/workers.c:usb_start_auxiliary_timer",
+        "0x4200de94": "startup/tasks.c:usb_osal_thread_create_with_reserved_ep0",
+        "0x42013bc4": "startup/link.c:control_uart_init",
+        "0x4201da58": "power/indicators.c:sub_4201da58",
+        "0x4201da88": "power/indicators.c:sub_4201da88",
+        "0x4203122c": "startup/link.c:link_init",
+        "0x42033a8c": "startup/tasks.c:xPortStartScheduler",
+        "0x42038384": "startup/main.c:clone_request",
+        "0x420384e4": "startup/main.c:clone_release_assembly",
+        "0x42038558": "startup/main.c:clone_publish_section17",
+        "0x42039920": "power/resume_timing.c:sub_42039920",
+        "0x4203c7a0": "tasks/link_workers.c:device_forward_out_frame",
+        "0x4203d090": "power/resume_timing.c:sub_4203d090",
+        "0x4203d2f4": "startup/workers.c:motion_select_emission_period",
+        "0x42047214": "startup/workers.c:device_workers_init",
+        "0x42047778": "power/bus_events.c:sub_42047778",
+        "0x420495c0": "startup/workers.c:identity_initialize",
+        "0x42049880": "power/power_events.c:sub_42049880"
+      },
+      "sha256": {
+        "app.bin": "8a3b7b1f03919d0ef2131626548406e5cd0ff08278f4c6a16201a5431686d979",
+        "bootloader.bin": "d38d39b00926e6292e89a47e6e2dfac9a6e53c868ae82ffd193f7119f6f48844",
+        "factory.bin": "f710a2242c5395a045772668bb8ff3c11911b88f82759134780641a9d5b135d3"
+      }
+    }
+  },
+  "reports": {
+    "device": {
+      "selections": {
+        "0x4200d95c": "protocol/device_link.c:snapshot_budget_allows",
+        "0x4200dc08": "protocol/device_link.c:snapshot_extra_bytes",
+        "0x420114fc": "gamepad/gamepad_state.c:sub_420114fc",
+        "0x42012d90": "gamepad/gamepad_state.c:gamepad_allocate_interface_state",
+        "0x42013a98": "protocol/control_uart.c:control_tx_enqueue",
+        "0x42013d18": "protocol/control_uart.c:control_tx_pending_bytes",
+        "0x42013d54": "protocol/control_uart.c:control_send_frame",
+        "0x42013dc4": "protocol/control_uart.c:control_tx_budget_bytes",
+        "0x420140dc": "protocol/queries.c:query_device_send",
+        "0x4201602c": "protocol/queries.c:firmware_info_encode",
+        "0x420188c4": "gamepad/hid_gamepad.c:sub_420188c4",
+        "0x4201897c": "gamepad/driver_selection.c:sub_4201897c",
+        "0x42018a58": "gamepad/hid_gamepad.c:sub_42018a58",
+        "0x4201bb24": "gamepad/hid_descriptor.c:sub_4201bb24",
+        "0x4201bbc0": "gamepad/hid_descriptor.c:sub_4201bbc0",
+        "0x4201c8d0": "gamepad/hid_gamepad.c:sub_4201c8d0",
+        "0x4201cf1c": "hid/hid_selection.c:sub_4201cf1c",
+        "0x4201d030": "protocol/snapshot.c:snapshot_accept_fragment",
+        "0x42028df4": "hid/hid_selection.c:sub_42028df4",
+        "0x42028e74": "hid/hid_selection.c:sub_42028e74",
+        "0x42028fb4": "protocol/snapshot.c:snapshot_check_complete",
+        "0x4202a2c8": "gamepad/hid_gamepad.c:sub_4202a2c8",
+        "0x42030de0": "protocol/link_rx.c:link_set_direct_receiver",
+        "0x42030e78": "protocol/link_rx.c:link_set_priority_types",
+        "0x42030f14": "protocol/link_rx.c:link_set_deferred_receiver",
+        "0x42031110": "protocol/link_sync.c:link_start_sync_task",
+        "0x420343b8": "hid/hid_parser.c:sub_420343b8",
+        "0x4203526c": "hid/hid_runtime.c:sub_4203526c",
+        "0x420352e4": "hid/hid_runtime.c:sub_420352e4",
+        "0x42036030": "hid/hid_runtime.c:sub_42036030",
+        "0x4203c098": "hid/hid_attach.c:sub_4203c098",
+        "0x4203c618": "hid/hid_attach.c:sub_4203c618",
+        "0x4203c9d8": "protocol/device_link.c:endpoint_updates_pending",
+        "0x42045f70": "protocol/device_link.c:device_note_report_endpoint",
+        "0x42048394": "protocol/queries.c:relay_poll_options",
+        "0x420499a0": "protocol/device_link.c:status_receive_host",
+        "0x4204d444": "protocol/queries.c:device_info_get"
+      },
+      "sha256": {
+        "app.bin": "05093acf47f32dc7bd8616e57e1adea4a4f329a815359acae8de769d045ffeb1",
+        "bootloader.bin": "d38d39b00926e6292e89a47e6e2dfac9a6e53c868ae82ffd193f7119f6f48844",
+        "factory.bin": "030574059dfcb8d9ba9a9fdc5b3629067fdbbca9c1942be884f3ab62f3ac37a5"
+      }
+    },
+    "host": {
+      "selections": {
+        "0x420271dc": "streaming/dwc_frame_interval.c:dwc2_calc_frame_interval",
+        "0x42029230": "protocol/link_sync.c:link_start_sync_task",
+        "0x42029274": "protocol/link_sync.c:link_read_sync_status",
+        "0x42029308": "protocol/link_sync.c:link_remote_to_local_us",
+        "0x4202e430": "streaming/frame_schedule.c:sub_4202e430",
+        "0x4202f2d4": "streaming/polling_controls.c:sub_4202f2d4",
+        "0x4202f548": "streaming/stream_timing.c:sub_4202f548",
+        "0x4202f674": "streaming/stream_timing.c:sub_4202f674",
+        "0x4202f6e4": "streaming/polling_controls.c:hid_set_exact_polling",
+        "0x4202f7f0": "streaming/frame_schedule.c:hid_apply_poll_phases",
+        "0x420316c8": "streaming/polling_controls.c:hid_set_poll_override",
+        "0x42033758": "streaming/frame_controller.c:host_update_frame_controller",
+        "0x42034320": "streaming/frame_controller.c:sub_42034320",
+        "0x420344f4": "streaming/frame_controller.c:host_set_exact_polling_state",
+        "0x4203531c": "controls/control_io.c:capture_read_descriptor",
+        "0x4203538c": "controls/control_io.c:capture_transfer",
+        "0x42035740": "controls/control_io.c:capture_validate_port",
+        "0x420358d8": "controls/control_io.c:capture_set_state",
+        "0x4203610c": "controls/control_io.c:capture_classify",
+        "0x420361ec": "controls/control_io.c:capture_padding",
+        "0x42036b08": "controls/control_capture.c:capture_control_requests",
+        "0x4203d5c4": "protocol/host_dispatch.c:host_accept_status_54"
+      },
+      "sha256": {
+        "app.bin": "5ac311a8f4c0031b86940299d230ebc8931278892c50f2fe0c90e4fcc3a8825f",
+        "bootloader.bin": "c69a72f02b49023a795f35ed83cf37b7c345d16982ecead8ec3fd750e2aa9117",
+        "factory.bin": "5b65e34a3d7ea7c44ca4c67988ac16e5b6eb3e3bb99b5a775cc366e1eb958e5d"
+      }
+    }
+  },
+  "state": {
+    "device": {
+      "selections": {
+        "0x4200e234": "settings/storage.c:sub_4200e234",
+        "0x4200e2d0": "settings/storage.c:store_open_device_record",
+        "0x4200e420": "settings/storage_queue.c:store_initialize_nvs",
+        "0x4200e5e4": "settings/storage_queue.c:store_persist_stamp",
+        "0x4200e7b8": "settings/storage.c:sub_4200e7b8",
+        "0x4200e94c": "settings/storage.c:sub_4200e94c",
+        "0x4200ecec": "settings/storage.c:sub_4200ecec",
+        "0x42013a78": "transport/control_uart_remaining.c:control_uart_register_isr",
+        "0x4203045c": "transport/link_clock_estimator.c:sub_4203045c",
+        "0x42030ae8": "transport/link_clock_workers.c:link_sync_task",
+        "0x4203c75c": "settings/profile_save.c:store_drop_persist_retry",
+        "0x4204cd40": "settings/profile_save.c:sub_4204cd40",
+        "0x4204ce04": "settings/profile_save.c:sub_4204ce04",
+        "0x4204d260": "settings/profile_save.c:sub_4204d260"
+      },
+      "sha256": {
+        "app.bin": "0e3b57a4abb08fa63178b10f56d4982cf313e9e0e3ae4f5ab143941050b3abc8",
+        "bootloader.bin": "d38d39b00926e6292e89a47e6e2dfac9a6e53c868ae82ffd193f7119f6f48844",
+        "factory.bin": "d7806e2a1898da27a06dcbbcd0e5fc687f03e109ac12cb818cedb32ee765f8a2"
+      }
+    },
+    "host": {
+      "selections": {
+        "0x4201b5d4": "transport/host_peer_snapshot.c:sub_4201b5d4",
+        "0x4201b658": "transport/host_peer_snapshot.c:sub_4201b658",
+        "0x420286a4": "transport/link_clock_workers.c:link_retry_baud",
+        "0x420287a0": "transport/link_clock_estimator.c:sub_420287a0",
+        "0x42028e10": "transport/link_clock_workers.c:link_sync_task",
+        "0x4203473c": "transport/host_peer_snapshot.c:sub_4203473c",
+        "0x42034d60": "transport/host_peer_snapshot.c:sub_42034d60",
+        "0x42036398": "transport/host_peer_snapshot.c:sub_42036398",
+        "0x42036410": "transport/host_peer_snapshot.c:host_send_clone_snapshot",
+        "0x42039d4c": "transport/host_peer_state.c:host_restore_configuration_after_reset",
+        "0x4203b408": "transport/host_peer_capture_worker.c:host_recover_after_capture_timeout",
+        "0x4203ccc8": "transport/host_peer_state.c:host_recover_capture_enumeration"
+      },
+      "sha256": {
+        "app.bin": "c60c4f72ab381e99504a04f1ea57983184a6ff40e3c3f74e13517a2be91f0b1a",
+        "bootloader.bin": "c69a72f02b49023a795f35ed83cf37b7c345d16982ecead8ec3fd750e2aa9117",
+        "factory.bin": "c69f870f7c79946454d37ee459b78cce9d6beafc9e1cf675f8afb92cbc432d1f"
+      }
+    }
+  },
+  "iram": {
+    "host": {
+      "selections": {
+        "0x4037757c": "streaming/vendor_frame_schedule.c:sub_4037757c",
+        "0x40377b58": "usb/periodic.c:host_iso_complete",
+        "0x4037fa8c": "tasks/link_workers.c:link_can_send_direct",
+        "0x40380a7c": "tasks/link_workers.c:link_send_with_scratch",
+        "0x40382a58": "usb/dwc2.c:dwc2_host_start_noncontrol",
+        "0x40382bcc": "usb/dwc2.c:dwc2_host_claim_channel",
+        "0x40383244": "usb/dwc2.c:dwc2_host_submit_iso",
+        "0x40383458": "usb/dwc2.c:dwc2_host_open_periodic",
+        "0x4038df74": "usb/streams.c:vendor_history_append",
+        "0x4038e08c": "usb/vendor_streams.c:vendor_history_drop",
+        "0x4038e908": "usb/vendor_streams.c:vendor_sorted_indices",
+        "0x4038ea08": "streaming/hid_completion.c:sub_4038ea08",
+        "0x4038eebc": "usb/streams.c:hid_rearm_with_credit_gate",
+        "0x4038f43c": "tasks/link_workers.c:vendor_find_by_endpoint",
+        "0x4038f760": "streaming/hid_report_bits.c:sub_4038f760",
+        "0x40391870": "streaming/frame_clock_sample.c:sub_40391870"
+      },
+      "sha256": {
+        "app.bin": "e271b7320813684a8f9456ae18a7be3e566824d4bc58d3804e5a79b4571c5acb",
+        "bootloader.bin": "c69a72f02b49023a795f35ed83cf37b7c345d16982ecead8ec3fd750e2aa9117",
+        "factory.bin": "3d4101f6e44b66ebfc6a4e5f6ddb9895bf4c22000798931c7091c54f0e07eba6"
+      }
+    },
+    "device": {
+      "selections": {
+        "0x4037c9f0": "usb/ep0_presence.c:ep0_effectively_configured",
+        "0x40383700": "usb/irq_hooks.c:ep0_accept_in_completion",
+        "0x40383784": "usb/ep0_timing.c:ep0_wake_deferred_timer",
+        "0x403772a4": "usb/endpoint_io.c:ep0_reset_cycle_accounting",
+        "0x40378974": "tasks/link_workers.c:device_notify_txwd",
+        "0x4037a324": "usb/ep0_descriptors.c:ep0_lookup_string",
+        "0x4037a3a0": "usb/ep0_descriptors.c:ep0_decode_speed_replies",
+        "0x4037a4b8": "tasks/link_workers.c:device_queue_slot_event",
+        "0x4037cb0c": "usb/irq_hooks.c:ep0_before_rx_setup",
+        "0x4037ed58": "usb/irq_hooks.c:nonzero_control_setup",
+        "0x40380054": "protocol/device_link.c:input_apply_link_36",
+        "0x40380764": "usb/ep0_timing.c:ep0_sample_time",
+        "0x40382bb4": "usb/ep0_timing.c:ep0_match_late",
+        "0x403853c0": "usb/ep0_dispatch.c:ep0_replay_deferred_setup",
+        "0x40386078": "tasks/link_workers.c:link_can_send_direct",
+        "0x40387090": "tasks/link_workers.c:link_send_with_scratch",
+        "0x403882ac": "usb/ep0_classifier.c:ep0_policy_route_for_length",
+        "0x4038cbfc": "usb/dwc2_schedule.c:dwc2_fifo_priority_eligible",
+        "0x4038ccd8": "usb/dwc2_endpoint.c:dwc2_wait_in_nak",
+        "0x4038ce18": "usb/dwc2_endpoint.c:dwc2_stop_iso_in",
+        "0x4038d050": "usb/dwc2_transfer.c:dwc2_test_endpoint_mask",
+        "0x4038d210": "usb/dwc2_transfer.c:dwc2_tx_fifo_empty_process",
+        "0x4038d4d8": "usb/dwc2_schedule.c:dwc2_release_idle_fifo",
+        "0x4038d784": "usb/dwc2_schedule.c:dwc2_rewind_partial_in",
+        "0x4038dda0": "usb/dwc2_transfer.c:dwc2_in_endpoint_is_busy",
+        "0x4038ed40": "usb/dwc2_transfer.c:usbd_ep_clear_stall",
+        "0x4038ee20": "usb/dwc2_endpoint.c:dwc2_in_fifo_cancel",
+        "0x4038efb4": "usb/dwc2_transfer.c:usbd_ep_is_stalled",
+        "0x4038f7d4": "usb/dwc2_endpoint.c:dwc2_is_iso_endpoint",
+        "0x4038f818": "usb/dwc2_endpoint.c:dwc2_arm_iso_out_frame",
+        "0x40391274": "usb/ep0_events.c:usbd_event_ep0_in_complete_handler",
+        "0x4039130c": "usb/ep0_events.c:usbd_event_ep0_out_complete_handler",
+        "0x403914e4": "usb/usb_core.c:usbd_get_ep_mult",
+        "0x403a1f9c": "usb/irq_hooks.c:usb_iso_in_complete",
+        "0x403a2040": "usb/endpoint_io.c:usb_device_set_stall",
+        "0x403a20b4": "usb/ep0_dispatch.c:ep0_process_setup",
+        "0x403a25b8": "usb/ep0_policy.c:ep0_note_transition",
+        "0x403a2638": "usb/ep0_override.c:ep0_get_route",
+        "0x403a3c24": "protocol/device_link.c:status_signal_change",
+        "0x403a51ac": "usb/ep0_presence.c:clone_configuration_value_exists",
+        "0x403a6b98": "usb/ep0_presence.c:clone_has_hid_descriptor"
+      },
+      "sha256": {
+        "app.bin": "916ea36e4e59a87477f698f843ecb6ba659a4f0f50d0d590a34ad208af1e9003",
+        "bootloader.bin": "d38d39b00926e6292e89a47e6e2dfac9a6e53c868ae82ffd193f7119f6f48844",
+        "factory.bin": "8d8f1e98b0ef5c809c8a53ad12b0b84407886c0b6a9a47a2cc0e6e2b17913766"
+      }
+    }
+  },
+  "records": {
+    "host": {
+      "selections": {},
+      "sha256": {
+        "app.bin": "b57a2c5327d1e38204698abc6fe215bbeaa640b45ef825dffe492c69b349f1ed",
+        "bootloader.bin": "c69a72f02b49023a795f35ed83cf37b7c345d16982ecead8ec3fd750e2aa9117",
+        "factory.bin": "3fc2d787d4e6a86dfcbde332298fb1385b234b82be514199b78d9c0e59f16a29"
+      }
+    },
+    "device": {
+      "selections": {
+        "0x403791f8": "hid/report_state.c:report_flag_is_set",
+        "0x4203ce9c": "hid/report_state.c:update_keyboard_kind"
+      },
+      "sha256": {
+        "app.bin": "80064ed30ee2234501b7a6fc20345e2e8812487f21d1e46429713f862a73bca3",
+        "bootloader.bin": "d38d39b00926e6292e89a47e6e2dfac9a6e53c868ae82ffd193f7119f6f48844",
+        "factory.bin": "3bcdc1e20bad83006bd97cc25f4776a7d38072bd2b5d13b5a526efda84ef281d"
+      }
+    }
+  },
+  "dispatch": {
+    "host": {
+      "selections": {},
+      "sha256": {
+        "app.bin": "b57a2c5327d1e38204698abc6fe215bbeaa640b45ef825dffe492c69b349f1ed",
+        "bootloader.bin": "c69a72f02b49023a795f35ed83cf37b7c345d16982ecead8ec3fd750e2aa9117",
+        "factory.bin": "3fc2d787d4e6a86dfcbde332298fb1385b234b82be514199b78d9c0e59f16a29"
+      }
+    },
+    "device": {
+      "selections": {
+        "0x403788e4": "hid/group_state.c:device_group_active",
+        "0x4037e3cc": "hid/dispatch.c:dispatch_if_enabled",
+        "0x403806f8": "usb/ep0_pending.c:ep0_acknowledge_out",
+        "0x4038802c": "hid/item_lookup.c:find_device_item",
+        "0x40388cf8": "hid/dispatch.c:forward_config_value",
+        "0x4203c85c": "hid/state_query.c:device_override_or_state"
+      },
+      "sha256": {
+        "app.bin": "059b71ecfb9ba78dfc35021fa7b5fe17a8a56806ad613c6ab40f90fa9cbc86f1",
+        "bootloader.bin": "d38d39b00926e6292e89a47e6e2dfac9a6e53c868ae82ffd193f7119f6f48844",
+        "factory.bin": "748834474eb5def12ec4ab395a79f62fcab8f99eb8a2a5d435f42ef7f25e8a59"
+      }
+    }
+  }
+}

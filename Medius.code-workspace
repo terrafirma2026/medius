@@ -1,0 +1,126 @@
+{
+  "folders": [
+    {
+      "path": "firmware",
+      "name": "Firmware"
+    },
+    {
+      "path": "tests",
+      "name": "Tests"
+    },
+    {
+      "path": "tools",
+      "name": "Tools"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/src/decompiled": true,
+      "**/src/capture": true,
+      "**/app/registers/*.layout": true,
+      "**/app/*.inc": true,
+      "**/app/image.s": true
+    },
+    "files.associations": {
+      "*.h": "c"
+    },
+    "explorer.compactFolders": false
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Ordinary C · Build both chips",
+        "type": "process",
+        "command": "python",
+        "args": [
+          "-B",
+          "tools/build.py",
+          "--ordinary",
+          "--out",
+          "out/ordinary"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:Firmware}/.."
+        },
+        "problemMatcher": [
+          "$gcc"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        }
+      },
+      {
+        "label": "Selective · Build host",
+        "type": "process",
+        "command": "python",
+        "args": [
+          "-B",
+          "tools/build.py",
+          "--editable",
+          "--role",
+          "host",
+          "--out",
+          "out/updated"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:Firmware}/.."
+        },
+        "problemMatcher": [
+          "$gcc"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": false
+        }
+      },
+      {
+        "label": "Selective · Build device",
+        "type": "process",
+        "command": "python",
+        "args": [
+          "-B",
+          "tools/build.py",
+          "--editable",
+          "--role",
+          "device",
+          "--out",
+          "out/updated"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:Firmware}/.."
+        },
+        "problemMatcher": [
+          "$gcc"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": false
+        }
+      },
+      {
+        "label": "Stock · Reproduce both chips",
+        "type": "process",
+        "command": "python",
+        "args": [
+          "-B",
+          "tools/build.py",
+          "--out",
+          "out/stock"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder:Firmware}/.."
+        },
+        "problemMatcher": [
+          "$gcc"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": false
+        }
+      }
+    ]
+  }
+}

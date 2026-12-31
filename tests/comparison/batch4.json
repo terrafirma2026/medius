@@ -1,0 +1,146 @@
+{
+  "d4038a594": {
+    "key": "d4038a594",
+    "role": "device",
+    "pc": "0x4038a594",
+    "name": "sub_4038a594",
+    "path": "controller/dispatch_reports.c",
+    "ret": "void",
+    "params": "int64_t now"
+  },
+  "d42045514": {
+    "key": "d42045514",
+    "role": "device",
+    "pc": "0x42045514",
+    "name": "sub_42045514",
+    "path": "controller/input_tick.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d42011110": {
+    "key": "d42011110",
+    "role": "device",
+    "pc": "0x42011110",
+    "name": "sub_42011110",
+    "path": "gamepad/feedback_session.c",
+    "ret": "int",
+    "params": "void *report, uint16_t length, uint32_t stamp, uint8_t internal"
+  },
+  "d4201c41c": {
+    "key": "d4201c41c",
+    "role": "device",
+    "pc": "0x4201c41c",
+    "name": "sub_4201c41c",
+    "path": "gamepad/hid_reports.c",
+    "ret": "void",
+    "params": "const gamepad_device *pad, int32_t *state"
+  },
+  "d4202a9fc": {
+    "key": "d4202a9fc",
+    "role": "device",
+    "pc": "0x4202a9fc",
+    "name": "sub_4202a9fc",
+    "path": "gamepad/hid_reports.c",
+    "ret": "void",
+    "params": "const gamepad_device *pad, int report_index, uint8_t *bytes, uint32_t report_length, const int32_t *previous, const int32_t *next"
+  },
+  "d4202c19c": {
+    "key": "d4202c19c",
+    "role": "device",
+    "pc": "0x4202c19c",
+    "name": "sub_4202c19c",
+    "path": "gamepad/steam_input.c",
+    "ret": "int",
+    "params": "gamepad_device *pad, const uint8_t *report, uint16_t length, gamepad_extended_state *state"
+  },
+  "d4201a3d0": {
+    "key": "d4201a3d0",
+    "role": "device",
+    "pc": "0x4201a3d0",
+    "name": "sub_4201a3d0",
+    "path": "gamepad/xbox_stream.c",
+    "ret": "int",
+    "params": "gamepad_device *pad, uint8_t *report, uint16_t length"
+  },
+  "d4204333c": {
+    "key": "d4204333c",
+    "role": "device",
+    "pc": "0x4204333c",
+    "name": "device_stop_clone",
+    "path": "hid/clone_stop.c",
+    "ret": "void",
+    "params": "void"
+  },
+  "d4204405c": {
+    "key": "d4204405c",
+    "role": "device",
+    "pc": "0x4204405c",
+    "name": "sub_4204405c",
+    "path": "protocol/clip_decode.c",
+    "ret": "unsigned",
+    "params": "uint64_t now, int token"
+  },
+  "d42015934": {
+    "key": "d42015934",
+    "role": "device",
+    "pc": "0x42015934",
+    "name": "update_command_dispatch",
+    "path": "protocol/update_dispatch.c",
+    "ret": "void",
+    "params": "uint8_t tag, const uint8_t *frame, uint16_t length"
+  },
+  "d403a2778": {
+    "key": "d403a2778",
+    "role": "device",
+    "pc": "0x403a2778",
+    "name": "sub_403a2778",
+    "path": "usb/switch_alternates.c",
+    "ret": "void",
+    "params": "const uint32_t *changed, const uint8_t *next"
+  },
+  "h42015090": {
+    "key": "h42015090",
+    "role": "host",
+    "pc": "0x42015090",
+    "name": "sub_42015090",
+    "path": "enumeration/send_calibration.c",
+    "ret": "int",
+    "params": "CaptureEntry *capture, int64_t now"
+  },
+  "h42018fd0": {
+    "key": "h42018fd0",
+    "role": "host",
+    "pc": "0x42018fd0",
+    "name": "sub_42018fd0",
+    "path": "motion/finalize_window.c",
+    "ret": "int",
+    "params": "MotionProcessingState *processing_state"
+  },
+  "h4037bb00": {
+    "key": "h4037bb00",
+    "role": "host",
+    "pc": "0x4037bb00",
+    "name": "sub_4037bb00",
+    "path": "motion/sample_features.c",
+    "ret": "void",
+    "params": "volatile MotionFeatureWindow *feature_window, unsigned int sample_index,int raw_x,int raw_y,const volatile MotionFilterVector *filtered_sample, volatile MotionLocalFeatures *output_features"
+  },
+  "h4037c0f0": {
+    "key": "h4037c0f0",
+    "role": "host",
+    "pc": "0x4037c0f0",
+    "name": "sub_4037c0f0",
+    "path": "motion/sample_features.c",
+    "ret": "int",
+    "params": "MotionProcessingState *processing_state,short sample_x,short sample_y"
+  },
+  "h42032ad4": {
+    "key": "h42032ad4",
+    "role": "host",
+    "pc": "0x42032ad4",
+    "name": "motion_samples_receive",
+    "path": "motion/sample_receiver.c",
+    "ret": "void",
+    "params": "unsigned sequence, const uint8_t *data, unsigned length"
+  }
+}

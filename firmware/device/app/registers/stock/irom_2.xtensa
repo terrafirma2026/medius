@@ -1,0 +1,10 @@
+@xtensa continuation_irom_2_43434
+@body continuation_irom_2_43434 0 3
+@xtensa continuation_irom_2_46873
+@body continuation_irom_2_46873 0 3
+@xtensa _ZnajRKSt9nothrow_t
+@body _ZnajRKSt9nothrow_t 0 333323233332
+@label _ZnajRKSt9nothrow_t 12 block_42025dc1
+@body _ZnajRKSt9nothrow_t 12 2
+@xtensa _ZN10__cxxabiv111__terminateEPFvvE
+@body _ZN10__cxxabiv111__terminateEPFvvE 0 333323333

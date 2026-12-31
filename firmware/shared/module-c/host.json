@@ -1,0 +1,405 @@
+[
+  {
+    "entry": "0x42014760",
+    "name": "module_42014760_sub_42014760",
+    "section": ".text.module_42014760_sub_42014760",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000d40",
+        "value": "0x3fca6138",
+        "reference": {
+          "constant": "0x3fca6138"
+        }
+      },
+      {
+        "offset": 8,
+        "op": "l32r",
+        "address": "0x42000548",
+        "value": "0x4038a298",
+        "reference": {
+          "symbol": "xPortEnterCriticalTimeout",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 14,
+        "op": "l32r",
+        "address": "0x42000d44",
+        "value": "0x3fcc3840",
+        "reference": {
+          "constant": "0x3fcc3840"
+        }
+      },
+      {
+        "offset": 17,
+        "op": "l32r",
+        "address": "0x42000d40",
+        "value": "0x3fca6138",
+        "reference": {
+          "constant": "0x3fca6138"
+        }
+      },
+      {
+        "offset": 28,
+        "op": "l32r",
+        "address": "0x42000d48",
+        "value": "0x3fcc383b",
+        "reference": {
+          "constant": "0x3fcc383b"
+        }
+      },
+      {
+        "offset": 34,
+        "op": "l32r",
+        "address": "0x42000550",
+        "value": "0x4038a3a8",
+        "reference": {
+          "symbol": "vPortExitCritical",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 40,
+        "op": "l32r",
+        "address": "0x42000d3c",
+        "value": "0x3fcc3834",
+        "reference": {
+          "constant": "0x3fcc3834"
+        }
+      },
+      {
+        "offset": 55,
+        "op": "l32r",
+        "address": "0x420001b0",
+        "value": "0x4038997c",
+        "reference": {
+          "symbol": "xTaskGenericNotify",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 63,
+    "sha256": "32846ba3acb91eaaac487cb73929258e07461d13782e524d7f4a0063e26e13a3",
+    "symbol": "sub_42014760",
+    "object": "host.o",
+    "body_bytes": 63,
+    "body_sha256": "32846ba3acb91eaaac487cb73929258e07461d13782e524d7f4a0063e26e13a3",
+    "identification": "address",
+    "source": "../../host/src/enumeration/capture_helpers.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mtarget-align",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "sub_42014760",
+    "recovered": "enumeration/capture_helpers.c"
+  },
+  {
+    "entry": "0x420307cc",
+    "name": "module_420307cc_apply_hid_enable",
+    "section": ".text.module_420307cc_apply_hid_enable",
+    "bindings": [
+      {
+        "offset": 19,
+        "op": "l32r",
+        "address": "0x42001da4",
+        "value": "0x4038eebc",
+        "reference": {
+          "symbol": "hid_rearm_with_credit_gate",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 36,
+        "op": "l32r",
+        "address": "0x42001d78",
+        "value": "0x3fcbca8b",
+        "reference": {
+          "symbol": "retry_pending",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 55,
+    "sha256": "366de660a156ad67596a919b0b88119433b623c81eb61fabc87c054e33e90114",
+    "symbol": "sub_420307cc",
+    "object": "host.o",
+    "body_bytes": 55,
+    "body_sha256": "366de660a156ad67596a919b0b88119433b623c81eb61fabc87c054e33e90114",
+    "identification": "address",
+    "source": "../../host/src/matched/drivers/stream_control.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-gdwarf-4",
+      "-ggdb",
+      "-mdisable-hardware-atomics",
+      "-fstack-protector-strong",
+      "-fno-builtin-bzero",
+      "-fno-malloc-dce",
+      "-fzero-init-padding-bits=all",
+      "-fno-reorder-blocks"
+    ],
+    "c_symbol": "apply_hid_enable",
+    "recovered": "matched/drivers/stream_control.c"
+  },
+  {
+    "entry": "0x42030d78",
+    "name": "module_42030d78_pause_interface",
+    "section": ".text.module_42030d78_pause_interface",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001dac",
+        "value": "0x3fcbca94",
+        "reference": {
+          "symbol": "hid_streams",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 32,
+        "op": "call8",
+        "address": "0x42030804",
+        "reference": {
+          "symbol": "pause_stream",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 35,
+        "op": "l32r",
+        "address": "0x42001dac",
+        "value": "0x3fcbca94",
+        "reference": {
+          "symbol": "hid_streams",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 49,
+        "op": "call8",
+        "address": "0x4202e91c",
+        "reference": {
+          "symbol": "set_interface_pause",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 54,
+    "sha256": "8c75188bb0b80bc074a78deccc33273e716b5aadc921fb19eeb1291f9c4f0e9b",
+    "symbol": "sub_42030d78",
+    "object": "host.o",
+    "body_bytes": 54,
+    "body_sha256": "8c75188bb0b80bc074a78deccc33273e716b5aadc921fb19eeb1291f9c4f0e9b",
+    "identification": "address",
+    "source": "../../host/src/matched/drivers/stream_control.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-fstack-protector-strong",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2",
+      "-gdwarf-4",
+      "-ggdb",
+      "-mtarget-align"
+    ],
+    "c_symbol": "pause_interface",
+    "recovered": "matched/drivers/stream_control.c"
+  },
+  {
+    "entry": "0x42030db0",
+    "name": "module_42030db0_resume_interface",
+    "section": ".text.module_42030db0_resume_interface",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001dac",
+        "value": "0x3fcbca94",
+        "reference": {
+          "symbol": "hid_streams",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 32,
+        "op": "call8",
+        "address": "0x4202eea4",
+        "reference": {
+          "symbol": "resume_stream",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 35,
+        "op": "l32r",
+        "address": "0x42001dac",
+        "value": "0x3fcbca94",
+        "reference": {
+          "symbol": "hid_streams",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 49,
+        "op": "call8",
+        "address": "0x4202e91c",
+        "reference": {
+          "symbol": "set_interface_pause",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 54,
+    "sha256": "852becfbfdcbca5390a8754aed94dc05fbf7b8de22c5a91f4ab23a13208c397a",
+    "symbol": "sub_42030db0",
+    "object": "host.o",
+    "body_bytes": 54,
+    "body_sha256": "852becfbfdcbca5390a8754aed94dc05fbf7b8de22c5a91f4ab23a13208c397a",
+    "identification": "address",
+    "source": "../../host/src/matched/drivers/stream_control.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-fstack-protector-strong",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2",
+      "-gdwarf-4",
+      "-ggdb",
+      "-mtarget-align"
+    ],
+    "c_symbol": "resume_interface",
+    "recovered": "matched/drivers/stream_control.c"
+  },
+  {
+    "entry": "0x42030e50",
+    "name": "module_42030e50_resume_masked_streams",
+    "section": ".text.module_42030e50_resume_masked_streams",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001dac",
+        "value": "0x3fcbca94",
+        "reference": {
+          "symbol": "hid_streams",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 27,
+        "op": "call8",
+        "address": "0x4202eea4",
+        "reference": {
+          "symbol": "resume_stream",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 36,
+        "op": "l32r",
+        "address": "0x42001d80",
+        "value": "0x3fcbcab0",
+        "reference": {
+          "symbol": "relay_mutex",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 46,
+        "op": "l32r",
+        "address": "0x4200015c",
+        "value": "0x40387e9c",
+        "reference": {
+          "symbol": "xQueueSemaphoreTake",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 57,
+        "op": "call8",
+        "address": "0x4202ea14",
+        "reference": {
+          "symbol": "set_relay_pause",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 62,
+    "sha256": "ce17d54af1645d5973a9b83d13a007b65c86a79ed0ab61d529ab913ad8910b14",
+    "symbol": "sub_42030e50",
+    "object": "host.o",
+    "body_bytes": 62,
+    "body_sha256": "ce17d54af1645d5973a9b83d13a007b65c86a79ed0ab61d529ab913ad8910b14",
+    "identification": "address",
+    "source": "../../host/src/matched/drivers/stream_control.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-fstack-protector-strong",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2",
+      "-gdwarf-4",
+      "-ggdb",
+      "-mtarget-align"
+    ],
+    "c_symbol": "resume_masked_streams",
+    "recovered": "matched/drivers/stream_control.c"
+  }
+]

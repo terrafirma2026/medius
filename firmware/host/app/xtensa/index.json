@@ -1,0 +1,470 @@
+{
+  "_WindowOverflow4": {
+    "file": "xtensa/_WindowOverflow4.inc",
+    "section": "iram_4",
+    "purpose": "Spill or refill the interrupted register window using the exception load/store forms and RFWO or RFWU.",
+    "address": "0x40374000",
+    "size": 15,
+    "sha256": "53d68da35c568259ca6a855e79f467c1f9b962694ddc9e10682c6889926e0750",
+    "continuation": false
+  },
+  "_WindowUnderflow4": {
+    "file": "xtensa/_WindowUnderflow4.inc",
+    "section": "iram_4",
+    "purpose": "Spill or refill the interrupted register window using the exception load/store forms and RFWO or RFWU.",
+    "address": "0x40374040",
+    "size": 15,
+    "sha256": "100b10498fd552079b7cb30544a6848a585637835cbe7cf0cd92b21dc8d95195",
+    "continuation": false
+  },
+  "_xt_alloca_exc": {
+    "file": "xtensa/_xt_alloca_exc.inc",
+    "section": "iram_4",
+    "purpose": "Repair a partially advanced window and tail-transfer to its underflow handler.",
+    "address": "0x40374050",
+    "size": 45,
+    "sha256": "19aef14362bbe59351cfd39070702a3206ca8b3afe84080cf339f68560426237",
+    "continuation": false
+  },
+  "_WindowOverflow8": {
+    "file": "xtensa/_WindowOverflow8.inc",
+    "section": "iram_4",
+    "purpose": "Spill or refill the interrupted register window using the exception load/store forms and RFWO or RFWU.",
+    "address": "0x40374080",
+    "size": 30,
+    "sha256": "6e84a7c3dbdf1bb497f2d01659863009e770720decc9bd73d66fa01576a424e3",
+    "continuation": false
+  },
+  "_WindowUnderflow8": {
+    "file": "xtensa/_WindowUnderflow8.inc",
+    "section": "iram_4",
+    "purpose": "Spill or refill the interrupted register window using the exception load/store forms and RFWO or RFWU.",
+    "address": "0x403740c0",
+    "size": 30,
+    "sha256": "53270d96e97fe2723bc9d237a5b2489d236a75d30b63a4d69f2e5ea234bd8de6",
+    "continuation": false
+  },
+  "_WindowOverflow12": {
+    "file": "xtensa/_WindowOverflow12.inc",
+    "section": "iram_4",
+    "purpose": "Spill or refill the interrupted register window using the exception load/store forms and RFWO or RFWU.",
+    "address": "0x40374100",
+    "size": 42,
+    "sha256": "344f6e3567b5cbe32a7b0d9dae7f8c61fd14b2709485748f86f23cc4fef9f864",
+    "continuation": false
+  },
+  "_WindowUnderflow12": {
+    "file": "xtensa/_WindowUnderflow12.inc",
+    "section": "iram_4",
+    "purpose": "Spill or refill the interrupted register window using the exception load/store forms and RFWO or RFWU.",
+    "address": "0x40374140",
+    "size": 42,
+    "sha256": "4dfb444134c75d4e86c4926b681db3bedf8ce35a96cf058a6fdb4fc721864dcc",
+    "continuation": false
+  },
+  "_Level2Vector": {
+    "file": "xtensa/_Level2Vector.inc",
+    "section": "iram_4",
+    "purpose": "Architectural vector. No prologue is permitted before the first exception instruction.",
+    "address": "0x40374180",
+    "size": 6,
+    "sha256": "48b2017b64d9784ee2d14d9b6b18b001591927fdf38dcc7a883c45d6b9ed5cd3",
+    "continuation": false
+  },
+  "_Level3Vector": {
+    "file": "xtensa/_Level3Vector.inc",
+    "section": "iram_4",
+    "purpose": "Architectural vector. No prologue is permitted before the first exception instruction.",
+    "address": "0x403741c0",
+    "size": 6,
+    "sha256": "a065b0144dc9e5c426d046a02b42866cac6916563ae9ce4d2f0268287bd68c47",
+    "continuation": false
+  },
+  "_Level4Vector": {
+    "file": "xtensa/_Level4Vector.inc",
+    "section": "iram_4",
+    "purpose": "Architectural vector. No prologue is permitted before the first exception instruction.",
+    "address": "0x40374200",
+    "size": 6,
+    "sha256": "518bffa7be03c6527ed9ec1c4f84b74cfe6287104d7d800ab4d5ffdb1731fd6d",
+    "continuation": false
+  },
+  "_Level5Vector": {
+    "file": "xtensa/_Level5Vector.inc",
+    "section": "iram_4",
+    "purpose": "Architectural vector. No prologue is permitted before the first exception instruction.",
+    "address": "0x40374240",
+    "size": 6,
+    "sha256": "ca793a237f1cf833eccce3396f6750ebd3c424fcdc42a55dc826c5245fc8cc31",
+    "continuation": false
+  },
+  "_DebugExceptionVector": {
+    "file": "xtensa/_DebugExceptionVector.inc",
+    "section": "iram_4",
+    "purpose": "Architectural vector. No prologue is permitted before the first exception instruction.",
+    "address": "0x40374280",
+    "size": 6,
+    "sha256": "dc02aea08ca6490633cdcb038b6255b530e4d5b1c9a1529b9a129a64d0af5518",
+    "continuation": false
+  },
+  "_NMIExceptionVector": {
+    "file": "xtensa/_NMIExceptionVector.inc",
+    "section": "iram_4",
+    "purpose": "Architectural vector. No prologue is permitted before the first exception instruction.",
+    "address": "0x403742c0",
+    "size": 6,
+    "sha256": "412ab32ee4609946ed4b601141ee63aff08e11ee6151666c484eae57cdf0b35e",
+    "continuation": false
+  },
+  "_KernelExceptionVector": {
+    "file": "xtensa/_KernelExceptionVector.inc",
+    "section": "iram_4",
+    "purpose": "Architectural vector. No prologue is permitted before the first exception instruction.",
+    "address": "0x40374300",
+    "size": 6,
+    "sha256": "40409634b85c640586072b25e170629d2a92c1be9959fdf5c565d5e5bb3ddfb8",
+    "continuation": false
+  },
+  "_UserExceptionVector": {
+    "file": "xtensa/_UserExceptionVector.inc",
+    "section": "iram_4",
+    "purpose": "Architectural vector. No prologue is permitted before the first exception instruction.",
+    "address": "0x40374340",
+    "size": 6,
+    "sha256": "321fb00c88a638423a9392a04e510740e4871049aecd090c66c8bb59b73edaa3",
+    "continuation": false
+  },
+  "_DoubleExceptionVector": {
+    "file": "xtensa/_DoubleExceptionVector.inc",
+    "section": "iram_4",
+    "purpose": "Architectural vector. No prologue is permitted before the first exception instruction.",
+    "address": "0x403743c0",
+    "size": 14,
+    "sha256": "b101d03404cb5ac11f99b886490e19b5f8a18b33ba8b3a457e6ef99dda61752e",
+    "continuation": false
+  },
+  "_invalid_pc_placeholder": {
+    "file": "xtensa/_invalid_pc_placeholder.inc",
+    "section": "iram_4",
+    "purpose": "Invalid PC sentinel. Preserve the single ENTRY and its adjacent padding.",
+    "address": "0x40374400",
+    "size": 3,
+    "sha256": "3b3da6a4fb23369f5992a60290d5fdd9f5f3003e55d7f3599a76246ec2ffc2b7",
+    "continuation": false
+  },
+  "xt_highint4": {
+    "file": "xtensa/xt_highint4.inc",
+    "section": "iram_4",
+    "purpose": "Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention.",
+    "address": "0x40375b10",
+    "size": 143,
+    "sha256": "4ef16a60da49c02fe6ed1ca080fadafc7b679a1e840a256b1b9c6025c26ad9a4",
+    "continuation": false
+  },
+  "continuation_iram_4_2607": {
+    "file": "xtensa/continuation_iram_4_2607.inc",
+    "section": "iram_4",
+    "purpose": "Level 4 fast branch. Preserve EXCSAVE4, use the flat callback ABI and exit with RFI 4.",
+    "address": "0x40375d04",
+    "size": 99,
+    "sha256": "510feb615762b9dbb56c580ca709a954e772b8ab55b85a27c78996eecc9c74ca",
+    "continuation": true
+  },
+  "esp_backtrace_get_start": {
+    "file": "xtensa/esp_backtrace_get_start.inc",
+    "section": "iram_4",
+    "purpose": "Read caller frames from the window spill area before creating any additional stack frames.",
+    "address": "0x40375ff4",
+    "size": 29,
+    "sha256": "2435611b06db1bd22fa9c496d344bc64a789b167f005d1bfa86e3d983dc62235",
+    "continuation": false
+  },
+  "sub_40380e5c": {
+    "file": "xtensa/sub_40380e5c.inc",
+    "section": "iram_4",
+    "purpose": "Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention.",
+    "address": "0x40380e5c",
+    "size": 23,
+    "sha256": "bad85e4f41ae6a3032cf6d82b31d9023fe1484d267f3c30daa2dd30dc3762df6",
+    "continuation": false
+  },
+  "sub_40380e74": {
+    "file": "xtensa/sub_40380e74.inc",
+    "section": "iram_4",
+    "purpose": "Exception landing code. Preserve the interrupted PC and exception registers for the panic path.",
+    "address": "0x40380e74",
+    "size": 31,
+    "sha256": "bc0b57e24c6990c5e12b0df8ffd104dbda8fa5c1569f917a84641500d041df06",
+    "continuation": false
+  },
+  "_xt_user_exc": {
+    "file": "xtensa/_xt_user_exc.inc",
+    "section": "iram_4",
+    "purpose": "Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention.",
+    "address": "0x40380e94",
+    "size": 154,
+    "sha256": "e1d4690362b729212c31d1da30d1f1dd8e9d1dd6fa315a173628a714e8e28610",
+    "continuation": false
+  },
+  "_xt_user_exit": {
+    "file": "xtensa/_xt_user_exit.inc",
+    "section": "iram_4",
+    "purpose": "Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention.",
+    "address": "0x40380f30",
+    "size": 20,
+    "sha256": "fb89301adde7c58df10a079ddd2b4d28cfd650f96fc30439fbc49090ac79184e",
+    "continuation": false
+  },
+  "_xt_syscall_exc": {
+    "file": "xtensa/_xt_syscall_exc.inc",
+    "section": "iram_4",
+    "purpose": "Exception control transfer within the shared handler block. Preserve the interrupted register window.",
+    "address": "0x40380f44",
+    "size": 67,
+    "sha256": "1ee15f0a4e1889ff1164b3ed5e2a1afe1b448722c17e1e81e74eadef045c280c",
+    "continuation": false
+  },
+  "sub_40380f88": {
+    "file": "xtensa/sub_40380f88.inc",
+    "section": "iram_4",
+    "purpose": "Exception control transfer within the shared handler block. Preserve the interrupted register window.",
+    "address": "0x40380f88",
+    "size": 3,
+    "sha256": "0f4dd4d10d9a59cbdd6bf5067013d39e8a31e4b74a5d27c41d3ef6e74d3e9a52",
+    "continuation": false
+  },
+  "_xt_coproc_exc": {
+    "file": "xtensa/_xt_coproc_exc.inc",
+    "section": "iram_4",
+    "purpose": "Preserve coprocessor state and use the Xtensa save-area layout and entry convention.",
+    "address": "0x40380f8c",
+    "size": 666,
+    "sha256": "06ffaec83ad35665a6b6641c47585da6daa6da9cd2bf2af329ea1e2c143ec9e2",
+    "continuation": false
+  },
+  "sub_40381229": {
+    "file": "xtensa/sub_40381229.inc",
+    "section": "iram_4",
+    "purpose": "Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention.",
+    "address": "0x40381229",
+    "size": 165,
+    "sha256": "f4cbc430ba569f5a2b9911bf6d82a0e5d702841473a2e07009fb76c5a4906a32",
+    "continuation": false
+  },
+  "_xt_medint2": {
+    "file": "xtensa/_xt_medint2.inc",
+    "section": "iram_4",
+    "purpose": "Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention.",
+    "address": "0x403812d0",
+    "size": 176,
+    "sha256": "2ed440d5eff48c47f011938e44af122826e84d5b2934074188087c4ec5f0fb1e",
+    "continuation": false
+  },
+  "_xt_medint3": {
+    "file": "xtensa/_xt_medint3.inc",
+    "section": "iram_4",
+    "purpose": "Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention.",
+    "address": "0x40381380",
+    "size": 182,
+    "sha256": "346f4e786d78ab51d05817c972a947c18fe52c3d3c1fa898be83806c0533e985",
+    "continuation": false
+  },
+  "xt_highint5": {
+    "file": "xtensa/xt_highint5.inc",
+    "section": "iram_4",
+    "purpose": "Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention.",
+    "address": "0x40381438",
+    "size": 6,
+    "sha256": "710c6a5501090e9ca5bb290950417433af9f7903145e77db42cd61fc5e0e6fc8",
+    "continuation": false
+  },
+  "xt_nmi": {
+    "file": "xtensa/xt_nmi.inc",
+    "section": "iram_4",
+    "purpose": "Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention.",
+    "address": "0x40381440",
+    "size": 6,
+    "sha256": "2066e94d0ffb39f989aceb9f1deb4284a7a73e509945ccca3826d95593a7240f",
+    "continuation": false
+  },
+  "_xt_panic": {
+    "file": "xtensa/_xt_panic.inc",
+    "section": "iram_4",
+    "purpose": "Exception landing code. Preserve the interrupted PC and exception registers for the panic path.",
+    "address": "0x403819f8",
+    "size": 64,
+    "sha256": "3cf43a9c938c0e6d48227b2895f51202c26fc7afa3bcaf86bc1b57c076ec319f",
+    "continuation": false
+  },
+  "continuation_iram_4_24476": {
+    "file": "xtensa/continuation_iram_4_24476.inc",
+    "section": "iram_4",
+    "purpose": "Terminal self-branch after a non-returning operation. Never enter a new register window here.",
+    "address": "0x40387547",
+    "size": 3,
+    "sha256": "7ebaeb0ec77303700b909382f7d4083e5ea13b9cc66a09c7727042b28280fa11",
+    "continuation": true
+  },
+  "continuation_iram_4_24730": {
+    "file": "xtensa/continuation_iram_4_24730.inc",
+    "section": "iram_4",
+    "purpose": "Terminal illegal instruction adjacent to a non-returning path. No call frame.",
+    "address": "0x4038a465",
+    "size": 3,
+    "sha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c",
+    "continuation": true
+  },
+  "_frxt_int_enter": {
+    "file": "xtensa/_frxt_int_enter.inc",
+    "section": "iram_4",
+    "purpose": "RTOS context transfer. The selected task may resume with a different stack, PS and return address.",
+    "address": "0x4038a4d8",
+    "size": 68,
+    "sha256": "3ac845d4d568b91950c27e85909db74fce40d6b4ee5c9ea186a6f33ff2c75089",
+    "continuation": false
+  },
+  "_frxt_int_exit": {
+    "file": "xtensa/_frxt_int_exit.inc",
+    "section": "iram_4",
+    "purpose": "RTOS context transfer. The selected task may resume with a different stack, PS and return address.",
+    "address": "0x4038a51c",
+    "size": 80,
+    "sha256": "c7c0eb3a7f6ef534c9e44c1086733a83f09a5ab49f85de64c582a55adc955510",
+    "continuation": false
+  },
+  "_frxt_dispatch": {
+    "file": "xtensa/_frxt_dispatch.inc",
+    "section": "iram_4",
+    "purpose": "RTOS context transfer. The selected task may resume with a different stack, PS and return address.",
+    "address": "0x4038a56c",
+    "size": 116,
+    "sha256": "3b37c864658d38e45517fac416483d7bdaa6c5a0982d40e9dced9174d0b19fb7",
+    "continuation": false
+  },
+  "vPortYield": {
+    "file": "xtensa/vPortYield.inc",
+    "section": "iram_4",
+    "purpose": "RTOS context transfer. The selected task may resume with a different stack, PS and return address.",
+    "address": "0x4038a5e0",
+    "size": 100,
+    "sha256": "f3562b7e0573c07c19845217941262f3d2cb3b1dbd5aa7f09d12c3dc20a8791b",
+    "continuation": false
+  },
+  "vPortYieldFromInt": {
+    "file": "xtensa/vPortYieldFromInt.inc",
+    "section": "iram_4",
+    "purpose": "RTOS context transfer. The selected task may resume with a different stack, PS and return address.",
+    "address": "0x4038a644",
+    "size": 52,
+    "sha256": "5fd4878a4e9c668a6fc97ef28dfb7db35a7fb9e61fd8d8320c89b38806d1db35",
+    "continuation": false
+  },
+  "_frxt_task_coproc_state": {
+    "file": "xtensa/_frxt_task_coproc_state.inc",
+    "section": "iram_4",
+    "purpose": "Preserve coprocessor state and use the Xtensa save-area layout and entry convention.",
+    "address": "0x4038a678",
+    "size": 64,
+    "sha256": "777f791e899bfd210896dcc414046684741da508714e3c2ea43bf765c90b996c",
+    "continuation": false
+  },
+  "_frxt_coproc_exc_hook": {
+    "file": "xtensa/_frxt_coproc_exc_hook.inc",
+    "section": "iram_4",
+    "purpose": "Preserve coprocessor state and use the Xtensa save-area layout and entry convention.",
+    "address": "0x4038a6b8",
+    "size": 46,
+    "sha256": "71d436a6073c8eb4ea660b2bfc7425b07d9290c016dbb53deef31fafc7935cb2",
+    "continuation": false
+  },
+  "xthal_window_spill_nw": {
+    "file": "xtensa/xthal_window_spill_nw.inc",
+    "section": "iram_4",
+    "purpose": "Rotate live hardware register windows to materialize caller frames on the task stack.",
+    "address": "0x40395764",
+    "size": 273,
+    "sha256": "cd0fd9e403bc238bd495de1def1033b78203d34fce47ba3519fa7fb5da3f2374",
+    "continuation": false
+  },
+  "xthal_window_spill": {
+    "file": "xtensa/xthal_window_spill.inc",
+    "section": "iram_4",
+    "purpose": "Rotate live hardware register windows to materialize caller frames on the task stack.",
+    "address": "0x40395878",
+    "size": 35,
+    "sha256": "3c43f69e924dfd11b67dc5897c42dbcc3dc01e807a8ef79db7677e5d8ea890e0",
+    "continuation": false
+  },
+  "xthal_restore_extra_nw": {
+    "file": "xtensa/xthal_restore_extra_nw.inc",
+    "section": "iram_4",
+    "purpose": "Preserve coprocessor state and use the Xtensa save-area layout and entry convention.",
+    "address": "0x403958a4",
+    "size": 47,
+    "sha256": "a46f489283cc93bf7b7deaa7cbad5acda15c46be66ee9f030803fa3ddd4fcc82",
+    "continuation": false
+  },
+  "xthal_save_extra_nw": {
+    "file": "xtensa/xthal_save_extra_nw.inc",
+    "section": "iram_4",
+    "purpose": "Preserve coprocessor state and use the Xtensa save-area layout and entry convention.",
+    "address": "0x403958d4",
+    "size": 47,
+    "sha256": "b8545114bdbd12d28b9d4295ec8caf578ab239c4322e3c87b933075424d91cc0",
+    "continuation": false
+  },
+  "_xt_context_save": {
+    "file": "xtensa/_xt_context_save.inc",
+    "section": "iram_4",
+    "purpose": "Save or restore the interrupted register file, SAR and hardware loop state without rotating the window.",
+    "address": "0x40395904",
+    "size": 165,
+    "sha256": "2d971df33ba2c6fd2343c2c6f06844b71dd8fa356aae15385ba9879ed08a26f0",
+    "continuation": false
+  },
+  "_xt_context_restore": {
+    "file": "xtensa/_xt_context_restore.inc",
+    "section": "iram_4",
+    "purpose": "Save or restore the interrupted register file, SAR and hardware loop state without rotating the window.",
+    "address": "0x403959ac",
+    "size": 67,
+    "sha256": "66872af82d214d04f13a97820460ede278c9908795f02095c4c3af74a9878375",
+    "continuation": false
+  },
+  "_xt_coproc_release": {
+    "file": "xtensa/_xt_coproc_release.inc",
+    "section": "iram_4",
+    "purpose": "Preserve coprocessor state and use the Xtensa save-area layout and entry convention.",
+    "address": "0x40395a08",
+    "size": 65,
+    "sha256": "bec756464935604dc4b9514257a9ed65526f69868fcb44153db34d714769c3b1",
+    "continuation": false
+  },
+  "_xt_coproc_savecs": {
+    "file": "xtensa/_xt_coproc_savecs.inc",
+    "section": "iram_4",
+    "purpose": "Preserve coprocessor state and use the Xtensa save-area layout and entry convention.",
+    "address": "0x40395a4c",
+    "size": 38,
+    "sha256": "f54462b5892b27bb95ec853cc0bbc89d7dc7b6266727e5e75044b28d6d6f18f8",
+    "continuation": false
+  },
+  "_xt_coproc_restorecs": {
+    "file": "xtensa/_xt_coproc_restorecs.inc",
+    "section": "iram_4",
+    "purpose": "Preserve coprocessor state and use the Xtensa save-area layout and entry convention.",
+    "address": "0x40395a74",
+    "size": 38,
+    "sha256": "e8dad541b82144ba2c55ec0fb7c552c1204e449015d9faa379951d2eabd080fa",
+    "continuation": false
+  },
+  "continuation_irom_2_43729": {
+    "file": "xtensa/continuation_irom_2_43729.inc",
+    "section": "irom_2",
+    "purpose": "Terminal illegal instruction adjacent to a non-returning path. No call frame.",
+    "address": "0x42023dc9",
+    "size": 3,
+    "sha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c",
+    "continuation": true
+  }
+}

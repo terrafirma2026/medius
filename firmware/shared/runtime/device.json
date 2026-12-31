@@ -1,0 +1,1203 @@
+[
+  {
+    "entry": "0x4202625c",
+    "name": "runtime_4202625c_strdup",
+    "section": ".text.runtime_4202625c_strdup",
+    "bindings": [
+      {
+        "offset": 8,
+        "op": "l32r",
+        "address": "0x420008dc",
+        "value": "0x40001248",
+        "reference": {
+          "symbol": "strlen",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 23,
+        "op": "call8",
+        "address": "0x42007588",
+        "reference": {
+          "symbol": "malloc",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 34,
+        "op": "l32r",
+        "address": "0x42000084",
+        "value": "0x400011f4",
+        "reference": {
+          "symbol": "memcpy",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 42,
+    "sha256": "d672bac1fa33edec6505c5ea4c1486e2bcfe4f9fb28267cf76d6757ad631afc7",
+    "symbol": "strdup",
+    "object": "device.o",
+    "body_bytes": 42,
+    "body_sha256": "d672bac1fa33edec6505c5ea4c1486e2bcfe4f9fb28267cf76d6757ad631afc7",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/strdup.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "strdup",
+    "c_symbol": "strdup"
+  },
+  {
+    "entry": "0x42026288",
+    "name": "runtime_42026288___bufio_buffer_allocate_locked",
+    "section": ".text.runtime_42026288___bufio_buffer_allocate_locked",
+    "bindings": [
+      {
+        "offset": 17,
+        "op": "call8",
+        "address": "0x42007b48",
+        "reference": {
+          "symbol": "fstat",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 42,
+        "op": "call8",
+        "address": "0x420075a4",
+        "reference": {
+          "symbol": "calloc",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 68,
+    "sha256": "fb649e5372c212bd0029819632970a476e1bc8369bdd8d9bde7c90ec80bbfa16",
+    "symbol": "__bufio_buffer_allocate_locked",
+    "object": "device.o",
+    "body_bytes": 68,
+    "body_sha256": "fb649e5372c212bd0029819632970a476e1bc8369bdd8d9bde7c90ec80bbfa16",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_buffer_allocate_locked.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mtarget-align",
+      "-g"
+    ],
+    "sdk_symbol": "__bufio_buffer_allocate_locked",
+    "c_symbol": "__bufio_buffer_allocate_locked"
+  },
+  {
+    "entry": "0x420262cc",
+    "name": "runtime_420262cc___bufio_fill_locked",
+    "section": ".text.runtime_420262cc___bufio_fill_locked",
+    "bindings": [
+      {
+        "offset": 13,
+        "op": "call8",
+        "address": "0x42026288",
+        "reference": {
+          "symbol": "__bufio_buffer_allocate_locked",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 64,
+    "sha256": "88e1dc191e0dae8db22fde5ef9e9ca089711e566562ffc345a162e48eac8e825",
+    "symbol": "__bufio_fill_locked",
+    "object": "device.o",
+    "body_bytes": 62,
+    "body_sha256": "11ef5f58b7b7a75f4e12d52fa5b7a7b0911aa3061f65a75da2fa4a4d013fc708",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_fill_locked.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Isrc",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__bufio_fill_locked",
+    "c_symbol": "__bufio_fill_locked"
+  },
+  {
+    "entry": "0x4202630c",
+    "name": "runtime_4202630c___bufio_flush",
+    "section": ".text.runtime_4202630c___bufio_flush",
+    "bindings": [
+      {
+        "offset": 9,
+        "op": "call8",
+        "address": "0x42029298",
+        "reference": {
+          "symbol": "__bufio_flush_locked",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 16,
+    "sha256": "9f00a61ab30522448fde65b5a5f77a0a8ded51efe272d6c790be618cc71b15dd",
+    "symbol": "__bufio_flush",
+    "object": "device.o",
+    "body_bytes": 16,
+    "body_sha256": "9f00a61ab30522448fde65b5a5f77a0a8ded51efe272d6c790be618cc71b15dd",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_flush.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__bufio_flush",
+    "c_symbol": "__bufio_flush"
+  },
+  {
+    "entry": "0x4202631c",
+    "name": "runtime_4202631c___bufio_setdir_locked",
+    "section": ".text.runtime_4202631c___bufio_setdir_locked",
+    "bindings": [
+      {
+        "offset": 21,
+        "op": "call8",
+        "address": "0x42029298",
+        "reference": {
+          "symbol": "__bufio_flush_locked",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 31,
+    "sha256": "5aa45ea3bf319a234dac7dd34504ef1c75d13115bf3fe63bba367ade3710f636",
+    "symbol": "__bufio_setdir_locked",
+    "object": "device.o",
+    "body_bytes": 31,
+    "body_sha256": "5aa45ea3bf319a234dac7dd34504ef1c75d13115bf3fe63bba367ade3710f636",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_setdir_locked.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__bufio_setdir_locked",
+    "c_symbol": "__bufio_setdir_locked"
+  },
+  {
+    "entry": "0x4202633c",
+    "name": "runtime_4202633c___bufio_put",
+    "section": ".text.runtime_4202633c___bufio_put",
+    "bindings": [
+      {
+        "offset": 18,
+        "op": "call8",
+        "address": "0x4202631c",
+        "reference": {
+          "symbol": "__bufio_setdir_locked",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 33,
+        "op": "call8",
+        "address": "0x42026288",
+        "reference": {
+          "symbol": "__bufio_buffer_allocate_locked",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 78,
+        "op": "call8",
+        "address": "0x42029298",
+        "reference": {
+          "symbol": "__bufio_flush_locked",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 94,
+    "sha256": "068335fe831a2d1d65228d9d55c130bd0ae9c49b28eb768f2e19e128b84c0839",
+    "symbol": "__bufio_put",
+    "object": "device.o",
+    "body_bytes": 92,
+    "body_sha256": "322e761a48b0a6d85443a00a099ced109c6aa3789bd44d00b3a752317be87ff4",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_put.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Isrc",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__bufio_put",
+    "c_symbol": "__bufio_put"
+  },
+  {
+    "entry": "0x4202639c",
+    "name": "runtime_4202639c___bufio_get",
+    "section": ".text.runtime_4202639c___bufio_get",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x420016cc",
+        "value": "0x3fcb730c",
+        "reference": {
+          "symbol": "runtime_stdin",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x420016d0",
+        "value": "0x3fcb7308",
+        "reference": {
+          "symbol": "runtime_stdout",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 33,
+        "op": "call8",
+        "address": "0x4202631c",
+        "reference": {
+          "symbol": "__bufio_setdir_locked",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 75,
+        "op": "l32r",
+        "address": "0x420016d0",
+        "value": "0x3fcb7308",
+        "reference": {
+          "symbol": "runtime_stdout",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 85,
+        "op": "call8",
+        "address": "0x420264b0",
+        "reference": {
+          "symbol": "fflush",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 98,
+        "op": "call8",
+        "address": "0x420262cc",
+        "reference": {
+          "symbol": "__bufio_fill_locked",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 108,
+    "sha256": "d5c59da78e958e81abef2ab640a1bcfc2673b53053542989cb2ac74f8f8a5c18",
+    "symbol": "__bufio_get",
+    "object": "device.o",
+    "body_bytes": 103,
+    "body_sha256": "18df4e88c53ddc6d304e6ad94de8fcb8c24bcefeb6c70efe98560ae0c7e5e905",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_get.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Isrc",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__bufio_get",
+    "c_symbol": "__bufio_get"
+  },
+  {
+    "entry": "0x42026408",
+    "name": "runtime_42026408___bufio_seek",
+    "section": ".text.runtime_42026408___bufio_seek",
+    "bindings": [
+      {
+        "offset": 10,
+        "op": "call8",
+        "address": "0x4202631c",
+        "reference": {
+          "symbol": "__bufio_setdir_locked",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 108,
+    "sha256": "b27577b0d94ebfef3e03d573f54c88b2cc17ea80d2554289ad6cd5af7a5f642e",
+    "symbol": "__bufio_seek",
+    "object": "device.o",
+    "body_bytes": 106,
+    "body_sha256": "53279d2ca44856f93abe1b2d71c8bfb17f4d1d95fda7de98ce2bb718d3e5dd6b",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_seek.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Isrc",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__bufio_seek",
+    "c_symbol": "__bufio_seek"
+  },
+  {
+    "entry": "0x42026474",
+    "name": "runtime_42026474___bufio_close",
+    "section": ".text.runtime_42026474___bufio_close",
+    "bindings": [
+      {
+        "offset": 9,
+        "op": "call8",
+        "address": "0x42029298",
+        "reference": {
+          "symbol": "__bufio_flush_locked",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 25,
+        "op": "call8",
+        "address": "0x42007598",
+        "reference": {
+          "symbol": "free",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 53,
+        "op": "call8",
+        "address": "0x42007598",
+        "reference": {
+          "symbol": "free",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 60,
+    "sha256": "f599f825d3a4479365d65b3d7a4ab28f32cd220cdf2b843484ab453e06539730",
+    "symbol": "__bufio_close",
+    "object": "device.o",
+    "body_bytes": 60,
+    "body_sha256": "f599f825d3a4479365d65b3d7a4ab28f32cd220cdf2b843484ab453e06539730",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_close.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__bufio_close",
+    "c_symbol": "__bufio_close"
+  },
+  {
+    "entry": "0x420264b0",
+    "name": "runtime_420264b0_fflush",
+    "section": ".text.runtime_420264b0_fflush",
+    "bindings": [
+      {
+        "offset": 14,
+        "op": "call8",
+        "address": "0x420264ec",
+        "reference": {
+          "symbol": "__flockfile_init",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 22,
+        "op": "l32r",
+        "address": "0x420016d4",
+        "value": "0x40376e54",
+        "reference": {
+          "symbol": "__retarget_lock_acquire_recursive",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 50,
+        "op": "l32r",
+        "address": "0x420016d8",
+        "value": "0x40376eec",
+        "reference": {
+          "symbol": "__retarget_lock_release_recursive",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 60,
+    "sha256": "a9f35097ebf8532a884cbe33b05a8e5359ad7243a819ee1a24ec47494747dfed",
+    "symbol": "fflush",
+    "object": "device.o",
+    "body_bytes": 60,
+    "body_sha256": "a9f35097ebf8532a884cbe33b05a8e5359ad7243a819ee1a24ec47494747dfed",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/fflush.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Isrc",
+      "-Os",
+      "-mtarget-align",
+      "-g"
+    ],
+    "sdk_symbol": "fflush",
+    "c_symbol": "fflush"
+  },
+  {
+    "entry": "0x420264ec",
+    "name": "runtime_420264ec___flockfile_init",
+    "section": ".text.runtime_420264ec___flockfile_init",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x4200076c",
+        "value": "0x3fcc6ec4",
+        "reference": {
+          "symbol": "runtime_stdio_init_lock",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x420016d4",
+        "value": "0x40376e54",
+        "reference": {
+          "symbol": "__retarget_lock_acquire_recursive",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 19,
+        "op": "l32r",
+        "address": "0x420016dc",
+        "value": "0x40376df8",
+        "reference": {
+          "symbol": "__retarget_lock_init_recursive",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 25,
+        "op": "l32r",
+        "address": "0x4200076c",
+        "value": "0x3fcc6ec4",
+        "reference": {
+          "symbol": "runtime_stdio_init_lock",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 28,
+        "op": "l32r",
+        "address": "0x420016d8",
+        "value": "0x40376eec",
+        "reference": {
+          "symbol": "__retarget_lock_release_recursive",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 36,
+    "sha256": "d77f2bfce4672d3e8016e4fad69381246799f982f299aa357c6f3a6e336cbba4",
+    "symbol": "__flockfile_init",
+    "object": "device.o",
+    "body_bytes": 36,
+    "body_sha256": "d77f2bfce4672d3e8016e4fad69381246799f982f299aa357c6f3a6e336cbba4",
+    "identification": "sdk_match",
+    "source": "src/__flockfile_init.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "sdk_symbol": "__flockfile_init",
+    "c_symbol": "__flockfile_init"
+  },
+  {
+    "entry": "0x42026510",
+    "name": "runtime_42026510_fprintf",
+    "section": ".text.runtime_42026510_fprintf",
+    "bindings": [
+      {
+        "offset": 34,
+        "op": "call8",
+        "address": "0x420267b0",
+        "reference": {
+          "symbol": "vfprintf",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 41,
+    "sha256": "ecd52ab0ee25af0db835472bdbe127f2027b82ebbea4a85f203d741924cccea3",
+    "symbol": "fprintf",
+    "object": "device.o",
+    "body_bytes": 41,
+    "body_sha256": "ecd52ab0ee25af0db835472bdbe127f2027b82ebbea4a85f203d741924cccea3",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/fprintf.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os"
+    ],
+    "sdk_symbol": "fprintf",
+    "c_symbol": "fprintf"
+  },
+  {
+    "entry": "0x4202653c",
+    "name": "runtime_4202653c_printf",
+    "section": ".text.runtime_4202653c_printf",
+    "bindings": [
+      {
+        "offset": 7,
+        "op": "l32r",
+        "address": "0x420016d0",
+        "value": "0x3fcb7308",
+        "reference": {
+          "symbol": "runtime_stdout",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 39,
+        "op": "call8",
+        "address": "0x420267b0",
+        "reference": {
+          "symbol": "vfprintf",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 46,
+    "sha256": "5dfaff18d0becdc8a17e98b2b5e1a5de6625dfa3ce2935f6a77ee8418160fb05",
+    "symbol": "printf",
+    "object": "device.o",
+    "body_bytes": 46,
+    "body_sha256": "5dfaff18d0becdc8a17e98b2b5e1a5de6625dfa3ce2935f6a77ee8418160fb05",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/printf.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os"
+    ],
+    "sdk_symbol": "printf",
+    "c_symbol": "printf"
+  },
+  {
+    "entry": "0x4202656c",
+    "name": "runtime_4202656c_snprintf",
+    "section": ".text.runtime_4202656c_snprintf",
+    "bindings": [
+      {
+        "offset": 18,
+        "op": "l32r",
+        "address": "0x420000dc",
+        "value": "0x400011e8",
+        "reference": {
+          "symbol": "memset",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 29,
+        "op": "l32r",
+        "address": "0x420016e0",
+        "value": "0x42029380",
+        "reference": {
+          "symbol": "__file_str_put",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 82,
+        "op": "call8",
+        "address": "0x420267b0",
+        "reference": {
+          "symbol": "vfprintf",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 98,
+    "sha256": "a2c204f911fd3dafef6b1fe7686ec1b0d43f9e81bd0faa1d927fb54e80cc728e",
+    "symbol": "snprintf",
+    "object": "device.o",
+    "body_bytes": 96,
+    "body_sha256": "eafc59aa7f3efa6b30fa7c6ae563fb736edca34cd02dc190add93ba96f2d0e20",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/snprintf.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "snprintf",
+    "c_symbol": "snprintf"
+  },
+  {
+    "entry": "0x420265d0",
+    "name": "runtime_420265d0___ultoa_invert",
+    "section": ".text.runtime_420265d0___ultoa_invert",
+    "bindings": [
+      {
+        "offset": 28,
+        "op": "l32r",
+        "address": "0x42000784",
+        "value": "0x40002574",
+        "reference": {
+          "symbol": "__umoddi3",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 52,
+        "op": "l32r",
+        "address": "0x420002e4",
+        "value": "0x40002544",
+        "reference": {
+          "symbol": "__udivdi3",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 97,
+    "sha256": "05244fd3d61256265ae02dee75a9984a8d9cd31cad8558be3f2930b2352ef12b",
+    "symbol": "__ultoa_invert",
+    "object": "device.o",
+    "body_bytes": 96,
+    "body_sha256": "547c7663a84ac7a4282154a01606b38417990836935ee82ece477c54900e816b",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__ultoa_invert.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__ultoa_invert",
+    "c_symbol": "__ultoa_invert"
+  },
+  {
+    "entry": "0x420272bc",
+    "name": "runtime_420272bc_vprintf",
+    "section": ".text.runtime_420272bc_vprintf",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x420016d0",
+        "value": "0x3fcb7308",
+        "reference": {
+          "symbol": "runtime_stdout",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 19,
+        "op": "call8",
+        "address": "0x420267b0",
+        "reference": {
+          "symbol": "vfprintf",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 26,
+    "sha256": "3a77e3a72151da3405fb04434e05c4838a2f5cf002c115b4252a61cd58456ff9",
+    "symbol": "vprintf",
+    "object": "device.o",
+    "body_bytes": 26,
+    "body_sha256": "3a77e3a72151da3405fb04434e05c4838a2f5cf002c115b4252a61cd58456ff9",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/vprintf.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os"
+    ],
+    "sdk_symbol": "vprintf",
+    "c_symbol": "vprintf"
+  },
+  {
+    "entry": "0x420272d8",
+    "name": "runtime_420272d8_vsnprintf",
+    "section": ".text.runtime_420272d8_vsnprintf",
+    "bindings": [
+      {
+        "offset": 15,
+        "op": "l32r",
+        "address": "0x420000dc",
+        "value": "0x400011e8",
+        "reference": {
+          "symbol": "memset",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 26,
+        "op": "l32r",
+        "address": "0x420016e0",
+        "value": "0x42029380",
+        "reference": {
+          "symbol": "__file_str_put",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 67,
+        "op": "call8",
+        "address": "0x420267b0",
+        "reference": {
+          "symbol": "vfprintf",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 83,
+    "sha256": "d89a0832a07377697b613b7b3aff6696cf2f3c97268a5d3e002b9b18c78c4f6b",
+    "symbol": "vsnprintf",
+    "object": "device.o",
+    "body_bytes": 82,
+    "body_sha256": "9f335ce29a2613ae9c8196640d2ef6a2312873abd5602d58cabacf0d6fd71e01",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/vsnprintf.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "vsnprintf",
+    "c_symbol": "vsnprintf"
+  },
+  {
+    "entry": "0x420274d8",
+    "name": "runtime_420274d8_div10",
+    "section": ".text.runtime_420274d8_div10",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000518",
+        "value": "0xcccccccd",
+        "reference": {
+          "constant": "0xcccccccd"
+        }
+      },
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x42001700",
+        "value": "0xcccccccc",
+        "reference": {
+          "constant": "0xcccccccc"
+        }
+      },
+      {
+        "offset": 18,
+        "op": "call8",
+        "address": "0x4202933c",
+        "reference": {
+          "symbol": "__umul128",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 36,
+    "sha256": "2f6337f82fba094a67b84da198b43cc859e9f59ede8884fde5e3ad7c2b6fe48f",
+    "symbol": "div10",
+    "object": "device.o",
+    "body_bytes": 36,
+    "body_sha256": "2f6337f82fba094a67b84da198b43cc859e9f59ede8884fde5e3ad7c2b6fe48f",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/div10.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os"
+    ],
+    "sdk_symbol": "div10",
+    "c_symbol": "div10"
+  },
+  {
+    "entry": "0x42027a30",
+    "name": "runtime_42027a30___pow5Factor",
+    "section": ".text.runtime_42027a30___pow5Factor",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000518",
+        "value": "0xcccccccd",
+        "reference": {
+          "constant": "0xcccccccd"
+        }
+      },
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x42001700",
+        "value": "0xcccccccc",
+        "reference": {
+          "constant": "0xcccccccc"
+        }
+      },
+      {
+        "offset": 9,
+        "op": "l32r",
+        "address": "0x42001710",
+        "value": "0x33333333",
+        "reference": {
+          "constant": "0x33333333"
+        }
+      }
+    ],
+    "length": 48,
+    "sha256": "88f166438816300de8286d8ca233a7689159d55c7432d4930ee3cf1ef2f1948f",
+    "symbol": "__pow5Factor",
+    "object": "device.o",
+    "body_bytes": 48,
+    "body_sha256": "88f166438816300de8286d8ca233a7689159d55c7432d4930ee3cf1ef2f1948f",
+    "identification": "sdk_match",
+    "source": "src/__pow5Factor.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "sdk_symbol": "__pow5Factor",
+    "c_symbol": "__pow5Factor"
+  },
+  {
+    "entry": "0x42027c4c",
+    "name": "runtime_42027c4c___shiftright128",
+    "section": ".text.runtime_42027c4c___shiftright128",
+    "bindings": [
+      {
+        "offset": 14,
+        "op": "l32r",
+        "address": "0x42000108",
+        "value": "0x400021b4",
+        "reference": {
+          "symbol": "__ashldi3",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 30,
+        "op": "l32r",
+        "address": "0x4200010c",
+        "value": "0x400023d0",
+        "reference": {
+          "symbol": "__lshrdi3",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 44,
+    "sha256": "75ee59cd6d80baf0b28c79f07b8e3aba142a43aac2b8692cfc9e471c42f03334",
+    "symbol": "__shiftright128",
+    "object": "device.o",
+    "body_bytes": 44,
+    "body_sha256": "75ee59cd6d80baf0b28c79f07b8e3aba142a43aac2b8692cfc9e471c42f03334",
+    "identification": "sdk_match",
+    "source": "src/__shiftright128.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mno-serialize-volatile",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__shiftright128",
+    "c_symbol": "__shiftright128"
+  },
+  {
+    "entry": "0x42029298",
+    "name": "runtime_42029298___bufio_flush_locked",
+    "section": ".text.runtime_42029298___bufio_flush_locked",
+    "bindings": [],
+    "length": 107,
+    "sha256": "321866281f8972a3add2d98d6cb7755875367e00efc36e3254dec1b49cacac75",
+    "symbol": "__bufio_flush_locked",
+    "object": "device.o",
+    "body_bytes": 106,
+    "body_sha256": "788d7e2c8ca152e4766f51adfe3e3f4930146434780a313dd43f00aefd601369",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_flush_locked.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Isrc",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__bufio_flush_locked",
+    "c_symbol": "__bufio_flush_locked"
+  },
+  {
+    "entry": "0x42029304",
+    "name": "runtime_42029304___bufio_setvbuf",
+    "section": ".text.runtime_42029304___bufio_setvbuf",
+    "bindings": [],
+    "length": 56,
+    "sha256": "e597a18dc49e527da194ba8a280b5b6bc69caeb85e29bfd456e964dee3e32512",
+    "symbol": "__bufio_setvbuf",
+    "object": "device.o",
+    "body_bytes": 56,
+    "body_sha256": "e597a18dc49e527da194ba8a280b5b6bc69caeb85e29bfd456e964dee3e32512",
+    "identification": "sdk_match",
+    "preserve_layout": true,
+    "source": "src/__bufio_setvbuf.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Isrc",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "sdk_symbol": "__bufio_setvbuf",
+    "c_symbol": "__bufio_setvbuf"
+  }
+]

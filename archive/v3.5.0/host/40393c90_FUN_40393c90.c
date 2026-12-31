@@ -1,0 +1,48 @@
+/* Machine-generated Ghidra pseudocode. Verify types, function boundaries and Xtensa ABI.
+ * 0x40393c90 FUN_40393c90 */
+
+/* Candidate boundary: aligned Xtensa ENTRY a1 prologue; verify function extent manually. */
+
+int FUN_40393c90(undefined4 *param_1,char param_2)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  uint uVar4;
+  char cStack_41;
+  undefined4 local_40 [5];
+  undefined2 uStack_2c;
+  int local_24;
+
+  memw();
+  memw();
+  local_24 = DAT_3fcb12a0;
+  uVar4 = 0;
+  iVar1 = (**(code **)(param_1[1] + 0x54))(param_1,**(undefined4 **)(param_1[1] + 4));
+  puVar2 = local_40;
+  iVar3 = 6;
+  while( true ) {
+    *puVar2 = 0;
+    puVar2 = puVar2 + 1;
+    if (iVar3 == 0 || (bool)((byte)(uVar4 >> 4) & 1)) break;
+    iVar3 = iVar3 + -1;
+  }
+  if ((iVar1 == 0) || (iVar1 == 0x106 || iVar1 == 0)) {
+    uStack_2c = 0xfb04;
+    if (param_2 == '\0') {
+      uStack_2c = 0xf906;
+    }
+    (**(code **)(*(int *)*param_1 + 4))((int *)*param_1,local_40);
+  }
+  iVar1 = (**(code **)(param_1[1] + 0x28))(param_1,&cStack_41);
+  if ((iVar1 == 0) && (cStack_41 != param_2)) {
+    iVar1 = 0x105;
+  }
+  memw();
+  memw();
+  if (local_24 != DAT_3fcb12a0) {
+    FUN_403754e0();
+  }
+  return iVar1;
+}

@@ -1,0 +1,438 @@
+{
+  "src/cherryusb/port/dwc2/usb_glue_esp.c": {
+    "origin": "usbref/components/cherryref/port/dwc2/usb_glue_esp.c",
+    "sha256": "4f0fa3d0c961a2b5ddc4a842935669089024d848d7b8182e23520573d93dae0b"
+  },
+  "config/host/sdkconfig.h": {
+    "origin": "hus/config/sdkconfig.h",
+    "sha256": "2d59af6656dddad7218b5e9fa06e9f44df7689b71fa9ff56d78bc883c8b28c34"
+  },
+  "src/idf/components/esp_common/include/esp_idf_version.h": {
+    "origin": "idf/components/esp_common/include/esp_idf_version.h",
+    "sha256": "a9020be20484434d969201bbf20d35f60dfd66583cba9c204f1ebb1ce3b665d6"
+  },
+  "src/idf/components/esp_hw_support/include/esp_intr_alloc.h": {
+    "origin": "idf/components/esp_hw_support/include/esp_intr_alloc.h",
+    "sha256": "ab46c9b81f8e68f80d97f9284cee860897a0af0270d332cebfd97153ea270527"
+  },
+  "src/idf/components/esp_libc/platform_include/stdio.h": {
+    "origin": "idf/components/esp_libc/platform_include/stdio.h",
+    "sha256": "90d3a5e0472fa01b898824c6ac0c9e0a8f2dfcfcb1cc956bdb0b7686fd5a188d"
+  },
+  "src/idf/components/esp_common/include/esp_err.h": {
+    "origin": "idf/components/esp_common/include/esp_err.h",
+    "sha256": "fb8741c6ede62e133e7c21df7b0a6e36017dfa51d57506d05a4533dae7826e8f"
+  },
+  "src/idf/components/esp_libc/platform_include/assert.h": {
+    "origin": "idf/components/esp_libc/platform_include/assert.h",
+    "sha256": "da9d3e078ae9faf35a89e957f32fcf9af9b26bd9338b7b0e37cc2acc64967b3e"
+  },
+  "src/idf/components/esp_common/include/esp_compiler.h": {
+    "origin": "idf/components/esp_common/include/esp_compiler.h",
+    "sha256": "af3c27cf0b9e836043a3cc45c9a4494267ecb0d41e20d4b57ef49b548e19c057"
+  },
+  "src/idf/components/esp_hw_support/include/esp_intr_types.h": {
+    "origin": "idf/components/esp_hw_support/include/esp_intr_types.h",
+    "sha256": "a506525611511663aac000109befd1e6ddc0e92a795edbd2b57f7453906b37eb"
+  },
+  "src/idf/components/esp_hw_support/include/esp_private/usb_phy.h": {
+    "origin": "idf/components/esp_hw_support/include/esp_private/usb_phy.h",
+    "sha256": "4ba896c3dab633493a531097fc40fb924adec75963312e29a1c99121ceecd972"
+  },
+  "src/idf/components/soc/esp32s3/include/soc/soc_caps.h": {
+    "origin": "idf/components/soc/esp32s3/include/soc/soc_caps.h",
+    "sha256": "47baba63d427a1c7a8a61ce90123fe0f98ec30737dc245d46973175b1719435a"
+  },
+  "src/idf/components/soc/include/soc/soc_caps_eval.h": {
+    "origin": "idf/components/soc/include/soc/soc_caps_eval.h",
+    "sha256": "936da8733a0f478bfacc33be00864ccde5d19a23c8175bc481331bee4575ac24"
+  },
+  "src/idf/components/soc/esp32s3/include/soc/periph_defs.h": {
+    "origin": "idf/components/soc/esp32s3/include/soc/periph_defs.h",
+    "sha256": "616c3b2de32f487af47c9193fc8005dacb97ac64cb1450c008b7553f4979aec1"
+  },
+  "src/idf/components/soc/esp32s3/include/soc/interrupts.h": {
+    "origin": "idf/components/soc/esp32s3/include/soc/interrupts.h",
+    "sha256": "2efa3bb1ef594e4acffb92bfd5848298d02b5c71512043b7af329c25a04c948b"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/FreeRTOS.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/FreeRTOS.h",
+    "sha256": "4e4ff2e523f86db348ad3035599397538c4a5bb03288350761f9a87bce7e6f31"
+  },
+  "src/idf/components/freertos/config/include/freertos/FreeRTOSConfig.h": {
+    "origin": "idf/components/freertos/config/include/freertos/FreeRTOSConfig.h",
+    "sha256": "e6c70da4ffa8572cced9790d1e8f8b6ade4e4142258f04e1b30db25c4eb5f919"
+  },
+  "src/idf/components/freertos/config/xtensa/include/freertos/FreeRTOSConfig_arch.h": {
+    "origin": "idf/components/freertos/config/xtensa/include/freertos/FreeRTOSConfig_arch.h",
+    "sha256": "0f3556ba5536330ec016753faf7c5169d35aa735489ed691f35a3dfbce543525"
+  },
+  "src/idf/components/xtensa/include/xtensa_config.h": {
+    "origin": "idf/components/xtensa/include/xtensa_config.h",
+    "sha256": "a7ce32bd193ba8a0e2ba51f928212dee6b5246baf084258169be0d0f1dde2e9f"
+  },
+  "src/idf/components/xtensa/include/xtensa/hal.h": {
+    "origin": "idf/components/xtensa/include/xtensa/hal.h",
+    "sha256": "75c8543a013bebff07cea0ec102a5e1ea6729d113b95f85d7d4264381067c5e0"
+  },
+  "src/idf/components/xtensa/esp32s3/include/xtensa/config/core.h": {
+    "origin": "idf/components/xtensa/esp32s3/include/xtensa/config/core.h",
+    "sha256": "08ee04c9976d0f01898cd8face3395df9af2239439d921d7eda810ffa0d0a577"
+  },
+  "src/idf/components/xtensa/include/xtensa/xtensa-versions.h": {
+    "origin": "idf/components/xtensa/include/xtensa/xtensa-versions.h",
+    "sha256": "42ff7a171bc375ab6ff6538a86fed72c166f4bffd794bf21e7439def96bbd42b"
+  },
+  "src/idf/components/xtensa/esp32s3/include/xtensa/config/core-isa.h": {
+    "origin": "idf/components/xtensa/esp32s3/include/xtensa/config/core-isa.h",
+    "sha256": "4727d0e3fa528e55904c3b5c0ba15b87ce325f65279b21a608d548ace4078c7f"
+  },
+  "src/idf/components/xtensa/esp32s3/include/xtensa/config/core-matmap.h": {
+    "origin": "idf/components/xtensa/esp32s3/include/xtensa/config/core-matmap.h",
+    "sha256": "291ed6f25ce989b0ea7ca1ca5e30edeee904ba840245c499d33edc85dbe716cf"
+  },
+  "src/idf/components/xtensa/esp32s3/include/xtensa/config/tie.h": {
+    "origin": "idf/components/xtensa/esp32s3/include/xtensa/config/tie.h",
+    "sha256": "651bb6037ebbe8403a887c81f52727f1a59ef440992d2091c3e5772deb7609b2"
+  },
+  "src/idf/components/xtensa/esp32s3/include/xtensa/config/system.h": {
+    "origin": "idf/components/xtensa/esp32s3/include/xtensa/config/system.h",
+    "sha256": "aa4fb21d9dd5359c8693bd2c059684a03f0b21cd9265c755e710b508969825f6"
+  },
+  "src/idf/components/xtensa/include/xtensa_context.h": {
+    "origin": "idf/components/xtensa/include/xtensa_context.h",
+    "sha256": "ee37e92f730bfd214ea860b0850c94552b6ce3667d8abf5c440174cb15081643"
+  },
+  "src/idf/components/xtensa/include/xtensa/corebits.h": {
+    "origin": "idf/components/xtensa/include/xtensa/corebits.h",
+    "sha256": "c2bf5a6551e07894a86cd4fd7f3ff620b253d1116cd30d2f06d986693baacfb7"
+  },
+  "src/idf/components/xtensa/include/xtensa/xtruntime-frames.h": {
+    "origin": "idf/components/xtensa/include/xtensa/xtruntime-frames.h",
+    "sha256": "fffd9018c2d3ec78ebd86810644a0975800691dd983af1d93c651747432368a4"
+  },
+  "src/idf/components/esp_libc/platform_include/sys/reent.h": {
+    "origin": "idf/components/esp_libc/platform_include/sys/reent.h",
+    "sha256": "d0a15017e67afebce04591a1c9ff766cff5747ec6882cf52988994928f0e667f"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/projdefs.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/projdefs.h",
+    "sha256": "6252b8e29936c472c12108362bb51178ba8d109dc2e2aa0f0b9c38fd1dc9e56f"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/portable.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/portable.h",
+    "sha256": "e9e51b9d52474778593132c5410cb13b62dc66c51b33072b4424a46bdb83bd41"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/deprecated_definitions.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/deprecated_definitions.h",
+    "sha256": "d9ae29adc8192871e111a6325db8cbef0a89c5f6915a29fbe7bafee601e4a70c"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h",
+    "sha256": "6400442b731b8cd9ec7ab8f2e95c279fdeac16abe632321d78fd25ca0a0f589c"
+  },
+  "src/idf/components/xtensa/include/xtensa/xtruntime.h": {
+    "origin": "idf/components/xtensa/include/xtensa/xtruntime.h",
+    "sha256": "cbb10148f0035e57773e58095f84b191b07e35b8468d5399d0291ce60668a6a0"
+  },
+  "src/idf/components/xtensa/esp32s3/include/xtensa/config/xt_specreg.h": {
+    "origin": "idf/components/xtensa/esp32s3/include/xtensa/config/xt_specreg.h",
+    "sha256": "0737cb3632d6f6372767598d22abd3a42c2826f9c93a30ba36f5a19c3017a599"
+  },
+  "src/idf/components/xtensa/include/xtensa/xtruntime-core-state.h": {
+    "origin": "idf/components/xtensa/include/xtensa/xtruntime-core-state.h",
+    "sha256": "4829265c2f40cb852c3a9ae736757e2f3670e35757c355af6aa784df9cc933f1"
+  },
+  "src/idf/components/xtensa/include/xt_instr_macros.h": {
+    "origin": "idf/components/xtensa/include/xt_instr_macros.h",
+    "sha256": "fba11b7a78f78b7db9fe88089df7e89a7e61a1947e7323f5870755c14d65077f"
+  },
+  "src/idf/components/esp_hw_support/include/spinlock.h": {
+    "origin": "idf/components/esp_hw_support/include/spinlock.h",
+    "sha256": "55827429d74da690d4b90cefcbe27e1f5919af80b55072c02db06153e806e399"
+  },
+  "src/idf/components/esp_hw_support/include/esp_cpu.h": {
+    "origin": "idf/components/esp_hw_support/include/esp_cpu.h",
+    "sha256": "c3247e169e476d6f8a94b01403f12e29db7cd212d796ed065989e80ffec6d30d"
+  },
+  "src/idf/components/xtensa/include/xtensa_api.h": {
+    "origin": "idf/components/xtensa/include/xtensa_api.h",
+    "sha256": "183ed84074e19d6c6ca70c9e8047359e135529dd77951495251db4b2c578d8b0"
+  },
+  "src/idf/components/xtensa/include/xt_utils.h": {
+    "origin": "idf/components/xtensa/include/xt_utils.h",
+    "sha256": "786521e05b8c2b2c88d8092e0f7a20040268a6daa5153416c1cc7dff3111babd"
+  },
+  "src/idf/components/xtensa/esp32s3/include/xtensa/config/extreg.h": {
+    "origin": "idf/components/xtensa/esp32s3/include/xtensa/config/extreg.h",
+    "sha256": "0d7c4d49ff52180050c81bd60ccb443c3ba86c2cde0ad196e9a4748f0d4d0079"
+  },
+  "src/idf/components/esp_common/include/esp_bit_defs.h": {
+    "origin": "idf/components/esp_common/include/esp_bit_defs.h",
+    "sha256": "57e8755b450fa6f2eafc3039d05a6e1005ae8b281bc7a675b6134901640d9366"
+  },
+  "src/idf/components/esp_common/include/esp_attr.h": {
+    "origin": "idf/components/esp_common/include/esp_attr.h",
+    "sha256": "7351d264829cdb180378e71814bfa96f30c10e29b1e3f4c35bd0625edfe725dc"
+  },
+  "src/idf/components/esp_common/include/esp_assert.h": {
+    "origin": "idf/components/esp_common/include/esp_assert.h",
+    "sha256": "26c87768a5f4f48c0814612b0eae95cc81925b397c55cb95e37905d4c433a80f"
+  },
+  "src/idf/components/esp_system/include/esp_private/crosscore_int.h": {
+    "origin": "idf/components/esp_system/include/esp_private/crosscore_int.h",
+    "sha256": "461c47100a815be0271e61578e3c40b536dd6f6f8a27e6456e5e1ef68d94c89e"
+  },
+  "src/idf/components/esp_common/include/esp_macros.h": {
+    "origin": "idf/components/esp_common/include/esp_macros.h",
+    "sha256": "90740d56e457c8b599318caa60b17d845c458008244cd87b4a7cc1c7e4c39260"
+  },
+  "src/idf/components/esp_hw_support/include/esp_memory_utils.h": {
+    "origin": "idf/components/esp_hw_support/include/esp_memory_utils.h",
+    "sha256": "b36362cd32b8a27cdb05d1b42b06fe502f1a7e3d2c8e8cd2f5f40e4888b3053e"
+  },
+  "src/idf/components/soc/esp32s3/include/soc/soc.h": {
+    "origin": "idf/components/soc/esp32s3/include/soc/soc.h",
+    "sha256": "377f6c490efd80163835be5041912a36b824635f06f2d3417038c6051557ed4b"
+  },
+  "src/idf/components/soc/esp32s3/register/soc/reg_base.h": {
+    "origin": "idf/components/soc/esp32s3/register/soc/reg_base.h",
+    "sha256": "766e4007d05a16975e8a80de69a154b7bfb913b533971e0941660aabcd103a9d"
+  },
+  "src/idf/components/esp_libc/platform_include/esp_newlib.h": {
+    "origin": "idf/components/esp_libc/platform_include/esp_newlib.h",
+    "sha256": "c2cb5fdc3c9201bb83950b2875b31d819fc8d14880578c0a464d42156bef3e0c"
+  },
+  "src/idf/components/heap/include/esp_heap_caps.h": {
+    "origin": "idf/components/heap/include/esp_heap_caps.h",
+    "sha256": "de1a8d60377f678d2ea4e504785e4dbfb0b6a1efc0b9bea0bc774c5364c2c38f"
+  },
+  "src/idf/components/heap/include/multi_heap.h": {
+    "origin": "idf/components/heap/include/multi_heap.h",
+    "sha256": "f9a6751088d1742b039d5c8f2db1eecf82e74a20113f89a9ded3d9a09af22571"
+  },
+  "src/idf/components/esp_rom/include/esp_rom_sys.h": {
+    "origin": "idf/components/esp_rom/include/esp_rom_sys.h",
+    "sha256": "d6dbf686c97d4c902b93628391dc275e408904b915c96623dc35746ba50d7762"
+  },
+  "src/idf/components/soc/esp32s3/include/soc/reset_reasons.h": {
+    "origin": "idf/components/soc/esp32s3/include/soc/reset_reasons.h",
+    "sha256": "e774226a7400c6881157fbf5e938c2d012c8c9aa3b15d3c662166ac6ce17dd39"
+  },
+  "src/idf/components/esp_system/include/esp_system.h": {
+    "origin": "idf/components/esp_system/include/esp_system.h",
+    "sha256": "6ef4c67298ecc8ce67f6818fb3bc6e4e97cf86273a7c458a769c8e69462dc9a5"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portbenchmark.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portbenchmark.h",
+    "sha256": "f030104f967a96d9432fecdc5fc9cbb2ad85b053ceeab9459b798dd300eba12f"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/mpu_wrappers.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/mpu_wrappers.h",
+    "sha256": "ba28ff804b2508b70869b7da3c7d3f00a562c2df2d82eed97761e6cd4e82ca2b"
+  },
+  "src/idf/components/freertos/esp_additions/include/freertos/idf_additions.h": {
+    "origin": "idf/components/freertos/esp_additions/include/freertos/idf_additions.h",
+    "sha256": "44ede9139eec9b6a1d295562dc819990bb3d0343ff3f58a67c9a99f24fe086d3"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h",
+    "sha256": "ad42d5f93ba4019315b1192b53e7375922a789562cffeea06f6ec88da92d8b9c"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/list.h",
+    "sha256": "5077e2f2d86f48489a012d785707efb3ea0278d5d0a6be198311869f8b878a87"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/queue.h",
+    "sha256": "81b0073fde402e1a35f97508cfd7fa03f4948e4bcf4bdee46befc155fe2be716"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/semphr.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/semphr.h",
+    "sha256": "b7cdb4c58cba76a9ba0bdb1b1de7ec25b1ae067ed373992f43f5416a27295864"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/stream_buffer.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/stream_buffer.h",
+    "sha256": "ffa749fe4307feb2fe99a76f8763e392e97aec896e10f42969c86b1671ed19a8"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/message_buffer.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/message_buffer.h",
+    "sha256": "725b339a66d8ac7bdcd56a1a8fd33c348e07aa16a3561500b6074145193fa9c4"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/event_groups.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/event_groups.h",
+    "sha256": "0c01402d558792c46d4643df6be7b1f273bcbece255bcddd2f1c8ef22c5b1d74"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/include/freertos/timers.h": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/include/freertos/timers.h",
+    "sha256": "c0faec0d3148f1213d22dd15979e39109e68b7201e6c3b01f6277ed7063c59de"
+  },
+  "src/cherryusb/core/usbd_core.h": {
+    "origin": "usbref/components/cherryref/core/usbd_core.h",
+    "sha256": "3886bbd6ed4ed05d280698ba05431a5145ba7e6741aef0ac11da4f09ba8d3c9e"
+  },
+  "src/cherryusb/osal/idf/usb_config.h": {
+    "origin": "usbref/components/cherryref/osal/idf/usb_config.h",
+    "sha256": "a3a3f0e2b2afa5570792bddfa471aa63feb3a12dbbcfadb38e01f78086d4728b"
+  },
+  "src/cherryusb/common/usb_util.h": {
+    "origin": "usbref/components/cherryref/common/usb_util.h",
+    "sha256": "2e9ee22485a8821fe94f8720f5eaa626ee0e78ac488f93a348408ececd3b82a7"
+  },
+  "src/cherryusb/common/usb_errno.h": {
+    "origin": "usbref/components/cherryref/common/usb_errno.h",
+    "sha256": "329b30b574e0ee2b5e4bd7a05695d152bee63e4d7fa3f9265fb3d73caa061c4a"
+  },
+  "src/cherryusb/common/usb_def.h": {
+    "origin": "usbref/components/cherryref/common/usb_def.h",
+    "sha256": "9bcde8c887bd8ebe2d82f2ffed462b5f1d6453623ca31448b4630b1d7dc34ea8"
+  },
+  "src/cherryusb/common/usb_list.h": {
+    "origin": "usbref/components/cherryref/common/usb_list.h",
+    "sha256": "7c534f964f610879f6789a3057f77c9d43d97da7c08c529ef3eb452751d59017"
+  },
+  "src/cherryusb/common/usb_log.h": {
+    "origin": "usbref/components/cherryref/common/usb_log.h",
+    "sha256": "1ac7b1bd450a4e16435011d790fce114a82385fcf31f8ea3f591e9b8fdd0005c"
+  },
+  "src/cherryusb/common/usb_dc.h": {
+    "origin": "usbref/components/cherryref/common/usb_dc.h",
+    "sha256": "d17d5dfa774af03d674794358bf02bff206a79692180bfed476c1cf38ddf73e1"
+  },
+  "src/cherryusb/common/usb_osal.h": {
+    "origin": "usbref/components/cherryref/common/usb_osal.h",
+    "sha256": "348c738420c719e8e41370cbad4761c51136ef1e03c762c73beb8f810582bd8f"
+  },
+  "src/cherryusb/common/usb_memcpy.h": {
+    "origin": "usbref/components/cherryref/common/usb_memcpy.h",
+    "sha256": "f8293845dd5fbf8bc8b566e4aed2f1b577c8f0ca54213a1d11d5521d65fb06e7"
+  },
+  "src/cherryusb/common/usb_ringbuffer.h": {
+    "origin": "usbref/components/cherryref/common/usb_ringbuffer.h",
+    "sha256": "ebe24e6c7c03582e0541c1bcd8070869e9f3a2d164d96e6fc9d891a579088093"
+  },
+  "src/cherryusb/common/usb_mempool.h": {
+    "origin": "usbref/components/cherryref/common/usb_mempool.h",
+    "sha256": "aef01a31216e013b36abc9e6513595ff91158b3c4359782a9a41bc5ecaf5e1c6"
+  },
+  "src/cherryusb/common/usb_dcache.h": {
+    "origin": "usbref/components/cherryref/common/usb_dcache.h",
+    "sha256": "c9ab505e3dc647d3d84d9577a8a7e7743884d274136e802d027c3072d53482f6"
+  },
+  "src/cherryusb/common/usb_version.h": {
+    "origin": "usbref/components/cherryref/common/usb_version.h",
+    "sha256": "4cf06e02b5995134c5a11bfd0b3eddf59247d1f860111a3aa447b3d1d3226ee9"
+  },
+  "src/cherryusb/core/usbh_core.h": {
+    "origin": "usbref/components/cherryref/core/usbh_core.h",
+    "sha256": "d2d41958398efee51e4a46ee21bc5b953c1f66becfcd001c158d35fad63aa10d"
+  },
+  "src/cherryusb/common/usb_hc.h": {
+    "origin": "usbref/components/cherryref/common/usb_hc.h",
+    "sha256": "c37038e9586f7bf2f51c907bb6b48e707f51862fcd9fc00cf0f20b87d930c6da"
+  },
+  "src/cherryusb/class/hub/usbh_hub.h": {
+    "origin": "usbref/components/cherryref/class/hub/usbh_hub.h",
+    "sha256": "8f1320bad7685b5810dcb304636e72bb1e30dbd04bc04d2a8416819e5569ea63"
+  },
+  "src/cherryusb/class/hub/usb_hub.h": {
+    "origin": "usbref/components/cherryref/class/hub/usb_hub.h",
+    "sha256": "c5e987e71ea8ff9680372610efae5453f7cfabac0efb89f6b67242edec009d67"
+  },
+  "src/cherryusb/port/dwc2/usb_dwc2_param.h": {
+    "origin": "usbref/components/cherryref/port/dwc2/usb_dwc2_param.h",
+    "sha256": "b8d908cc4f7a36df19a01257791784d3c35e1d1a2712257225f80cf4f40b2424"
+  },
+  "src/cherryusb/osal/idf/usb_osal_idf.c": {
+    "origin": "usbref/components/cherryref/osal/idf/usb_osal_idf.c",
+    "sha256": "921eeaa3bd55f567404a26adb27cf0dfd120791515cdf4fd72a2ce571e154e91"
+  },
+  "src/idf/components/esp_timer/include/esp_timer.h": {
+    "origin": "idf/components/esp_timer/include/esp_timer.h",
+    "sha256": "2aef209f8bbd3cca6627a84fb3d16241f71cbd866b47a9ab6407151734ad76d6"
+  },
+  "src/idf/components/esp_hw_support/etm/include/esp_etm.h": {
+    "origin": "idf/components/esp_hw_support/etm/include/esp_etm.h",
+    "sha256": "2b756b2dbb21bb9ee3581b60588948d8f3ed1c787a7cc686b8b2b3b9b0e45724"
+  },
+  "src/idf/components/hal/include/hal/etm_types.h": {
+    "origin": "idf/components/hal/include/hal/etm_types.h",
+    "sha256": "b001b5f2b5ec4b80adb17cd0f8aa7c529281a1f9fadc919f01671c5a763675ab"
+  },
+  "src/idf/components/soc/esp32s3/include/soc/clk_tree_defs.h": {
+    "origin": "idf/components/soc/esp32s3/include/soc/clk_tree_defs.h",
+    "sha256": "e53ed68a71f5aa7909f44ca920866ebaf25a71b0c9187fc3dcf4d85830780c32"
+  },
+  "src/cherryusb/core/usbh_core.c": {
+    "origin": "usbref/components/cherryref/core/usbh_core.c",
+    "sha256": "b962181980ef4c0674b5cf2334165d3ba4cf80345b1b52e1662d94d4fb8d8cd9"
+  },
+  "src/cherryusb/common/usb_desc_check.h": {
+    "origin": "usbref/components/cherryref/common/usb_desc_check.h",
+    "sha256": "b8feb1e63fa9b711555cacc50493cb1029963c318f278e7452eb553bf6ec5dd5"
+  },
+  "src/cherryusb/port/dwc2/usb_dc_dwc2.c": {
+    "origin": "usbref/components/cherryref/port/dwc2/usb_dc_dwc2.c",
+    "sha256": "b971ad6b43f378aa6f1c88747d8b46c5a0612a6e10dccfdee563c520fa13f0dd"
+  },
+  "src/cherryusb/port/dwc2/usb_dwc2_reg.h": {
+    "origin": "usbref/components/cherryref/port/dwc2/usb_dwc2_reg.h",
+    "sha256": "dd1be87b8a11b0ed1943fc57b740934e4f44e630ab6f7e9fa7ff904a305223b1"
+  },
+  "config/device/sdkconfig.h": {
+    "origin": "dus/config/sdkconfig.h",
+    "sha256": "0883e059bb14cfe17927f42afee4d22169be72ad0dc2321e2559f78b9570657e"
+  },
+  "src/cherryusb/class/hid/usbd_hid.c": {
+    "origin": "usbref/components/cherryref/class/hid/usbd_hid.c",
+    "sha256": "00695ad172ce3211dce5e72ad01b17e96513bfc29196a3a60b391f2e4ac456a6"
+  },
+  "src/cherryusb/class/hid/usbd_hid.h": {
+    "origin": "usbref/components/cherryref/class/hid/usbd_hid.h",
+    "sha256": "770bd69b3abcf19c9bd973a53ba80ce4942eeb1a4c2e32c2a3b6ff591a2cdf21"
+  },
+  "src/cherryusb/class/hid/usb_hid.h": {
+    "origin": "usbref/components/cherryref/class/hid/usb_hid.h",
+    "sha256": "f7f95f2e68db2dffbf60ae1093f94305dae723871cda39db71f25ea55a78542f"
+  },
+  "src/cherryusb/LICENSE": {
+    "origin": "usbref/components/cherryref/LICENSE",
+    "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+  },
+  "src/idf/LICENSE": {
+    "origin": "idf/LICENSE",
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  "src/idf/components/freertos/FreeRTOS-Kernel/LICENSE.md": {
+    "origin": "idf/components/freertos/FreeRTOS-Kernel/LICENSE.md",
+    "sha256": "9eb6f69d48a1dd764e8a33f14a584f460d3cec653477c136a95dd6df9c249211"
+  },
+  "src/native/device_core.c": {
+    "origin": "ordinary C for verified native layouts",
+    "sha256": "8b4af6f6047e98c167b867b87aefe60b79822d6cd23183d750d2478433b9d187"
+  },
+  "src/native/device_core.h": {
+    "origin": "ordinary C for verified native layouts",
+    "sha256": "c7c8e0bc2b9b819cd1d513914d9005f396e84334419133cfc3b75c6f41bd0aa1"
+  },
+  "src/native/device_dwc2.c": {
+    "origin": "ordinary C for verified native layouts",
+    "sha256": "086358269891ba1568454c746597d904365f30374e5d0bbbb1633218fe81a6af"
+  },
+  "src/native/dwc2_params.c": {
+    "origin": "ordinary C for verified native layouts",
+    "sha256": "43e989eae0ab4ef26880ef87a96366697546abeb8db208de12f180638df1f7ef"
+  },
+  "src/native/host_core.c": {
+    "origin": "ordinary C for verified native layouts",
+    "sha256": "68f713e1f81ef4ed0030e2f1efa4eb20fb9a5600885308197f77d31987e66065"
+  },
+  "src/native/host_core.h": {
+    "origin": "ordinary C for verified native layouts",
+    "sha256": "2bbc8c52eda8e2d12a3c5802b25c7954f76b8d1efa42991e1bd4fc1e221ba216"
+  },
+  "src/native/host_hid.c": {
+    "origin": "ordinary C for verified native layouts",
+    "sha256": "ac6ff438929d42984574fb9b382d4490278fa3cf58ec475ef8453f5193c55215"
+  }
+}

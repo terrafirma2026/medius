@@ -1,0 +1,34 @@
+{
+  "host": {
+    "selections": {
+      "0x42032370": "startup/main.c:app_main",
+      "0x4202e2e8": "streaming/host_records.c:host_first_active_flag",
+      "0x42036358": "streaming/host_records.c:host_write_status_pair",
+      "0x42027f0c": "usb/dwc2.c:usbh_roothub_control"
+    },
+    "sha256": {
+      "app.bin": "b67bb1e201359cb30656ad8356a4e67813b177126ba450ea493ecd05b83e13f3",
+      "bootloader.bin": "c69a72f02b49023a795f35ed83cf37b7c345d16982ecead8ec3fd750e2aa9117",
+      "factory.bin": "7e83a17a55322d74bdfef78fd140c7155a24eedec2a6054915e36722894dcfaa"
+    }
+  },
+  "device": {
+    "selections": {
+      "0x42028a44": "controller/fields.c:controller_has_pending",
+      "0x42028a98": "controller/fields.c:controller_has_selection",
+      "0x4202a3f8": "gamepad/hid_reports.c:sub_4202a3f8",
+      "0x420449c0": "hid/clone_configuration.c:device_apply_configuration",
+      "0x42047f70": "hid/clone_report_fragment.c:clone_accept_report_fragment",
+      "0x420483f0": "hid/clone_start.c:device_start_clone",
+      "0x4203d064": "hid/report_fields.c:hid_pack_interface_event",
+      "0x420145a4": "protocol/commands.c:control_command_dispatch_slow",
+      "0x42014510": "protocol/queries.c:query_version_send",
+      "0x42038b18": "startup/main.c:app_main"
+    },
+    "sha256": {
+      "app.bin": "ab8688cc2f0e2d5faeb5206425c001298dc2787b8987f3e8dc7ceba29f6b9fbf",
+      "bootloader.bin": "d38d39b00926e6292e89a47e6e2dfac9a6e53c868ae82ffd193f7119f6f48844",
+      "factory.bin": "92a54d29ef628ae40683f82041b8794782548a3a74549995228c5dc9aa1b661a"
+    }
+  }
+}

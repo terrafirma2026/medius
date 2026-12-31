@@ -1,0 +1,2919 @@
+[
+  {
+    "entry": "0x4037708c",
+    "name": "app_4037708c_host_generation_is_applied",
+    "section": ".text.app_4037708c_host_generation_is_applied",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x403746b4",
+        "value": "0x3fcb49a8",
+        "reference": {
+          "constant": "0x3fcb49a8"
+        }
+      }
+    ],
+    "length": 24,
+    "sha256": "8988baab52b515042c8562ded07a0dc3d655532188c0bc7a69b6e845db3dcf14",
+    "symbol": "host_generation_is_applied",
+    "object": "host.o",
+    "body_bytes": 24,
+    "body_sha256": "8988baab52b515042c8562ded07a0dc3d655532188c0bc7a69b6e845db3dcf14",
+    "identification": "host_usb",
+    "source": "../../host/src/legacy/usb/host_generation_is_applied.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-mserialize-volatile",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "host_generation_is_applied",
+    "recovered": "legacy/usb/host_generation_is_applied.c",
+    "serialized": true
+  },
+  {
+    "entry": "0x4037a0ac",
+    "name": "app_4037a0ac_host_mark_activity",
+    "section": ".text.app_4037a0ac_host_mark_activity",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "call8",
+        "address": "0x40377010",
+        "reference": {
+          "symbol": "esp_timer_get_time",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 9,
+        "op": "l32r",
+        "address": "0x40374764",
+        "value": "0x3fcc2ac0",
+        "reference": {
+          "constant": "0x3fcc2ac0"
+        }
+      }
+    ],
+    "length": 26,
+    "sha256": "a537bb58e95805f630b7e720efdde92a8c32bb882a6bc1ada157d724e0b909e5",
+    "symbol": "host_mark_activity",
+    "object": "host.o",
+    "body_bytes": 26,
+    "body_sha256": "a537bb58e95805f630b7e720efdde92a8c32bb882a6bc1ada157d724e0b909e5",
+    "identification": "host_usb",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "host_mark_activity",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4037f334",
+    "name": "app_4037f334_motion_core_render_step",
+    "section": ".text.app_4037f334_motion_core_render_step",
+    "bindings": [
+      {
+        "offset": 18,
+        "op": "call8",
+        "address": "0x4037d898",
+        "reference": {
+          "symbol": "motion_core_render_impl",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 25,
+    "sha256": "247433f7d0d4296062fde5eb7a381b2ddc490a39762a592b3635d961cce4147d",
+    "symbol": "motion_core_render_step",
+    "object": "host.o",
+    "body_bytes": 25,
+    "body_sha256": "247433f7d0d4296062fde5eb7a381b2ddc490a39762a592b3635d961cce4147d",
+    "identification": "c_reuse",
+    "source": "../../host/src/legacy/app/motion_core_render_step.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "motion_core_render_step",
+    "recovered": "legacy/app/motion_core_render_step.c"
+  },
+  {
+    "entry": "0x40380dd4",
+    "name": "app_40380dd4_crc16_update",
+    "section": ".text.app_40380dd4_crc16_update",
+    "bindings": [
+      {
+        "offset": 9,
+        "op": "l32r",
+        "address": "0x40374b3c",
+        "value": "0x3fcb24a8",
+        "reference": {
+          "data_length": 512,
+          "data_sha256": "ea5f177f22d32b7e80c132b498ee4b92882484f891f43f1897075f28bb3da4d9"
+        }
+      }
+    ],
+    "length": 46,
+    "sha256": "8eedda5e1d5e8b004ddeb03ba212a00f92e527decec70674c244cf04112caa13",
+    "symbol": "crc16_update",
+    "object": "host.o",
+    "body_bytes": 46,
+    "body_sha256": "8eedda5e1d5e8b004ddeb03ba212a00f92e527decec70674c244cf04112caa13",
+    "identification": "command_map",
+    "source": "../../host/src/protocol/framing.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mtarget-align",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "crc16_update",
+    "recovered": "protocol/framing.c"
+  },
+  {
+    "entry": "0x40383a80",
+    "name": "app_40383a80_usbh_critical_enter",
+    "section": ".text.app_40383a80_usbh_critical_enter",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "call8",
+        "address": "0x4038a25c",
+        "reference": {
+          "symbol": "xPortInIsrContext",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x40374c38",
+        "value": "0x3fca60a0",
+        "reference": {
+          "constant": "0x3fca60a0"
+        }
+      },
+      {
+        "offset": 12,
+        "op": "call8",
+        "address": "0x4038a298",
+        "reference": {
+          "symbol": "xPortEnterCriticalTimeout",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 20,
+    "sha256": "8f101ac6707bbbe7d044423f36910c4226a8f94737ac35af5a3643f42f438dce",
+    "symbol": "usbh_critical_enter",
+    "object": "host.o",
+    "body_bytes": 20,
+    "body_sha256": "8f101ac6707bbbe7d044423f36910c4226a8f94737ac35af5a3643f42f438dce",
+    "identification": "host_usb",
+    "source": "../../host/src/legacy/usb/usbh_critical_enter.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "usbh_critical_enter",
+    "recovered": "legacy/usb/usbh_critical_enter.c"
+  },
+  {
+    "entry": "0x40383c54",
+    "name": "app_40383c54_link_send_now",
+    "section": ".text.app_40383c54_link_send_now",
+    "bindings": [
+      {
+        "offset": 18,
+        "op": "call8",
+        "address": "0x40383aa4",
+        "reference": {
+          "symbol": "link_frame_enqueue",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 26,
+    "sha256": "f4bead7942ed16b569204a8258f312265b784fcd98eefd80b4a4ac3a34b84d4f",
+    "symbol": "link_send_now",
+    "object": "host.o",
+    "body_bytes": 26,
+    "body_sha256": "f4bead7942ed16b569204a8258f312265b784fcd98eefd80b4a4ac3a34b84d4f",
+    "identification": "command_map",
+    "source": "../../host/src/protocol/link_dispatch.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "link_send_now",
+    "recovered": "protocol/link_dispatch.c"
+  },
+  {
+    "entry": "0x4038f488",
+    "name": "app_4038f488_statistics_read_base_totals",
+    "section": ".text.app_4038f488_statistics_read_base_totals",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x40374720",
+        "value": "0x3fcc07ec",
+        "reference": {
+          "symbol": "statistics_first",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 8,
+        "op": "l32r",
+        "address": "0x40374724",
+        "value": "0x3fcc07e8",
+        "reference": {
+          "symbol": "statistics_second",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 19,
+    "sha256": "96e05373ef4c244939cb5d70ffe693cc2daba80a76f7641d789ae990fb6b9ce0",
+    "symbol": "sub_4038f488",
+    "object": "host.o",
+    "body_bytes": 19,
+    "body_sha256": "96e05373ef4c244939cb5d70ffe693cc2daba80a76f7641d789ae990fb6b9ce0",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2"
+    ],
+    "c_symbol": "statistics_read_base_totals",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x403918c4",
+    "name": "app_403918c4_host_frame_phase_threshold_ns",
+    "section": ".text.app_403918c4_host_frame_phase_threshold_ns",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x40375270",
+        "value": "0x3fcc353d",
+        "reference": {
+          "constant": "0x3fcc353d"
+        }
+      },
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x40375274",
+        "value": "0x61a80",
+        "reference": {
+          "constant": "0x61a80"
+        }
+      },
+      {
+        "offset": 22,
+        "op": "l32r",
+        "address": "0x403750c8",
+        "value": "0x7a120",
+        "reference": {
+          "constant": "0x7a120"
+        }
+      }
+    ],
+    "length": 27,
+    "sha256": "2a7af7cfd94d79049fb36dab97c900a10947d370925be6a33a3905584de87cfa",
+    "symbol": "host_frame_phase_threshold_ns",
+    "object": "host.o",
+    "body_bytes": 27,
+    "body_sha256": "2a7af7cfd94d79049fb36dab97c900a10947d370925be6a33a3905584de87cfa",
+    "identification": "c_reuse",
+    "source": "../../host/src/legacy/usb/host_frame_phase_threshold_ns.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-mserialize-volatile",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "host_frame_phase_threshold_ns",
+    "recovered": "legacy/usb/host_frame_phase_threshold_ns.c",
+    "serialized": true
+  },
+  {
+    "entry": "0x4039194c",
+    "name": "app_4039194c_host_phase_gate_open",
+    "section": ".text.app_4039194c_host_phase_gate_open",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x40375290",
+        "value": "0x3fca6118",
+        "reference": {
+          "constant": "0x3fca6118"
+        }
+      },
+      {
+        "offset": 18,
+        "op": "call8",
+        "address": "0x403918e0",
+        "reference": {
+          "symbol": "host_recent_phase_within_tolerance",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 31,
+    "sha256": "21226f60b53a99e702e8b5f62907b2f755371595266dfcd5b684b308bc156a77",
+    "symbol": "host_phase_gate_open",
+    "object": "host.o",
+    "body_bytes": 31,
+    "body_sha256": "21226f60b53a99e702e8b5f62907b2f755371595266dfcd5b684b308bc156a77",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/streams.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-mserialize-volatile",
+      "-O2",
+      "-mtarget-align"
+    ],
+    "c_symbol": "host_phase_gate_open",
+    "recovered": "usb/streams.c",
+    "serialized": true
+  },
+  {
+    "entry": "0x40392548",
+    "name": "app_40392548_motion_input_program_ready",
+    "section": ".text.app_40392548_motion_input_program_ready",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x40375318",
+        "value": "0x3fcc42ce",
+        "reference": {
+          "constant": "0x3fcc42ce"
+        }
+      },
+      {
+        "offset": 17,
+        "op": "l32r",
+        "address": "0x4037531c",
+        "value": "0x3fcc42cd",
+        "reference": {
+          "constant": "0x3fcc42cd"
+        }
+      },
+      {
+        "offset": 32,
+        "op": "l32r",
+        "address": "0x40374898",
+        "value": "0x3fcc5648",
+        "reference": {
+          "constant": "0x3fcc5648"
+        }
+      }
+    ],
+    "length": 46,
+    "sha256": "4ff70d5c64775473df05cd7d8299480d275fca0418f20b6c589f3c516c57f3b2",
+    "symbol": "motion_input_program_ready",
+    "object": "host.o",
+    "body_bytes": 46,
+    "body_sha256": "4ff70d5c64775473df05cd7d8299480d275fca0418f20b6c589f3c516c57f3b2",
+    "identification": "c_reuse",
+    "source": "../../host/src/matched/core/native/vendor.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "c_symbol": "motion_input_program_ready",
+    "recovered": "matched/core/native/vendor.c"
+  },
+  {
+    "entry": "0x403926a4",
+    "name": "app_403926a4_motion_wake_worker",
+    "section": ".text.app_403926a4_motion_wake_worker",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x4037532c",
+        "value": "0x3fcc42b8",
+        "reference": {
+          "constant": "0x3fcc42b8"
+        }
+      },
+      {
+        "offset": 19,
+        "op": "call8",
+        "address": "0x40387a54",
+        "reference": {
+          "symbol": "xQueueGenericSend",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 24,
+    "sha256": "7fb2b577a5db505191023951812bd5e9fe480f297a14041825ad7e9897b3cd7c",
+    "symbol": "motion_wake_worker",
+    "object": "host.o",
+    "body_bytes": 24,
+    "body_sha256": "7fb2b577a5db505191023951812bd5e9fe480f297a14041825ad7e9897b3cd7c",
+    "identification": "c_reuse",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2"
+    ],
+    "c_symbol": "motion_wake_worker",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4200c42c",
+    "name": "app_4200c42c_vendor_initialize_hid_remainder",
+    "section": ".text.app_4200c42c_vendor_initialize_hid_remainder",
+    "bindings": [
+      {
+        "offset": 19,
+        "op": "call8",
+        "address": "0x4200bfb4",
+        "reference": {
+          "symbol": "vendor_initialize_interface",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 24,
+    "sha256": "d0bc559908fa5938882ac5f4c10d7f69d80debdce66a6fcaafd941b19482a9b6",
+    "symbol": "vendor_initialize_hid_remainder",
+    "object": "host.o",
+    "body_bytes": 24,
+    "body_sha256": "d0bc559908fa5938882ac5f4c10d7f69d80debdce66a6fcaafd941b19482a9b6",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/vendor.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "vendor_initialize_hid_remainder",
+    "recovered": "usb/vendor.c"
+  },
+  {
+    "entry": "0x4200c444",
+    "name": "app_4200c444_vendor_rebuild_hid_remainder",
+    "section": ".text.app_4200c444_vendor_rebuild_hid_remainder",
+    "bindings": [
+      {
+        "offset": 12,
+        "op": "call8",
+        "address": "0x4202fea4",
+        "reference": {
+          "symbol": "vendor_take_relay",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 18,
+        "op": "l32r",
+        "address": "0x42000abc",
+        "value": "0x3c04314c",
+        "reference": {
+          "data_length": 53,
+          "data_sha256": "47186877dcb8f43498e83f3594a5fa06255e4e656e34093b23a75105728950e4"
+        }
+      },
+      {
+        "offset": 26,
+        "op": "call8",
+        "address": "0x42036398",
+        "reference": {
+          "symbol": "vendor_log",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 36,
+        "op": "call8",
+        "address": "0x4200beb4",
+        "reference": {
+          "symbol": "vendor_release_interface_streams",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 57,
+        "op": "call8",
+        "address": "0x4200bfb4",
+        "reference": {
+          "symbol": "vendor_initialize_interface",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 63,
+        "op": "call8",
+        "address": "0x42030d3c",
+        "reference": {
+          "symbol": "vendor_discard_saved_endpoint_state",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 66,
+        "op": "call8",
+        "address": "0x4202fed8",
+        "reference": {
+          "symbol": "vendor_give_relay",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 72,
+    "sha256": "39fabc881e7d506aa32f06f44df790e293826e40fd991247d179896a3608dd21",
+    "symbol": "vendor_rebuild_hid_remainder",
+    "object": "host.o",
+    "body_bytes": 71,
+    "body_sha256": "22c1383338707654d8725245e506bdc70f4ebe29ca948599b4757ebbcdd0550c",
+    "identification": "host_usb",
+    "source": "../../host/src/matched/core/native/vendor.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "c_symbol": "vendor_rebuild_hid_remainder",
+    "recovered": "matched/core/native/vendor.c"
+  },
+  {
+    "entry": "0x4200c654",
+    "name": "app_4200c654_vendor_reset_selection_state",
+    "section": ".text.app_4200c654_vendor_reset_selection_state",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "call8",
+        "address": "0x42031684",
+        "reference": {
+          "symbol": "vendor_reset_saved_state",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x42000ab8",
+        "value": "0x3fcbb8f4",
+        "reference": {
+          "constant": "0x3fcbb8f4"
+        }
+      },
+      {
+        "offset": 14,
+        "op": "l32r",
+        "address": "0x420004dc",
+        "value": "0x400011e8",
+        "reference": {
+          "symbol": "memset",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 22,
+    "sha256": "cffcf7c1d99dda072f91c97098ea2ea17c8363babecf4dfcdd10770e64da3192",
+    "symbol": "vendor_reset_selection_state",
+    "object": "host.o",
+    "body_bytes": 22,
+    "body_sha256": "cffcf7c1d99dda072f91c97098ea2ea17c8363babecf4dfcdd10770e64da3192",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/vendor.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "vendor_reset_selection_state",
+    "recovered": "usb/vendor.c"
+  },
+  {
+    "entry": "0x4200d980",
+    "name": "app_4200d980_out_handle_short",
+    "section": ".text.app_4200d980_out_handle_short",
+    "bindings": [
+      {
+        "offset": 9,
+        "op": "l32r",
+        "address": "0x42000af4",
+        "value": "0x3fcbe1a4",
+        "reference": {
+          "constant": "0x3fcbe1a4"
+        }
+      },
+      {
+        "offset": 33,
+        "op": "call8",
+        "address": "0x4200cc28",
+        "reference": {
+          "symbol": "out_submit_packet",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 38,
+    "sha256": "754dcf954eaae3d06490a3ac96a184b04073b12701a8735c2956592777fc094f",
+    "symbol": "out_handle_short",
+    "object": "host.o",
+    "body_bytes": 38,
+    "body_sha256": "754dcf954eaae3d06490a3ac96a184b04073b12701a8735c2956592777fc094f",
+    "identification": "host_usb",
+    "source": "../../host/src/protocol/host_dispatch.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "out_handle_short",
+    "recovered": "protocol/host_dispatch.c"
+  },
+  {
+    "entry": "0x4200dc74",
+    "name": "app_4200dc74_out_pause_discard",
+    "section": ".text.app_4200dc74_out_pause_discard",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000af4",
+        "value": "0x3fcbe1a4",
+        "reference": {
+          "constant": "0x3fcbe1a4"
+        }
+      },
+      {
+        "offset": 15,
+        "op": "call8",
+        "address": "0x4200d258",
+        "reference": {
+          "symbol": "out_quiesce",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 20,
+    "sha256": "7260adcfe95d6989aef85d21334422bd8aea1b4d7bc106bba70ca5e1f00deda8",
+    "symbol": "out_pause_discard",
+    "object": "host.o",
+    "body_bytes": 20,
+    "body_sha256": "7260adcfe95d6989aef85d21334422bd8aea1b4d7bc106bba70ca5e1f00deda8",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/outbound.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "out_pause_discard",
+    "recovered": "usb/outbound.c"
+  },
+  {
+    "entry": "0x4200dc88",
+    "name": "app_4200dc88_out_pause_keep",
+    "section": ".text.app_4200dc88_out_pause_keep",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000af4",
+        "value": "0x3fcbe1a4",
+        "reference": {
+          "constant": "0x3fcbe1a4"
+        }
+      },
+      {
+        "offset": 15,
+        "op": "call8",
+        "address": "0x4200d258",
+        "reference": {
+          "symbol": "out_quiesce",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 20,
+    "sha256": "85aabe45bab8b05d90e0d5741bedc6663be8c307dd4ad05a98c308df8ef95f87",
+    "symbol": "out_pause_keep",
+    "object": "host.o",
+    "body_bytes": 20,
+    "body_sha256": "85aabe45bab8b05d90e0d5741bedc6663be8c307dd4ad05a98c308df8ef95f87",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/outbound.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "out_pause_keep",
+    "recovered": "usb/outbound.c"
+  },
+  {
+    "entry": "0x42014744",
+    "name": "app_42014744_wake_link_task",
+    "section": ".text.app_42014744_wake_link_task",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000d3c",
+        "value": "0x3fcc3834",
+        "reference": {
+          "constant": "0x3fcc3834"
+        }
+      },
+      {
+        "offset": 18,
+        "op": "l32r",
+        "address": "0x420001b0",
+        "value": "0x4038997c",
+        "reference": {
+          "symbol": "xTaskGenericNotify",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 26,
+    "sha256": "c3356762f581f4b57ac14be9e3650e3a2d40c94aeae171601f5e782b9f0a3079",
+    "symbol": "sub_42014744",
+    "object": "host.o",
+    "body_bytes": 26,
+    "body_sha256": "c3356762f581f4b57ac14be9e3650e3a2d40c94aeae171601f5e782b9f0a3079",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2"
+    ],
+    "c_symbol": "wake_link_task",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x42019cc0",
+    "name": "app_42019cc0_motion_processing_set_limits",
+    "section": ".text.app_42019cc0_motion_processing_set_limits",
+    "bindings": [
+      {
+        "offset": 14,
+        "op": "call8",
+        "address": "0x42026398",
+        "reference": {
+          "symbol": "motion_core_set_limits",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 26,
+    "sha256": "3ea3d03e9c1e3c720b226bd8dc177c96b9291ebd491a28f8c48b25a5b84d664e",
+    "symbol": "motion_processing_set_limits",
+    "object": "host.o",
+    "body_bytes": 26,
+    "body_sha256": "3ea3d03e9c1e3c720b226bd8dc177c96b9291ebd491a28f8c48b25a5b84d664e",
+    "identification": "c_reuse",
+    "source": "../../host/src/legacy/app/motion_processing_set_limits.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "motion_processing_set_limits",
+    "recovered": "legacy/app/motion_processing_set_limits.c"
+  },
+  {
+    "entry": "0x4201b698",
+    "name": "app_4201b698_host_reboot_to_download",
+    "section": ".text.app_4201b698_host_reboot_to_download",
+    "bindings": [
+      {
+        "offset": 5,
+        "op": "l32r",
+        "address": "0x42000b1c",
+        "value": "0x40388840",
+        "reference": {
+          "symbol": "vTaskDelay",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 11,
+        "op": "l32r",
+        "address": "0x42001014",
+        "value": "0x6000812c",
+        "reference": {
+          "constant": "0x6000812c"
+        }
+      },
+      {
+        "offset": 21,
+        "op": "call8",
+        "address": "0x42003568",
+        "reference": {
+          "symbol": "esp_restart",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 24,
+    "sha256": "08269c0e768540d46ed6806a2cd151955f2d51e77efb4c476f73fec7ed741ec6",
+    "symbol": "host_reboot_to_download",
+    "object": "host.o",
+    "body_bytes": 24,
+    "body_sha256": "08269c0e768540d46ed6806a2cd151955f2d51e77efb4c476f73fec7ed741ec6",
+    "identification": "c_reuse",
+    "source": "../../host/src/legacy/app/host_reboot_to_download.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-mserialize-volatile",
+      "-O2",
+      "-mtarget-align"
+    ],
+    "c_symbol": "host_reboot_to_download",
+    "recovered": "legacy/app/host_reboot_to_download.c",
+    "serialized": true
+  },
+  {
+    "entry": "0x4201b6b0",
+    "name": "app_4201b6b0_host_reboot_to_run",
+    "section": ".text.app_4201b6b0_host_reboot_to_run",
+    "bindings": [
+      {
+        "offset": 5,
+        "op": "l32r",
+        "address": "0x42000b1c",
+        "value": "0x40388840",
+        "reference": {
+          "symbol": "vTaskDelay",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 11,
+        "op": "call8",
+        "address": "0x42003568",
+        "reference": {
+          "symbol": "esp_restart",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 14,
+    "sha256": "4b5ae4a8821fa696e8e87b16592ebe63544eaf179ca8db2a4abce7324bef98d0",
+    "symbol": "host_reboot_to_run",
+    "object": "host.o",
+    "body_bytes": 14,
+    "body_sha256": "4b5ae4a8821fa696e8e87b16592ebe63544eaf179ca8db2a4abce7324bef98d0",
+    "identification": "c_reuse",
+    "source": "../../host/src/legacy/app/host_reboot_to_run.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "host_reboot_to_run",
+    "recovered": "legacy/app/host_reboot_to_run.c"
+  },
+  {
+    "entry": "0x42023dd8",
+    "name": "app_42023dd8_startup_run_constructors",
+    "section": ".text.app_42023dd8_startup_run_constructors",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001708",
+        "value": "0x3c05342c",
+        "reference": {
+          "symbol": "constructors_start",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 16,
+        "op": "l32r",
+        "address": "0x4200170c",
+        "value": "0x3c053444",
+        "reference": {
+          "symbol": "constructors_end",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 24,
+    "sha256": "de959c72e8ff90330a4b37be50b630a6e19c2f18cd2a91733a2be9e5db539217",
+    "symbol": "startup_run_constructors",
+    "object": "host.o",
+    "body_bytes": 24,
+    "body_sha256": "de959c72e8ff90330a4b37be50b630a6e19c2f18cd2a91733a2be9e5db539217",
+    "identification": "app_start",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "c_symbol": "startup_run_constructors",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x42026528",
+    "name": "app_42026528_release_if_active",
+    "section": ".text.app_42026528_release_if_active",
+    "bindings": [],
+    "length": 31,
+    "sha256": "7d1f14247e21c25215c5f679d302d2fce6423fbff2c794d817bcf6e3b412f2ad",
+    "symbol": "sub_42026528",
+    "object": "host.o",
+    "body_bytes": 31,
+    "body_sha256": "7d1f14247e21c25215c5f679d302d2fce6423fbff2c794d817bcf6e3b412f2ad",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/cleanup.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "release_if_active",
+    "recovered": "matched/core/native/cleanup.c"
+  },
+  {
+    "entry": "0x42026558",
+    "name": "app_42026558_default_status",
+    "section": ".text.app_42026558_default_status",
+    "bindings": [],
+    "length": 7,
+    "sha256": "92c9598ac7519d458b9e367d0d7b28064c9bff38bae50b088825d1dda27f16a4",
+    "symbol": "sub_42026558",
+    "object": "host.o",
+    "body_bytes": 7,
+    "body_sha256": "92c9598ac7519d458b9e367d0d7b28064c9bff38bae50b088825d1dda27f16a4",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/cleanup.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "default_status",
+    "recovered": "matched/core/native/cleanup.c"
+  },
+  {
+    "entry": "0x42027e88",
+    "name": "app_42027e88_host_port_register",
+    "section": ".text.app_42027e88_host_port_register",
+    "bindings": [
+      {
+        "offset": 12,
+        "op": "l32r",
+        "address": "0x42000a48",
+        "value": "0x3fcb41f0",
+        "reference": {
+          "symbol": "host_controllers",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 31,
+    "sha256": "a09e44eb66014ab5368b24a40822b9b7ae6003b7307684233fbbace9ca66ed80",
+    "symbol": "dwc2_host_port_raw",
+    "object": "host.o",
+    "body_bytes": 31,
+    "body_sha256": "a09e44eb66014ab5368b24a40822b9b7ae6003b7307684233fbbace9ca66ed80",
+    "identification": "host_usb",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "host_port_register",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x420282c4",
+    "name": "app_420282c4_usbh_kill_urb",
+    "section": ".text.app_420282c4_usbh_kill_urb",
+    "bindings": [
+      {
+        "offset": 9,
+        "op": "call8",
+        "address": "0x42026978",
+        "reference": {
+          "symbol": "usbh_cancel_urb",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 17,
+    "sha256": "e10a0ddd8c6bbb0237a8a84d38da2ec1c04ea4fc516e95c69a9d4302a38fe7cf",
+    "symbol": "usbh_kill_urb",
+    "object": "host.o",
+    "body_bytes": 17,
+    "body_sha256": "e10a0ddd8c6bbb0237a8a84d38da2ec1c04ea4fc516e95c69a9d4302a38fe7cf",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/usb_osal.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-freorder-blocks",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "usbh_kill_urb",
+    "recovered": "usb/usb_osal.c"
+  },
+  {
+    "entry": "0x420282d8",
+    "name": "app_420282d8_usbh_kill_urb_with_actual",
+    "section": ".text.app_420282d8_usbh_kill_urb_with_actual",
+    "bindings": [
+      {
+        "offset": 14,
+        "op": "call8",
+        "address": "0x42026978",
+        "reference": {
+          "symbol": "usbh_cancel_urb",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 21,
+    "sha256": "38284b14ac92b48589bf4d03e76b382c31ccc68e2e1e6e0ca29067630bfeddcf",
+    "symbol": "usbh_kill_urb_with_actual",
+    "object": "host.o",
+    "body_bytes": 21,
+    "body_sha256": "38284b14ac92b48589bf4d03e76b382c31ccc68e2e1e6e0ca29067630bfeddcf",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/vendor_streams.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "usbh_kill_urb_with_actual",
+    "recovered": "usb/vendor_streams.c"
+  },
+  {
+    "entry": "0x420284ac",
+    "name": "app_420284ac_usb_osal_mutex_create",
+    "section": ".text.app_420284ac_usb_osal_mutex_create",
+    "bindings": [
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x42000144",
+        "value": "0x40387b74",
+        "reference": {
+          "symbol": "xQueueCreateMutex",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 16,
+    "sha256": "892789890e72c3f92d25bc82c0f002aa5199c622c20639a0965e3bb6c38e91b0",
+    "symbol": "usb_osal_mutex_create",
+    "object": "host.o",
+    "body_bytes": 16,
+    "body_sha256": "892789890e72c3f92d25bc82c0f002aa5199c622c20639a0965e3bb6c38e91b0",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/usb_osal.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mno-serialize-volatile",
+      "-mtarget-align"
+    ],
+    "c_symbol": "usb_osal_mutex_create",
+    "recovered": "usb/usb_osal.c"
+  },
+  {
+    "entry": "0x420284cc",
+    "name": "app_420284cc_usb_osal_mutex_take",
+    "section": ".text.app_420284cc_usb_osal_mutex_take",
+    "bindings": [
+      {
+        "offset": 7,
+        "op": "l32r",
+        "address": "0x4200015c",
+        "value": "0x40387e9c",
+        "reference": {
+          "symbol": "xQueueSemaphoreTake",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 24,
+    "sha256": "89384307a0728a8e75de4c385cfe8ecc947d1fa468dd8bd5bbb43dbb98acd1a4",
+    "symbol": "usb_osal_mutex_take",
+    "object": "host.o",
+    "body_bytes": 24,
+    "body_sha256": "89384307a0728a8e75de4c385cfe8ecc947d1fa468dd8bd5bbb43dbb98acd1a4",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/usb_osal.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "usb_osal_mutex_take",
+    "recovered": "usb/usb_osal.c"
+  },
+  {
+    "entry": "0x420284e4",
+    "name": "app_420284e4_usb_osal_mutex_give",
+    "section": ".text.app_420284e4_usb_osal_mutex_give",
+    "bindings": [
+      {
+        "offset": 11,
+        "op": "l32r",
+        "address": "0x42000160",
+        "value": "0x40387a54",
+        "reference": {
+          "symbol": "xQueueGenericSend",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 28,
+    "sha256": "e1e8b926f614034cd3329724bb1ef18e3b0a602dfc83ffa7633492e4740912b0",
+    "symbol": "usb_osal_mutex_give",
+    "object": "host.o",
+    "body_bytes": 28,
+    "body_sha256": "e1e8b926f614034cd3329724bb1ef18e3b0a602dfc83ffa7633492e4740912b0",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/usb_osal.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "usb_osal_mutex_give",
+    "recovered": "usb/usb_osal.c"
+  },
+  {
+    "entry": "0x42028500",
+    "name": "app_42028500_usb_osal_mq_create",
+    "section": ".text.app_42028500_usb_osal_mq_create",
+    "bindings": [
+      {
+        "offset": 10,
+        "op": "l32r",
+        "address": "0x42000154",
+        "value": "0x40387998",
+        "reference": {
+          "symbol": "xQueueGenericCreate",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 20,
+    "sha256": "3a3bd24b1e7e09d10867d293e72f218df122aea10cb01026633b87f986c2947a",
+    "symbol": "usb_osal_mq_create",
+    "object": "host.o",
+    "body_bytes": 20,
+    "body_sha256": "3a3bd24b1e7e09d10867d293e72f218df122aea10cb01026633b87f986c2947a",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/usb_osal.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-Os",
+      "-mno-serialize-volatile",
+      "-mtarget-align"
+    ],
+    "c_symbol": "usb_osal_mq_create",
+    "recovered": "usb/usb_osal.c"
+  },
+  {
+    "entry": "0x420293a4",
+    "name": "app_420293a4_host_create_iso_link_queue",
+    "section": ".text.app_420293a4_host_create_iso_link_queue",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001920",
+        "value": "0x3fcd5940",
+        "reference": {
+          "symbol": "link_queue",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 15,
+        "op": "l32r",
+        "address": "0x42000154",
+        "value": "0x40387998",
+        "reference": {
+          "symbol": "xQueueGenericCreate",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 32,
+    "sha256": "9c9c69f6972f7febd3318321515120bcd64dcc10023b23402364e8a439bf9ccc",
+    "symbol": "host_create_iso_link_queue",
+    "object": "host.o",
+    "body_bytes": 32,
+    "body_sha256": "9c9c69f6972f7febd3318321515120bcd64dcc10023b23402364e8a439bf9ccc",
+    "identification": "host_usb",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2"
+    ],
+    "c_symbol": "host_create_iso_link_queue",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x42029408",
+    "name": "app_42029408_link_set_baud_probe_inhibit",
+    "section": ".text.app_42029408_link_set_baud_probe_inhibit",
+    "bindings": [
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x4200187c",
+        "value": "0x3fcd5bb0",
+        "reference": {
+          "constant": "0x3fcd5bb0"
+        }
+      },
+      {
+        "offset": 22,
+        "op": "l32r",
+        "address": "0x4200081c",
+        "value": "0x40377010",
+        "reference": {
+          "symbol": "esp_timer_get_time",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 28,
+        "op": "l32r",
+        "address": "0x42001880",
+        "value": "0x3fcd5bb4",
+        "reference": {
+          "constant": "0x3fcd5bb4"
+        }
+      },
+      {
+        "offset": 31,
+        "op": "l32r",
+        "address": "0x4200187c",
+        "value": "0x3fcd5bb0",
+        "reference": {
+          "constant": "0x3fcd5bb0"
+        }
+      },
+      {
+        "offset": 39,
+        "op": "l32r",
+        "address": "0x4200192c",
+        "value": "0x3fcd5bb1",
+        "reference": {
+          "constant": "0x3fcd5bb1"
+        }
+      }
+    ],
+    "length": 56,
+    "sha256": "fe52732816b14ca2f35bad7f7c55c7af5a60bbd1edcdb1ad27906de5dd0cdc99",
+    "symbol": "link_set_baud_probe_inhibit",
+    "object": "host.o",
+    "body_bytes": 56,
+    "body_sha256": "fe52732816b14ca2f35bad7f7c55c7af5a60bbd1edcdb1ad27906de5dd0cdc99",
+    "identification": "command_map",
+    "source": "../../host/src/protocol/link_rx.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-mserialize-volatile",
+      "-O2"
+    ],
+    "c_symbol": "link_set_baud_probe_inhibit",
+    "recovered": "protocol/link_rx.c",
+    "serialized": true
+  },
+  {
+    "entry": "0x4202d180",
+    "name": "app_4202d180_notify_worker",
+    "section": ".text.app_4202d180_notify_worker",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001c9c",
+        "value": "0x3fcc0aa4",
+        "reference": {
+          "constant": "0x3fcc0aa4"
+        }
+      },
+      {
+        "offset": 18,
+        "op": "l32r",
+        "address": "0x420001b0",
+        "value": "0x4038997c",
+        "reference": {
+          "symbol": "xTaskGenericNotify",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 26,
+    "sha256": "b81ee4c2ed5851a766909fccc5221f272cfc710a2af15f2dee803128439ec561",
+    "symbol": "sub_4202d180",
+    "object": "host.o",
+    "body_bytes": 26,
+    "body_sha256": "b81ee4c2ed5851a766909fccc5221f272cfc710a2af15f2dee803128439ec561",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2",
+      "-mtarget-align"
+    ],
+    "c_symbol": "notify_worker",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4202e2c0",
+    "name": "app_4202e2c0_read_peer_time",
+    "section": ".text.app_4202e2c0_read_peer_time",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001d14",
+        "value": "0x3fcc2ac8",
+        "reference": {
+          "constant": "0x3fcc2ac8"
+        }
+      }
+    ],
+    "length": 18,
+    "sha256": "b5ba3de5d3374ac1a958969c6428831e8057e31d73e330ba475498944763841d",
+    "symbol": "sub_4202e2c0",
+    "object": "host.o",
+    "body_bytes": 18,
+    "body_sha256": "b5ba3de5d3374ac1a958969c6428831e8057e31d73e330ba475498944763841d",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "read_peer_time",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4202e2d4",
+    "name": "app_4202e2d4_read_activity_time",
+    "section": ".text.app_4202e2d4_read_activity_time",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001d08",
+        "value": "0x3fcc2ac0",
+        "reference": {
+          "constant": "0x3fcc2ac0"
+        }
+      }
+    ],
+    "length": 18,
+    "sha256": "e15c218fc9c220c33d152ee1efcdb011c08af209ef77d0fc8bebd30096093248",
+    "symbol": "sub_4202e2d4",
+    "object": "host.o",
+    "body_bytes": 18,
+    "body_sha256": "e15c218fc9c220c33d152ee1efcdb011c08af209ef77d0fc8bebd30096093248",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "read_activity_time",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4202e314",
+    "name": "app_4202e314_notify_active_worker",
+    "section": ".text.app_4202e314_notify_active_worker",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001c9c",
+        "value": "0x3fcc0aa4",
+        "reference": {
+          "constant": "0x3fcc0aa4"
+        }
+      },
+      {
+        "offset": 19,
+        "op": "l32r",
+        "address": "0x420001b0",
+        "value": "0x4038997c",
+        "reference": {
+          "symbol": "xTaskGenericNotify",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 27,
+    "sha256": "9b5dc9c9f2382f3537f9a50f0d799cae532ddacddb877f95cd96b7b1bfabfa28",
+    "symbol": "sub_4202e314",
+    "object": "host.o",
+    "body_bytes": 27,
+    "body_sha256": "9b5dc9c9f2382f3537f9a50f0d799cae532ddacddb877f95cd96b7b1bfabfa28",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2"
+    ],
+    "c_symbol": "notify_active_worker",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4202e330",
+    "name": "app_4202e330_out_notify_mode_task",
+    "section": ".text.app_4202e330_out_notify_mode_task",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001cc0",
+        "value": "0x3fcc0a89",
+        "reference": {
+          "constant": "0x3fcc0a89"
+        }
+      },
+      {
+        "offset": 17,
+        "op": "l32r",
+        "address": "0x42001c9c",
+        "value": "0x3fcc0aa4",
+        "reference": {
+          "constant": "0x3fcc0aa4"
+        }
+      },
+      {
+        "offset": 34,
+        "op": "l32r",
+        "address": "0x420001b0",
+        "value": "0x4038997c",
+        "reference": {
+          "symbol": "xTaskGenericNotify",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 42,
+    "sha256": "33bea8b3e9cb7f41f3505ed4cbfdd65825a9053d89a5430ae948a92f1201fbe4",
+    "symbol": "out_notify_mode_task",
+    "object": "host.o",
+    "body_bytes": 42,
+    "body_sha256": "33bea8b3e9cb7f41f3505ed4cbfdd65825a9053d89a5430ae948a92f1201fbe4",
+    "identification": "host_usb",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2",
+      "-mtarget-align"
+    ],
+    "c_symbol": "out_notify_mode_task",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x4202e35c",
+    "name": "app_4202e35c_out_notify_mode_isr",
+    "section": ".text.app_4202e35c_out_notify_mode_isr",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001cc0",
+        "value": "0x3fcc0a89",
+        "reference": {
+          "constant": "0x3fcc0a89"
+        }
+      },
+      {
+        "offset": 17,
+        "op": "l32r",
+        "address": "0x42001c9c",
+        "value": "0x3fcc0aa4",
+        "reference": {
+          "constant": "0x3fcc0aa4"
+        }
+      },
+      {
+        "offset": 35,
+        "op": "l32r",
+        "address": "0x42001d24",
+        "value": "0x40389ad8",
+        "reference": {
+          "symbol": "xTaskGenericNotifyFromISR",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 43,
+    "sha256": "97f4277680ba1abe3f2db72fbaf70a2446b21d773d65e7644145213804aaef92",
+    "symbol": "out_notify_mode_isr",
+    "object": "host.o",
+    "body_bytes": 43,
+    "body_sha256": "97f4277680ba1abe3f2db72fbaf70a2446b21d773d65e7644145213804aaef92",
+    "identification": "host_usb",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2"
+    ],
+    "c_symbol": "out_notify_mode_isr",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x4202f520",
+    "name": "app_4202f520_read_time_3fcbc1d8",
+    "section": ".text.app_4202f520_read_time_3fcbc1d8",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001dc8",
+        "value": "0x3fcbc1d8",
+        "reference": {
+          "constant": "0x3fcbc1d8"
+        }
+      }
+    ],
+    "length": 18,
+    "sha256": "e3d42894922e4f22c82aadc38ed371d347e91832107ba96994ca9c261e08de98",
+    "symbol": "sub_4202f520",
+    "object": "host.o",
+    "body_bytes": 18,
+    "body_sha256": "e3d42894922e4f22c82aadc38ed371d347e91832107ba96994ca9c261e08de98",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "read_time_3fcbc1d8",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4202f534",
+    "name": "app_4202f534_read_time_3fcbc1d0",
+    "section": ".text.app_4202f534_read_time_3fcbc1d0",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001dcc",
+        "value": "0x3fcbc1d0",
+        "reference": {
+          "constant": "0x3fcbc1d0"
+        }
+      }
+    ],
+    "length": 18,
+    "sha256": "00b8653aa08750ba171e3f84b522e0e3cfb41dee7e3747663f8c000d92264566",
+    "symbol": "sub_4202f534",
+    "object": "host.o",
+    "body_bytes": 18,
+    "body_sha256": "00b8653aa08750ba171e3f84b522e0e3cfb41dee7e3747663f8c000d92264566",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "read_time_3fcbc1d0",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4202fea4",
+    "name": "app_4202fea4_vendor_take_relay",
+    "section": ".text.app_4202fea4_vendor_take_relay",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001d80",
+        "value": "0x3fcbcab0",
+        "reference": {
+          "constant": "0x3fcbcab0"
+        }
+      },
+      {
+        "offset": 23,
+        "op": "l32r",
+        "address": "0x420007a4",
+        "value": "0x10624dd3",
+        "reference": {
+          "constant": "0x10624dd3"
+        }
+      },
+      {
+        "offset": 35,
+        "op": "l32r",
+        "address": "0x4200015c",
+        "value": "0x40387e9c",
+        "reference": {
+          "symbol": "xQueueSemaphoreTake",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 51,
+    "sha256": "fc8f3962d1a5391a8d0b95adf375eb5bfa0bb87461841eefc2f3218bc88b11e6",
+    "symbol": "vendor_take_relay",
+    "object": "host.o",
+    "body_bytes": 51,
+    "body_sha256": "fc8f3962d1a5391a8d0b95adf375eb5bfa0bb87461841eefc2f3218bc88b11e6",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/vendor_streams.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mno-serialize-volatile"
+    ],
+    "c_symbol": "vendor_take_relay",
+    "recovered": "usb/vendor_streams.c"
+  },
+  {
+    "entry": "0x420307a4",
+    "name": "app_420307a4_hid_start_stream",
+    "section": ".text.app_420307a4_hid_start_stream",
+    "bindings": [
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x42001da4",
+        "value": "0x4038eebc",
+        "reference": {
+          "symbol": "hid_rearm_with_credit_gate",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 21,
+        "op": "l32r",
+        "address": "0x42001d78",
+        "value": "0x3fcbca8b",
+        "reference": {
+          "constant": "0x3fcbca8b"
+        }
+      }
+    ],
+    "length": 38,
+    "sha256": "b42839551016ba016b9243d38d8de784fb1f5cf4ec5414b1ce5066344fcc6ff7",
+    "symbol": "hid_start_stream",
+    "object": "host.o",
+    "body_bytes": 38,
+    "body_sha256": "b42839551016ba016b9243d38d8de784fb1f5cf4ec5414b1ce5066344fcc6ff7",
+    "identification": "host_usb",
+    "source": "../../host/src/usb/streams.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-mserialize-volatile",
+      "-O2",
+      "-mtarget-align"
+    ],
+    "c_symbol": "hid_start_stream",
+    "recovered": "usb/streams.c",
+    "serialized": true
+  },
+  {
+    "entry": "0x42032494",
+    "name": "app_42032494_increment_frame_counter",
+    "section": ".text.app_42032494_increment_frame_counter",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001edc",
+        "value": "0x3fcc31e4",
+        "reference": {
+          "constant": "0x3fcc31e4"
+        }
+      }
+    ],
+    "length": 29,
+    "sha256": "7a3fd66a5ce044e5296ef5d288612a5883e6f994a6ef79c3396030294e2b8dcb",
+    "symbol": "sub_42032494",
+    "object": "host.o",
+    "body_bytes": 29,
+    "body_sha256": "7a3fd66a5ce044e5296ef5d288612a5883e6f994a6ef79c3396030294e2b8dcb",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "c_symbol": "increment_frame_counter",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x42033674",
+    "name": "app_42033674_query_motion_state",
+    "section": ".text.app_42033674_query_motion_state",
+    "bindings": [
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x42001f60",
+        "value": "0x4038fb60",
+        "reference": {
+          "symbol": "input_mode_enabled",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 17,
+        "op": "l32r",
+        "address": "0x42001f5c",
+        "value": "0x40392548",
+        "reference": {
+          "symbol": "motion_input_program_ready",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 26,
+        "op": "l32r",
+        "address": "0x42001f58",
+        "value": "0x40392070",
+        "reference": {
+          "symbol": "motion_state",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 36,
+    "sha256": "22e864d7a5ac0e503ee47c915e3c7e5f5e3eca520d689756e24f73dab71a32b4",
+    "symbol": "sub_42033674",
+    "object": "host.o",
+    "body_bytes": 36,
+    "body_sha256": "22e864d7a5ac0e503ee47c915e3c7e5f5e3eca520d689756e24f73dab71a32b4",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2",
+      "-mtarget-align"
+    ],
+    "c_symbol": "query_motion_state",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x42033734",
+    "name": "app_42033734_block_interval_updates",
+    "section": ".text.app_42033734_block_interval_updates",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001f6c",
+        "value": "0x3fca6128",
+        "reference": {
+          "symbol": "frame_pause_lock",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 8,
+        "op": "l32r",
+        "address": "0x42000548",
+        "value": "0x4038a298",
+        "reference": {
+          "symbol": "xPortEnterCriticalTimeout",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 14,
+        "op": "l32r",
+        "address": "0x42001f70",
+        "value": "0x3fca6124",
+        "reference": {
+          "symbol": "frame_pause_count",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 17,
+        "op": "l32r",
+        "address": "0x42001f6c",
+        "value": "0x3fca6128",
+        "reference": {
+          "symbol": "frame_pause_lock",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 26,
+        "op": "l32r",
+        "address": "0x42000550",
+        "value": "0x4038a3a8",
+        "reference": {
+          "symbol": "vPortExitCritical",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 34,
+    "sha256": "124dffb94765a3efde336d6ee0767a9e9aca180d6809b43759fa18d8842228ac",
+    "symbol": "host_block_frame_interval_updates",
+    "object": "host.o",
+    "body_bytes": 34,
+    "body_sha256": "124dffb94765a3efde336d6ee0767a9e9aca180d6809b43759fa18d8842228ac",
+    "identification": "c_reuse",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "block_interval_updates",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x42034610",
+    "name": "app_42034610_clear_ready_relay_slots",
+    "section": ".text.app_42034610_clear_ready_relay_slots",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001fec",
+        "value": "0x3fcb9814",
+        "reference": {
+          "symbol": "relay_slots",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 40,
+    "sha256": "dba3171be7089d533d1914217effb9ae4f1be7fbf7575e6d740b07a855f2e24b",
+    "symbol": "sub_42034610",
+    "object": "host.o",
+    "body_bytes": 40,
+    "body_sha256": "dba3171be7089d533d1914217effb9ae4f1be7fbf7575e6d740b07a855f2e24b",
+    "identification": "address",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "c_symbol": "clear_ready_relay_slots",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x4203471c",
+    "name": "app_4203471c_snapshot_send_section_frame",
+    "section": ".text.app_4203471c_snapshot_send_section_frame",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001ffc",
+        "value": "0x3fcbb8e8",
+        "reference": {
+          "constant": "0x3fcbb8e8"
+        }
+      },
+      {
+        "offset": 22,
+        "op": "l32r",
+        "address": "0x42000b14",
+        "value": "0x40383c3c",
+        "reference": {
+          "symbol": "link_send_wait100",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 30,
+    "sha256": "a2ba7b48145483c6af13d89d330f759888ab7a028292a9f76d29f64b9d356acf",
+    "symbol": "snapshot_send_section_frame",
+    "object": "host.o",
+    "body_bytes": 30,
+    "body_sha256": "a2ba7b48145483c6af13d89d330f759888ab7a028292a9f76d29f64b9d356acf",
+    "identification": "c_reuse",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "c_symbol": "snapshot_send_section_frame",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x42036318",
+    "name": "app_42036318_host_get_control_generation",
+    "section": ".text.app_42036318_host_get_control_generation",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x420001a4",
+        "value": "0x403894c4",
+        "reference": {
+          "symbol": "xTaskGetCurrentTaskHandle",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 9,
+        "op": "l32r",
+        "address": "0x42002024",
+        "value": "0x3fcb49a4",
+        "reference": {
+          "constant": "0x3fcb49a4"
+        }
+      },
+      {
+        "offset": 19,
+        "op": "l32r",
+        "address": "0x4200213c",
+        "value": "0x3fca60ac",
+        "reference": {
+          "constant": "0x3fca60ac"
+        }
+      }
+    ],
+    "length": 30,
+    "sha256": "15f70565c5976987c09f8d4528ad1ccfe8d34ab6fc92c6df329d615b86a21f25",
+    "symbol": "host_get_control_generation",
+    "object": "host.o",
+    "body_bytes": 30,
+    "body_sha256": "15f70565c5976987c09f8d4528ad1ccfe8d34ab6fc92c6df329d615b86a21f25",
+    "identification": "host_usb",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-mtarget-align"
+    ],
+    "c_symbol": "host_get_control_generation",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4203cb30",
+    "name": "app_4203cb30_host_recovery_gate",
+    "section": ".text.app_4203cb30_host_recovery_gate",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x4200202c",
+        "value": "0x3fcbb868",
+        "reference": {
+          "constant": "0x3fcbb868"
+        }
+      },
+      {
+        "offset": 17,
+        "op": "l32r",
+        "address": "0x420021e0",
+        "value": "0x3fcbb88c",
+        "reference": {
+          "constant": "0x3fcbb88c"
+        }
+      },
+      {
+        "offset": 31,
+        "op": "l32r",
+        "address": "0x420021d8",
+        "value": "0x3fcbb876",
+        "reference": {
+          "constant": "0x3fcbb876"
+        }
+      },
+      {
+        "offset": 48,
+        "op": "l32r",
+        "address": "0x420021ec",
+        "value": "0x3fcb49a2",
+        "reference": {
+          "constant": "0x3fcb49a2"
+        }
+      }
+    ],
+    "length": 62,
+    "sha256": "db82657c890a7743debe9fed99ea4bc282d661613983d20fa13513329b1a3c85",
+    "symbol": "host_recovery_gate",
+    "object": "host.o",
+    "body_bytes": 62,
+    "body_sha256": "db82657c890a7743debe9fed99ea4bc282d661613983d20fa13513329b1a3c85",
+    "identification": "c_reuse",
+    "source": "../../host/src/legacy/usb/host_recovery_gate.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-mserialize-volatile",
+      "-O2",
+      "-mtarget-align"
+    ],
+    "c_symbol": "host_recovery_gate",
+    "recovered": "legacy/usb/host_recovery_gate.c",
+    "serialized": true
+  },
+  {
+    "entry": "0x4203d0d0",
+    "name": "app_4203d0d0_ordered_interface_request",
+    "section": ".text.app_4203d0d0_ordered_interface_request",
+    "bindings": [
+      {
+        "offset": 9,
+        "op": "l32r",
+        "address": "0x42002018",
+        "value": "0x3fcb49ac",
+        "reference": {
+          "constant": "0x3fcb49ac"
+        }
+      },
+      {
+        "offset": 21,
+        "op": "call8",
+        "address": "0x42030c9c",
+        "reference": {
+          "symbol": "host_mark_interface",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 39,
+        "op": "call8",
+        "address": "0x42034790",
+        "reference": {
+          "symbol": "ordered_request_enqueue",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 44,
+    "sha256": "069f98fc0b629b5de5106012b1de2327f92dfc750697a5a0cf022ddbb8b790d3",
+    "symbol": "ordered_interface_request",
+    "object": "host.o",
+    "body_bytes": 44,
+    "body_sha256": "069f98fc0b629b5de5106012b1de2327f92dfc750697a5a0cf022ddbb8b790d3",
+    "identification": "command_map",
+    "source": "../../host/src/protocol/host_dispatch.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-mserialize-volatile",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "ordered_interface_request",
+    "recovered": "protocol/host_dispatch.c",
+    "serialized": true
+  },
+  {
+    "entry": "0x4203d194",
+    "name": "app_4203d194_ordered_generation_marker",
+    "section": ".text.app_4203d194_ordered_generation_marker",
+    "bindings": [
+      {
+        "offset": 17,
+        "op": "call8",
+        "address": "0x42034790",
+        "reference": {
+          "symbol": "send_42034790",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 22,
+    "sha256": "ebc9a8a89b0242823764168eb2d3bba9e9309335e2d172f60bb4de3cb0b4b124",
+    "symbol": "ordered_generation_marker",
+    "object": "host.o",
+    "body_bytes": 22,
+    "body_sha256": "ebc9a8a89b0242823764168eb2d3bba9e9309335e2d172f60bb4de3cb0b4b124",
+    "identification": "command_map",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2"
+    ],
+    "c_symbol": "ordered_generation_marker",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4203d1ac",
+    "name": "app_4203d1ac_ordered_power_request",
+    "section": ".text.app_4203d1ac_ordered_power_request",
+    "bindings": [
+      {
+        "offset": 27,
+        "op": "l32r",
+        "address": "0x420020c4",
+        "value": "0x3fcb4974",
+        "reference": {
+          "symbol": "ordered_state",
+          "addend": 0
+        }
+      },
+      {
+        "offset": 41,
+        "op": "call8",
+        "address": "0x42034790",
+        "reference": {
+          "symbol": "send_ordered",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 46,
+    "sha256": "1faa140099bf7dc2c0abf268aa76890349b715a62125f9cae51aa4a8c563b31e",
+    "symbol": "ordered_power_request",
+    "object": "host.o",
+    "body_bytes": 46,
+    "body_sha256": "1faa140099bf7dc2c0abf268aa76890349b715a62125f9cae51aa4a8c563b31e",
+    "identification": "command_map",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2"
+    ],
+    "c_symbol": "ordered_power_request",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x4203d1dc",
+    "name": "app_4203d1dc_ordered_remote_wakeup_request",
+    "section": ".text.app_4203d1dc_ordered_remote_wakeup_request",
+    "bindings": [
+      {
+        "offset": 25,
+        "op": "call8",
+        "address": "0x42034790",
+        "reference": {
+          "symbol": "send_42034790",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 30,
+    "sha256": "e05b3d5293205cdf4f779188db5ad2cd6d2271bf9dd456776ec279c00e9107a3",
+    "symbol": "ordered_remote_wakeup_request",
+    "object": "host.o",
+    "body_bytes": 30,
+    "body_sha256": "e05b3d5293205cdf4f779188db5ad2cd6d2271bf9dd456776ec279c00e9107a3",
+    "identification": "command_map",
+    "source": "../../host/src/matched/core/native/link_state.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-O2",
+      "-mtarget-align"
+    ],
+    "c_symbol": "ordered_remote_wakeup_request",
+    "recovered": "matched/core/native/link_state.c"
+  },
+  {
+    "entry": "0x4203d1fc",
+    "name": "app_4203d1fc_ordered_request_4d",
+    "section": ".text.app_4203d1fc_ordered_request_4d",
+    "bindings": [
+      {
+        "offset": 42,
+        "op": "call8",
+        "address": "0x42034790",
+        "reference": {
+          "symbol": "send_ordered",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 47,
+    "sha256": "76b699a8a5898d64ebd7935edc6a42215cbf86675b4c7ceb11119741e6602aad",
+    "symbol": "ordered_request_4d",
+    "object": "host.o",
+    "body_bytes": 47,
+    "body_sha256": "76b699a8a5898d64ebd7935edc6a42215cbf86675b4c7ceb11119741e6602aad",
+    "identification": "command_map",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "ordered_request_4d",
+    "recovered": "matched/core/native/queue.c"
+  },
+  {
+    "entry": "0x4203d2d8",
+    "name": "app_4203d2d8_ordered_request_4e",
+    "section": ".text.app_4203d2d8_ordered_request_4e",
+    "bindings": [
+      {
+        "offset": 35,
+        "op": "call8",
+        "address": "0x42034790",
+        "reference": {
+          "symbol": "send_ordered",
+          "addend": 0
+        }
+      }
+    ],
+    "length": 40,
+    "sha256": "eecb747c09fe04a4df995bb2ada89e3ecafd51bb2496ffd58b1765dd9fa80aec",
+    "symbol": "ordered_request_4e",
+    "object": "host.o",
+    "body_bytes": 40,
+    "body_sha256": "eecb747c09fe04a4df995bb2ada89e3ecafd51bb2496ffd58b1765dd9fa80aec",
+    "identification": "command_map",
+    "source": "../../host/src/matched/core/native/queue.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-ffreestanding",
+      "-fno-strict-aliasing",
+      "-fwrapv",
+      "-Os",
+      "-freorder-blocks"
+    ],
+    "c_symbol": "ordered_request_4e",
+    "recovered": "matched/core/native/queue.c"
+  }
+]

@@ -1,0 +1,41 @@
+# Local analysis, scratch files and toolchains
+/work/
+/harness/
+/analysis/
+/.cache/
+/.ghidra/
+/toolchains.local.json
+/out/
+/build/
+/cmake-build-*/
+/tools/build/
+/tools/custom-build/
+/tools/boot-sdk/build/
+
+# Only the v3.6.2 build tools and project launchers are tracked.
+*.py
+!/tools/*.py
+!/tests/comparison/*.py
+/tests/comparison/*.so
+!/tools/boot-sdk/build.py
+*.py[cod]
+*.ps1
+*.sh
+*.bat
+*.cmd
+!/Build.cmd
+!/Release.cmd
+!/Ordinary.cmd
+*.java
+__pycache__/
+
+# Firmware images, generated objects and analysis databases
+*.bin
+*.elf
+*.zip
+*.gpr
+*.rep/
+*.o
+*.a
+*.map
+*.log

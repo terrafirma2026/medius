@@ -1,0 +1,19 @@
+/* Machine-generated Ghidra pseudocode. Verify types, function boundaries and Xtensa ABI.
+ * 0x4201d460 FUN_4201d460 */
+
+/* Candidate boundary: aligned Xtensa ENTRY a1 prologue; verify function extent manually. */
+
+int FUN_4201d460(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+
+  iVar1 = FUN_420436b4(param_1,(int)*(short *)(param_2 + 0xe),param_3,param_4);
+  if (iVar1 < 0) {
+    *(ushort *)(param_2 + 0xc) = *(ushort *)(param_2 + 0xc) & 0xefff;
+  }
+  else {
+    *(int *)(param_2 + 0x54) = *(int *)(param_2 + 0x54) + iVar1;
+  }
+  return iVar1;
+}

@@ -1,0 +1,65 @@
+/* sub_40381229
+ * Interrupt or exception handler. Preserve the hardware exception frame and use the required interrupt return convention. */
+    movi.n      a0, 4
+    wsr.exccause a0
+    or          a1, a1, a1
+    call0       _xt_panic
+.Lpc_40381234:
+    or          a0, a1, a1
+    addmi       a1, a1, -256
+    addi        a1, a1, 64
+    s32i        a0, a1, 16
+    rsr.ps      a0
+    s32i        a0, a1, 8
+    rsr.epc1    a0
+    s32i.n      a0, a1, 4
+    rsr.excsave1 a0
+    s32i.n      a0, a1, 12
+    l32r        a0, .Lword_40374b54
+    s32i.n      a0, a1, 0
+    mov.n       a0, a1
+    wsr.excsave1 a0
+    call0       _frxt_int_enter
+    l32r        a0, .Lword_40374b68
+    wsr.ps      a0
+    rsync
+.Lpc_40381266:
+    rsr.intenable a2
+    rsr.interrupt a3
+    l32r        a4, .Lword_40374b6c
+    and         a2, a2, a3
+    and         a2, a2, a4
+    beqz        a2, .Lpc_403812c8
+    rsr.excsave1 a0
+    l32i.n      a3, a0, 12
+    s32e        a3, a1, -16
+    l32i.n      a3, a0, 16
+    s32e        a3, a1, -12
+    rsr.epc1    a0
+    l32r        a4, .Lword_40374b4c
+    or          a0, a0, a4
+    addx2       a0, a4, a0
+.Lpc_40381291:
+    addi.n      a4, a2, -1
+    and         a2, a2, a4
+    bnez        a2, .Lpc_40381291
+    addi.n      a4, a4, 1
+    wsr.intclear a4
+    movi.n      a3, 31
+    nsau        a4, a4
+    sub         a3, a3, a4
+    rsr.prid    a12
+    extui       a12, a12, 13, 1
+    addx2       a3, a3, a12
+    l32r        a4, .Lword_40374b70
+    addx8       a3, a3, a4
+    l32i.n      a4, a3, 0
+    or          a2, a6, a6
+    l32i        a6, a3, 4
+    callx4      a4
+    j           .Lpc_40381266
+    .zero 2
+    j           .Lpc_40381266
+.Lpc_403812c8:
+    or          a1, a1, a1
+    call0       _frxt_int_exit

@@ -1,0 +1,19 @@
+This source subset contains unmodified files from Espressif ESP-IDF v6.1,
+revision fff9895c82d744c7237be8847347bdd1b07c6643. File-level notices and
+SPDX identifiers remain in place. The Apache License 2.0 is in idf/LICENSE.
+
+The following additional license texts accompany the relevant files.
+
+* idf/components/freertos/FreeRTOS-Kernel/LICENSE.md (MIT)
+* idf/components/heap/tlsf/LICENSE (BSD-3-Clause, TLSF revision
+  2867f6883a12920b1969ff9624c0ab0e4185c2ce)
+* idf/components/esp_libc/COPYING.NEWLIB
+* idf/components/esp_libc/COPYING.picolibc
+
+The MIT terms in the FreeRTOS license also apply where indicated by the
+other MIT-licensed files, with each file's own copyright notice. Embedded
+third-party notices, including those of Cadence, remain with the sources.
+
+config/ contains generated SDK configuration headers, GCC include response
+files and the toolchain's picolibc specs. The manifests, section binding
+and build scripts are separate from the upstream SDK.

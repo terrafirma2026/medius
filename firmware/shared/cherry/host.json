@@ -1,0 +1,1079 @@
+[
+  {
+    "entry": "0x4200a3e0",
+    "name": "usb_4200a3e0_usbh_hid_set_idle",
+    "section": ".text.usb_4200a3e0_usbh_hid_set_idle",
+    "bindings": [
+      {
+        "offset": 57,
+        "op": "call8",
+        "address": "0x4200af88"
+      }
+    ],
+    "length": 69,
+    "sha256": "be7826da4b0cdaf9d957e651532b41278f4bac3dd99d34ae5abc4799e20bf7ad",
+    "symbol": "usbh_hid_set_idle",
+    "object": "host.o",
+    "body_bytes": 69,
+    "body_sha256": "be7826da4b0cdaf9d957e651532b41278f4bac3dd99d34ae5abc4799e20bf7ad",
+    "identification": "host_usb",
+    "sdk_symbol": "usbh_hid_set_idle",
+    "source": "src/native/host_hid.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2"
+    ]
+  },
+  {
+    "entry": "0x4200af5c",
+    "name": "usb_4200af5c_usbh_deinitialize",
+    "section": ".text.usb_4200af5c_usbh_deinitialize",
+    "bindings": [
+      {
+        "offset": 13,
+        "op": "l32r",
+        "address": "0x42000a48",
+        "value": "0x3fcb41f0"
+      },
+      {
+        "offset": 18,
+        "op": "call8",
+        "address": "0x4200bd30"
+      },
+      {
+        "offset": 21,
+        "op": "l32r",
+        "address": "0x42000a40",
+        "value": "0x3fcb453c"
+      }
+    ],
+    "length": 41,
+    "sha256": "e794740bfc492c1c298dba574fd97f4ae9c3bee319c6b870f871f60dce35e2ba",
+    "symbol": "usbh_deinitialize",
+    "object": "host.o",
+    "body_bytes": 39,
+    "body_sha256": "b5164d14136fb366a82f6529ba126545d48ea2f51eac12e7b27419c74ca738a4",
+    "identification": "host_usb",
+    "sdk_symbol": "usbh_deinitialize",
+    "source": "src/cherryusb/core/usbh_core.c",
+    "flags": [
+      "@config/includes/e8421d5f0470.rsp",
+      "-DCONFIG_USB_DBG_LEVEL=-1",
+      "-DESP_PLATFORM",
+      "-DIDF_VER=\"v6.1\"",
+      "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+      "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+      "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+      "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+      "-D_GNU_SOURCE",
+      "-D_POSIX_READER_WRITER_LOCKS",
+      "-specs=config/picolibc.specs",
+      "-mlongcalls",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fno-builtin-bzero",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-O2",
+      "-fstack-protector-strong",
+      "-fstrict-volatile-bitfields",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-std=gnu23",
+      "-fzero-init-padding-bits=all",
+      "-fno-malloc-dce",
+      "-O2",
+      "-fno-inline-functions",
+      "-fno-inline-small-functions",
+      "-fno-inline-functions-called-once"
+    ]
+  },
+  {
+    "entry": "0x4200af88",
+    "name": "usb_4200af88_usbh_control_transfer",
+    "section": ".text.usb_4200af88_usbh_control_transfer",
+    "bindings": [
+      {
+        "offset": 51,
+        "op": "call8",
+        "address": "0x420284cc"
+      },
+      {
+        "offset": 103,
+        "op": "l32r",
+        "address": "0x42000a54",
+        "value": "0x403837f8"
+      },
+      {
+        "offset": 152,
+        "op": "call8",
+        "address": "0x420284e4"
+      }
+    ],
+    "length": 172,
+    "sha256": "d804b775aab0b9a88757d0219a9225302d2e9ec0c9cf1afc416c3c037dc5270c",
+    "symbol": "usbh_control_transfer",
+    "object": "host.o",
+    "body_bytes": 169,
+    "body_sha256": "2fd9c484f21534903743e9dd645b0b88812669f969f388d124c6c946aff985b4",
+    "identification": "host_usb",
+    "sdk_symbol": "usbh_control_transfer",
+    "source": "src/native/host_core.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mtarget-align",
+      "-fstack-protector-strong"
+    ]
+  },
+  {
+    "entry": "0x4200b16c",
+    "name": "usb_4200b16c_usbh_find_hubport",
+    "section": ".text.usb_4200b16c_usbh_find_hubport",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000a28",
+        "value": "0x40383a80"
+      },
+      {
+        "offset": 23,
+        "op": "l32r",
+        "address": "0x42000a58",
+        "value": "0x3fcb4200"
+      },
+      {
+        "offset": 35,
+        "op": "call8",
+        "address": "0x4200a668"
+      },
+      {
+        "offset": 42,
+        "op": "l32r",
+        "address": "0x42000a2c",
+        "value": "0x40383a94"
+      }
+    ],
+    "length": 50,
+    "sha256": "67cdd1e1ae8a7b101d41f21244441099a7dae0bc4c5711372a8fe3c2eb88b819",
+    "symbol": "usbh_find_hubport",
+    "object": "host.o",
+    "body_bytes": 50,
+    "body_sha256": "67cdd1e1ae8a7b101d41f21244441099a7dae0bc4c5711372a8fe3c2eb88b819",
+    "identification": "host_usb",
+    "sdk_symbol": "usbh_find_hubport",
+    "source": "src/native/host_core.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mtarget-align",
+      "-fstack-protector-strong"
+    ]
+  },
+  {
+    "entry": "0x4200b748",
+    "name": "usb_4200b748_usbh_hub_set_feature",
+    "section": ".text.usb_4200b748_usbh_hub_set_feature",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 65,
+        "op": "call8",
+        "address": "0x42027f0c"
+      },
+      {
+        "offset": 112,
+        "op": "call8",
+        "address": "0x4200af88"
+      },
+      {
+        "offset": 145,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 162,
+        "op": "l32r",
+        "address": "0x420000ac",
+        "value": "0x40387578"
+      }
+    ],
+    "length": 172,
+    "sha256": "cd712e1369c54fa86e26bb9f018592325b10740e536d2c235552c49ff6b90efb",
+    "symbol": "usbh_hub_set_port_feature",
+    "object": "host.o",
+    "body_bytes": 172,
+    "body_sha256": "cd712e1369c54fa86e26bb9f018592325b10740e536d2c235552c49ff6b90efb",
+    "identification": "host_usb",
+    "sdk_symbol": "usbh_hub_set_feature",
+    "source": "src/native/host_core.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mtarget-align",
+      "-fstack-protector-strong"
+    ]
+  },
+  {
+    "entry": "0x4200b7f4",
+    "name": "usb_4200b7f4_usbh_hub_clear_feature",
+    "section": ".text.usb_4200b7f4_usbh_hub_clear_feature",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 53,
+        "op": "call8",
+        "address": "0x42027f0c"
+      },
+      {
+        "offset": 97,
+        "op": "call8",
+        "address": "0x4200af88"
+      },
+      {
+        "offset": 103,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 119,
+        "op": "l32r",
+        "address": "0x420000ac",
+        "value": "0x40387578"
+      }
+    ],
+    "length": 127,
+    "sha256": "adff1e70539dadc01f7f7af0a3d1ca78023e972ab944fb6465677a336dd1686d",
+    "symbol": "usbh_hub_clear_port_feature",
+    "object": "host.o",
+    "body_bytes": 127,
+    "body_sha256": "adff1e70539dadc01f7f7af0a3d1ca78023e972ab944fb6465677a336dd1686d",
+    "identification": "host_usb",
+    "sdk_symbol": "usbh_hub_clear_feature",
+    "source": "src/native/host_core.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mtarget-align",
+      "-fstack-protector-strong"
+    ]
+  },
+  {
+    "entry": "0x4200bc98",
+    "name": "usb_4200bc98_usbh_hub_initialize",
+    "section": ".text.usb_4200bc98_usbh_hub_initialize",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 61,
+        "op": "call8",
+        "address": "0x42028500"
+      },
+      {
+        "offset": 77,
+        "op": "call8",
+        "address": "0x420283d8"
+      },
+      {
+        "offset": 89,
+        "op": "l32r",
+        "address": "0x42000a84",
+        "value": "0x3c042594"
+      },
+      {
+        "offset": 96,
+        "op": "call8",
+        "address": "0x42024100"
+      },
+      {
+        "offset": 99,
+        "op": "l32r",
+        "address": "0x42000a88",
+        "value": "0x4200b874"
+      },
+      {
+        "offset": 102,
+        "op": "l32r",
+        "address": "0x42000a8c",
+        "value": "0x2000"
+      },
+      {
+        "offset": 113,
+        "op": "call8",
+        "address": "0x42028348"
+      },
+      {
+        "offset": 128,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 144,
+        "op": "l32r",
+        "address": "0x420000ac",
+        "value": "0x40387578"
+      }
+    ],
+    "length": 152,
+    "sha256": "a907e1370c5b98d35eae905266b0bc383df742dac1675450c8d99c2ed3944cb2",
+    "symbol": "usbh_hub_initialize",
+    "object": "host.o",
+    "body_bytes": 152,
+    "body_sha256": "a907e1370c5b98d35eae905266b0bc383df742dac1675450c8d99c2ed3944cb2",
+    "identification": "host_usb",
+    "sdk_symbol": "usbh_hub_initialize",
+    "source": "src/native/host_core.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2",
+      "-mtarget-align",
+      "-fstack-protector-strong"
+    ]
+  },
+  {
+    "entry": "0x4200bd30",
+    "name": "usb_4200bd30_usbh_hub_deinitialize",
+    "section": ".text.usb_4200bd30_usbh_hub_deinitialize",
+    "bindings": [
+      {
+        "offset": 16,
+        "op": "call8",
+        "address": "0x42028524"
+      },
+      {
+        "offset": 24,
+        "op": "call8",
+        "address": "0x420283fc"
+      },
+      {
+        "offset": 30,
+        "op": "call8",
+        "address": "0x420283ec"
+      }
+    ],
+    "length": 66,
+    "sha256": "33a8cdbeaf9481da3cbee3af7cb57a3f293031e2888a856ec9f308a090a0a9a8",
+    "symbol": "usbh_hub_shutdown",
+    "object": "host.o",
+    "body_bytes": 66,
+    "body_sha256": "33a8cdbeaf9481da3cbee3af7cb57a3f293031e2888a856ec9f308a090a0a9a8",
+    "identification": "host_usb",
+    "sdk_symbol": "usbh_hub_deinitialize",
+    "source": "src/native/host_core.c",
+    "flags": [
+      "-std=gnu11",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fstrict-volatile-bitfields",
+      "-fno-ipa-icf",
+      "-mlongcalls",
+      "-mno-target-align",
+      "-O2"
+    ]
+  },
+  {
+    "entry": "0x42026870",
+    "name": "usb_42026870_usb_hc_low_level_init",
+    "section": ".text.usb_42026870_usb_hc_low_level_init",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 15,
+        "op": "l32r",
+        "address": "0x42001810",
+        "value": "0x3fcb4194"
+      },
+      {
+        "offset": 42,
+        "op": "call8",
+        "address": "0x42021ddc"
+      },
+      {
+        "offset": 47,
+        "op": "l32r",
+        "address": "0x42001814",
+        "value": "0x3fcb4190"
+      },
+      {
+        "offset": 53,
+        "op": "l32r",
+        "address": "0x42001818",
+        "value": "0x40381e38"
+      },
+      {
+        "offset": 61,
+        "op": "call8",
+        "address": "0x420057c0"
+      },
+      {
+        "offset": 64,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 80,
+        "op": "l32r",
+        "address": "0x420000ac",
+        "value": "0x40387578"
+      }
+    ],
+    "length": 88,
+    "sha256": "4b8684bca2fbc1805c59fdd9eac521defd7b52562b6c72954b35441e52427cb8",
+    "symbol": "usb_hc_low_level_init",
+    "object": "host.o",
+    "body_bytes": 88,
+    "body_sha256": "4b8684bca2fbc1805c59fdd9eac521defd7b52562b6c72954b35441e52427cb8",
+    "identification": "sdk_match",
+    "sdk_symbol": "usb_hc_low_level_init",
+    "source": "src/cherryusb/port/dwc2/usb_glue_esp.c",
+    "flags": [
+      "@config/includes/e8421d5f0470.rsp",
+      "-DCONFIG_USB_DBG_LEVEL=-1",
+      "-DESP_PLATFORM",
+      "-DIDF_VER=\"v6.1\"",
+      "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+      "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+      "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+      "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+      "-D_GNU_SOURCE",
+      "-D_POSIX_READER_WRITER_LOCKS",
+      "-specs=config/picolibc.specs",
+      "-mlongcalls",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fno-builtin-bzero",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-O2",
+      "-fstack-protector-strong",
+      "-fstrict-volatile-bitfields",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-std=gnu23",
+      "-fzero-init-padding-bits=all",
+      "-fno-malloc-dce"
+    ]
+  },
+  {
+    "entry": "0x420268c8",
+    "name": "usb_420268c8_usb_hc_low_level_deinit",
+    "section": ".text.usb_420268c8_usb_hc_low_level_deinit",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42001814",
+        "value": "0x3fcb4190"
+      },
+      {
+        "offset": 12,
+        "op": "call8",
+        "address": "0x420058e4"
+      },
+      {
+        "offset": 15,
+        "op": "l32r",
+        "address": "0x42001814",
+        "value": "0x3fcb4190"
+      },
+      {
+        "offset": 24,
+        "op": "l32r",
+        "address": "0x42001810",
+        "value": "0x3fcb4194"
+      },
+      {
+        "offset": 33,
+        "op": "call8",
+        "address": "0x42021c88"
+      },
+      {
+        "offset": 36,
+        "op": "l32r",
+        "address": "0x42001810",
+        "value": "0x3fcb4194"
+      }
+    ],
+    "length": 46,
+    "sha256": "8c7921174fdd92361b6ab26e419b947b4f304c033dd88bfeece530eb2cb6a811",
+    "symbol": "usb_hc_low_level_deinit",
+    "object": "host.o",
+    "body_bytes": 46,
+    "body_sha256": "8c7921174fdd92361b6ab26e419b947b4f304c033dd88bfeece530eb2cb6a811",
+    "identification": "sdk_match",
+    "sdk_symbol": "usb_hc_low_level_deinit",
+    "source": "src/cherryusb/port/dwc2/usb_glue_esp.c",
+    "flags": [
+      "@config/includes/e8421d5f0470.rsp",
+      "-DCONFIG_USB_DBG_LEVEL=-1",
+      "-DESP_PLATFORM",
+      "-DIDF_VER=\"v6.1\"",
+      "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+      "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+      "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+      "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+      "-D_GNU_SOURCE",
+      "-D_POSIX_READER_WRITER_LOCKS",
+      "-specs=config/picolibc.specs",
+      "-mlongcalls",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fno-builtin-bzero",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-O2",
+      "-fstack-protector-strong",
+      "-fstrict-volatile-bitfields",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-std=gnu23",
+      "-fzero-init-padding-bits=all",
+      "-fno-malloc-dce"
+    ]
+  },
+  {
+    "entry": "0x42028348",
+    "name": "usb_42028348_usb_osal_thread_create",
+    "section": ".text.usb_42028348_usb_osal_thread_create",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 43,
+        "op": "l32r",
+        "address": "0x420001cc",
+        "value": "0x40389eac"
+      },
+      {
+        "offset": 49,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 70,
+        "op": "l32r",
+        "address": "0x420000ac",
+        "value": "0x40387578"
+      }
+    ],
+    "length": 78,
+    "sha256": "b8c61403d2c639a103e18bf4e123cdcfc2d2d9f6a7754311f2b8b8fe9450e91e",
+    "symbol": "usb_osal_thread_create",
+    "object": "host.o",
+    "body_bytes": 78,
+    "body_sha256": "b8c61403d2c639a103e18bf4e123cdcfc2d2d9f6a7754311f2b8b8fe9450e91e",
+    "identification": "host_usb",
+    "sdk_symbol": "usb_osal_thread_create",
+    "source": "src/cherryusb/osal/idf/usb_osal_idf.c",
+    "flags": [
+      "@config/includes/e8421d5f0470.rsp",
+      "-DCONFIG_USB_DBG_LEVEL=-1",
+      "-DESP_PLATFORM",
+      "-DIDF_VER=\"v6.1\"",
+      "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+      "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+      "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+      "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+      "-D_GNU_SOURCE",
+      "-D_POSIX_READER_WRITER_LOCKS",
+      "-specs=config/picolibc.specs",
+      "-mlongcalls",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fno-builtin-bzero",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-O2",
+      "-fstack-protector-strong",
+      "-fstrict-volatile-bitfields",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-std=gnu23",
+      "-fzero-init-padding-bits=all",
+      "-fno-malloc-dce"
+    ]
+  },
+  {
+    "entry": "0x420283fc",
+    "name": "usb_420283fc_usb_osal_sem_take",
+    "section": ".text.usb_420283fc_usb_osal_sem_take",
+    "bindings": [
+      {
+        "offset": 10,
+        "op": "l32r",
+        "address": "0x4200015c",
+        "value": "0x40387e9c"
+      },
+      {
+        "offset": 38,
+        "op": "l32r",
+        "address": "0x420007a4",
+        "value": "0x10624dd3"
+      },
+      {
+        "offset": 50,
+        "op": "l32r",
+        "address": "0x4200015c",
+        "value": "0x40387e9c"
+      }
+    ],
+    "length": 64,
+    "sha256": "3508c5389f89e8d5718f28e7ba85d0207bb7294ded615d5ed7e6b74a29ce6df9",
+    "symbol": "usb_osal_sem_take",
+    "object": "host.o",
+    "body_bytes": 64,
+    "body_sha256": "3508c5389f89e8d5718f28e7ba85d0207bb7294ded615d5ed7e6b74a29ce6df9",
+    "identification": "host_usb",
+    "sdk_symbol": "usb_osal_sem_take",
+    "source": "src/cherryusb/osal/idf/usb_osal_idf.c",
+    "flags": [
+      "@config/includes/e8421d5f0470.rsp",
+      "-DCONFIG_USB_DBG_LEVEL=-1",
+      "-DESP_PLATFORM",
+      "-DIDF_VER=\"v6.1\"",
+      "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+      "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+      "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+      "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+      "-D_GNU_SOURCE",
+      "-D_POSIX_READER_WRITER_LOCKS",
+      "-specs=config/picolibc.specs",
+      "-mlongcalls",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fno-builtin-bzero",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-O2",
+      "-fstack-protector-strong",
+      "-fstrict-volatile-bitfields",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-std=gnu23",
+      "-fzero-init-padding-bits=all",
+      "-fno-malloc-dce"
+    ]
+  },
+  {
+    "entry": "0x4202843c",
+    "name": "usb_4202843c_usb_osal_sem_give",
+    "section": ".text.usb_4202843c_usb_osal_sem_give",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 24,
+        "op": "l32r",
+        "address": "0x420001e4",
+        "value": "0x4038a25c"
+      },
+      {
+        "offset": 39,
+        "op": "l32r",
+        "address": "0x42000b24",
+        "value": "0x40387d14"
+      },
+      {
+        "offset": 58,
+        "op": "l32r",
+        "address": "0x42000b2c",
+        "value": "0x4038a4c0"
+      },
+      {
+        "offset": 75,
+        "op": "l32r",
+        "address": "0x42000160",
+        "value": "0x40387a54"
+      },
+      {
+        "offset": 86,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 102,
+        "op": "l32r",
+        "address": "0x420000ac",
+        "value": "0x40387578"
+      }
+    ],
+    "length": 110,
+    "sha256": "c72232f6109f7c04b4793047553578aff06dcfc0b912c897cead543b8f04ff97",
+    "symbol": "usb_osal_sem_give",
+    "object": "host.o",
+    "body_bytes": 108,
+    "body_sha256": "e5a9d2daefec2070e39895d97f722431481d6ddb367eecc51be72b43003e1ede",
+    "identification": "host_usb",
+    "sdk_symbol": "usb_osal_sem_give",
+    "source": "src/cherryusb/osal/idf/usb_osal_idf.c",
+    "flags": [
+      "@config/includes/e8421d5f0470.rsp",
+      "-DCONFIG_USB_DBG_LEVEL=-1",
+      "-DESP_PLATFORM",
+      "-DIDF_VER=\"v6.1\"",
+      "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+      "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+      "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+      "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+      "-D_GNU_SOURCE",
+      "-D_POSIX_READER_WRITER_LOCKS",
+      "-specs=config/picolibc.specs",
+      "-mlongcalls",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fno-builtin-bzero",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-O2",
+      "-fstack-protector-strong",
+      "-fstrict-volatile-bitfields",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-std=gnu23",
+      "-fzero-init-padding-bits=all",
+      "-fno-malloc-dce"
+    ]
+  },
+  {
+    "entry": "0x42028524",
+    "name": "usb_42028524_usb_osal_mq_send",
+    "section": ".text.usb_42028524_usb_osal_mq_send",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 27,
+        "op": "l32r",
+        "address": "0x420001e4",
+        "value": "0x4038a25c"
+      },
+      {
+        "offset": 47,
+        "op": "l32r",
+        "address": "0x42001870",
+        "value": "0x40387c50"
+      },
+      {
+        "offset": 66,
+        "op": "l32r",
+        "address": "0x42000b2c",
+        "value": "0x4038a4c0"
+      },
+      {
+        "offset": 83,
+        "op": "l32r",
+        "address": "0x42000160",
+        "value": "0x40387a54"
+      },
+      {
+        "offset": 94,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 110,
+        "op": "l32r",
+        "address": "0x420000ac",
+        "value": "0x40387578"
+      }
+    ],
+    "length": 118,
+    "sha256": "a29a32cd28a9086b28b7a605d4e2e7c081dec5f5703f4a3b32be278dbf83a310",
+    "symbol": "usbh_queue_send_value",
+    "object": "host.o",
+    "body_bytes": 116,
+    "body_sha256": "1d753960504d0ea79fd7d1a11fbebebcb53716b5e1ed6f4d41e62e584781f182",
+    "identification": "host_usb",
+    "sdk_symbol": "usb_osal_mq_send",
+    "source": "src/cherryusb/osal/idf/usb_osal_idf.c",
+    "flags": [
+      "@config/includes/e8421d5f0470.rsp",
+      "-DCONFIG_USB_DBG_LEVEL=-1",
+      "-DESP_PLATFORM",
+      "-DIDF_VER=\"v6.1\"",
+      "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+      "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+      "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+      "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+      "-D_GNU_SOURCE",
+      "-D_POSIX_READER_WRITER_LOCKS",
+      "-specs=config/picolibc.specs",
+      "-mlongcalls",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fno-builtin-bzero",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-O2",
+      "-fstack-protector-strong",
+      "-fstrict-volatile-bitfields",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-std=gnu23",
+      "-fzero-init-padding-bits=all",
+      "-fno-malloc-dce"
+    ]
+  },
+  {
+    "entry": "0x4202859c",
+    "name": "usb_4202859c_usb_osal_mq_recv",
+    "section": ".text.usb_4202859c_usb_osal_mq_recv",
+    "bindings": [
+      {
+        "offset": 3,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 26,
+        "op": "l32r",
+        "address": "0x420001e4",
+        "value": "0x4038a25c"
+      },
+      {
+        "offset": 46,
+        "op": "l32r",
+        "address": "0x42001874",
+        "value": "0x403880e0"
+      },
+      {
+        "offset": 60,
+        "op": "l32r",
+        "address": "0x42000b2c",
+        "value": "0x4038a4c0"
+      },
+      {
+        "offset": 78,
+        "op": "l32r",
+        "address": "0x42001878",
+        "value": "0x40387d98"
+      },
+      {
+        "offset": 98,
+        "op": "l32r",
+        "address": "0x420007a4",
+        "value": "0x10624dd3"
+      },
+      {
+        "offset": 115,
+        "op": "l32r",
+        "address": "0x42001878",
+        "value": "0x40387d98"
+      },
+      {
+        "offset": 126,
+        "op": "l32r",
+        "address": "0x42000080",
+        "value": "0x3fcb3174"
+      },
+      {
+        "offset": 142,
+        "op": "l32r",
+        "address": "0x420000ac",
+        "value": "0x40387578"
+      }
+    ],
+    "length": 150,
+    "sha256": "38c5b95ce8695c5a0a8703977235005eb11280e868039abb0662512e21c6cd7f",
+    "symbol": "usb_osal_mq_recv",
+    "object": "host.o",
+    "body_bytes": 150,
+    "body_sha256": "38c5b95ce8695c5a0a8703977235005eb11280e868039abb0662512e21c6cd7f",
+    "identification": "host_usb",
+    "sdk_symbol": "usb_osal_mq_recv",
+    "source": "src/cherryusb/osal/idf/usb_osal_idf.c",
+    "flags": [
+      "@config/includes/e8421d5f0470.rsp",
+      "-DCONFIG_USB_DBG_LEVEL=-1",
+      "-DESP_PLATFORM",
+      "-DIDF_VER=\"v6.1\"",
+      "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+      "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+      "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+      "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+      "-D_GNU_SOURCE",
+      "-D_POSIX_READER_WRITER_LOCKS",
+      "-specs=config/picolibc.specs",
+      "-mlongcalls",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fno-builtin-bzero",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-O2",
+      "-fstack-protector-strong",
+      "-fstrict-volatile-bitfields",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-std=gnu23",
+      "-fzero-init-padding-bits=all",
+      "-fno-malloc-dce"
+    ]
+  },
+  {
+    "entry": "0x42028634",
+    "name": "usb_42028634_usb_osal_timer_start",
+    "section": ".text.usb_42028634_usb_osal_timer_start",
+    "bindings": [
+      {
+        "offset": 6,
+        "op": "l32r",
+        "address": "0x42000dd0",
+        "value": "0x40381c58"
+      },
+      {
+        "offset": 30,
+        "op": "l32r",
+        "address": "0x420010e4",
+        "value": "0x40381bb8"
+      },
+      {
+        "offset": 40,
+        "op": "l32r",
+        "address": "0x42000dd4",
+        "value": "0x40381b38"
+      }
+    ],
+    "length": 48,
+    "sha256": "5c8e579fa22dd67d0d25c3e1f523cedcec3b235be1f06ad0514cab94696f8e28",
+    "symbol": "usb_osal_timer_start",
+    "object": "host.o",
+    "body_bytes": 47,
+    "body_sha256": "3b2272c510c70d1c80472436495b5db368e4a70070554174703aeb45a79a0d41",
+    "identification": "host_usb",
+    "sdk_symbol": "usb_osal_timer_start",
+    "source": "src/cherryusb/osal/idf/usb_osal_idf.c",
+    "flags": [
+      "@config/includes/e8421d5f0470.rsp",
+      "-DCONFIG_USB_DBG_LEVEL=-1",
+      "-DESP_PLATFORM",
+      "-DIDF_VER=\"v6.1\"",
+      "-DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+      "-DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ",
+      "-D_GLIBCXX_HAVE_POSIX_SEMAPHORE",
+      "-D_GLIBCXX_USE_POSIX_SEMAPHORE",
+      "-D_GNU_SOURCE",
+      "-D_POSIX_READER_WRITER_LOCKS",
+      "-specs=config/picolibc.specs",
+      "-mlongcalls",
+      "-fno-builtin-memcpy",
+      "-fno-builtin-memset",
+      "-fno-builtin-bzero",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-O2",
+      "-fstack-protector-strong",
+      "-fstrict-volatile-bitfields",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-std=gnu23",
+      "-fzero-init-padding-bits=all",
+      "-fno-malloc-dce"
+    ]
+  }
+]

@@ -1,0 +1,234 @@
+@xtensa _WindowOverflow4
+@body _WindowOverflow4 0 33333
+@xtensa _WindowUnderflow4
+@body _WindowUnderflow4 0 33333
+@xtensa _xt_alloca_exc
+@body _xt_alloca_exc 0 333333333333333
+@xtensa _WindowOverflow8
+@body _WindowOverflow8 0 3333333333
+@xtensa _WindowUnderflow8
+@body _WindowUnderflow8 0 3333333333
+@xtensa _WindowOverflow12
+@body _WindowOverflow12 0 33333333333333
+@xtensa _WindowUnderflow12
+@body _WindowUnderflow12 0 33333333333333
+@xtensa _Level2Vector
+@body _Level2Vector 0 33
+@xtensa _Level3Vector
+@body _Level3Vector 0 33
+@xtensa _Level4Vector
+@body _Level4Vector 0 33
+@xtensa _Level5Vector
+@body _Level5Vector 0 33
+@xtensa _DebugExceptionVector
+@body _DebugExceptionVector 0 33
+@xtensa _NMIExceptionVector
+@body _NMIExceptionVector 0 33
+@xtensa _KernelExceptionVector
+@body _KernelExceptionVector 0 33
+@xtensa _UserExceptionVector
+@body _UserExceptionVector 0 33
+@xtensa _DoubleExceptionVector
+@body _DoubleExceptionVector 0 32333
+@xtensa _invalid_pc_placeholder
+@body _invalid_pc_placeholder 0 3
+@xtensa xt_highint4
+@body xt_highint4 0 33323323323232323333332333323
+    .zero 1
+@label xt_highint4 29 block_40375b60
+@body xt_highint4 29 32223
+    .zero 1
+@label xt_highint4 34 block_40375b6d
+@body xt_highint4 34 3
+@label xt_highint4 35 block_40375b70
+@body xt_highint4 35 333333232322333
+@label xt_highint4 50 block_40375b99
+@body xt_highint4 50 33
+@xtensa continuation_iram_4_2607
+@body continuation_iram_4_2607 0 322232233333323223
+    .zero 2
+@label continuation_iram_4_2607 18 block_40375d34
+@body continuation_iram_4_2607 18 322
+@label continuation_iram_4_2607 21 block_40375d3b
+@body continuation_iram_4_2607 21 33232323322233233
+@xtensa esp_backtrace_get_start
+@body esp_backtrace_get_start 0 3333333332
+@xtensa sub_40380e5c
+@body sub_40380e5c 0 23333333
+@xtensa sub_40380e74
+@body sub_40380e74 0 32333
+    .zero 2
+@label sub_40380e74 5 block_40380e84
+@body sub_40380e74 5 33
+    .zero 2
+@label sub_40380e74 7 block_40380e8c
+@body sub_40380e74 7 3
+    .zero 1
+@label sub_40380e74 8 block_40380e90
+@body sub_40380e74 8 3
+@xtensa _xt_user_exc
+@body _xt_user_exc 0 333
+@label _xt_user_exc 3 block_40380e9d
+@body _xt_user_exc 3 3333333332323233333333332323333333333333223323232233
+@xtensa _xt_user_exit
+@body _xt_user_exit 0 23232233
+@xtensa _xt_syscall_exc
+@body _xt_syscall_exc 0 33333333333233
+@label _xt_syscall_exc 14 block_40380f6d
+@body _xt_syscall_exc 14 33332333
+@label _xt_syscall_exc 22 block_40380f84
+@body _xt_syscall_exc 22 3
+@xtensa sub_40380f88
+@body sub_40380f88 0 3
+@xtensa _xt_coproc_exc
+@body _xt_coproc_exc 0 3333332323233232322232333333323333323323
+@label _xt_coproc_exc 40 block_40380ff8
+@body _xt_coproc_exc 40 233333322332233
+@label _xt_coproc_exc 55 block_40381020
+@body _xt_coproc_exc 55 3333
+@label _xt_coproc_exc 59 block_4038102c
+@body _xt_coproc_exc 59 3333332332322333333333333333333333
+    .zero 2
+@label _xt_coproc_exc 93 block_40381090
+@body _xt_coproc_exc 93 332323232323232323232323232323232333333333333333
+@label _xt_coproc_exc 141 block_40381110
+@body _xt_coproc_exc 141 33333
+@label _xt_coproc_exc 146 block_4038111f
+@body _xt_coproc_exc 146 33332222333333333333333333333
+    .zero 2
+@label _xt_coproc_exc 175 block_40381174
+@body _xt_coproc_exc 175 323232323232323232323232323232323333333333333333
+@label _xt_coproc_exc 223 block_403811f4
+@body _xt_coproc_exc 223 32222333
+@label _xt_coproc_exc 231 block_40381208
+@body _xt_coproc_exc 231 3333333333
+@xtensa sub_40381229
+@body sub_40381229 0 2333
+@label sub_40381229 4 block_40381234
+@body sub_40381229 4 333333323232233333
+@label sub_40381229 22 block_40381266
+@body sub_40381229 22 333333323233333
+@label sub_40381229 37 block_40381291
+@body sub_40381229 37 233232333333323333
+    .zero 2
+@body sub_40381229 55 3
+@label sub_40381229 56 block_403812c8
+@body sub_40381229 56 33
+@xtensa _xt_medint2
+@body _xt_medint2 0 333333323232233333
+@label _xt_medint2 18 block_40381302
+@body _xt_medint2 18 333333323233333
+@label _xt_medint2 33 block_4038132d
+@body _xt_medint2 33 233232333333323333
+    .zero 2
+@body _xt_medint2 51 3
+@label _xt_medint2 52 block_40381364
+@body _xt_medint2 52 33
+    .zero 2
+@body _xt_medint2 54 23232233
+@xtensa _xt_medint3
+@body _xt_medint3 0 333333323232233333
+@label _xt_medint3 18 block_403813b2
+@body _xt_medint3 18 333333323233333
+@label _xt_medint3 33 block_403813dd
+@body _xt_medint3 33 2332323333333233333
+    .zero 2
+@label _xt_medint3 52 block_40381414
+@body _xt_medint3 52 33
+    .zero 2
+@body _xt_medint3 54 2323223333
+@xtensa xt_highint5
+@body xt_highint5 0 33
+@xtensa xt_nmi
+@body xt_nmi 0 33
+@xtensa _xt_panic
+@body _xt_panic 0 233233232323233333333232
+@xtensa continuation_iram_4_24476
+@label continuation_iram_4_24476 0 block_40387547
+@body continuation_iram_4_24476 0 3
+@xtensa continuation_iram_4_24730
+@body continuation_iram_4_24730 0 3
+@xtensa _frxt_int_enter
+@body _frxt_int_enter 0 2323333333222223332223332
+@label _frxt_int_enter 25 block_4038a518
+@body _frxt_int_enter 25 22
+@xtensa _frxt_int_exit
+@body _frxt_int_exit 0 333333322222233222332233
+@label _frxt_int_exit 24 block_4038a559
+@body _frxt_int_exit 24 3333
+@label _frxt_int_exit 28 block_4038a565
+@body _frxt_int_exit 28 322
+@xtensa _frxt_dispatch
+@body _frxt_dispatch 0 33333333333322222322332
+@label _frxt_dispatch 23 block_4038a5a9
+@body _frxt_dispatch 23 33333333232323333322
+@xtensa vPortYield
+@body vPortYield 0 3322323333332333333322223222323232333
+@label vPortYield 37 block_4038a641
+@body vPortYield 37 3
+@xtensa vPortYieldFromInt
+@body vPortYieldFromInt 0 33333232223232333232
+@xtensa _frxt_task_coproc_state
+@body _frxt_task_coproc_state 0 333322332233223222323232
+@label _frxt_task_coproc_state 24 block_4038a6b4
+@body _frxt_task_coproc_state 24 2
+@label _frxt_task_coproc_state 25 block_4038a6b6
+@body _frxt_task_coproc_state 25 2
+@xtensa _frxt_coproc_exc_hook
+@body _frxt_coproc_exc_hook 0 33332233223323223
+@label _frxt_coproc_exc_hook 17 block_4038a6e4
+@body _frxt_coproc_exc_hook 17 2
+@xtensa xthal_window_spill_nw
+@body xthal_window_spill_nw 0 323333333333333333333
+@label xthal_window_spill_nw 21 block_403957a2
+@body xthal_window_spill_nw 21 33333
+@label xthal_window_spill_nw 26 block_403957b1
+@body xthal_window_spill_nw 26 32222333
+@label xthal_window_spill_nw 34 block_403957c5
+@body xthal_window_spill_nw 34 322223232222333
+@label xthal_window_spill_nw 49 block_403957e9
+@body xthal_window_spill_nw 49 3322223233222222223333
+    .zero 2
+@label xthal_window_spill_nw 71 block_40395820
+@body xthal_window_spill_nw 71 333233322
+@label xthal_window_spill_nw 80 block_40395838
+@body xthal_window_spill_nw 80 22
+    .zero 2
+@label xthal_window_spill_nw 82 block_4039583e
+@body xthal_window_spill_nw 82 3233
+@label xthal_window_spill_nw 86 block_40395849
+@body xthal_window_spill_nw 86 2333
+@label xthal_window_spill_nw 90 block_40395854
+@body xthal_window_spill_nw 90 333333233322
+@xtensa xthal_window_spill
+@body xthal_window_spill 0 3332323332332
+@xtensa xthal_restore_extra_nw
+@body xthal_restore_extra_nw 0 2323232323232323232
+@xtensa xthal_save_extra_nw
+@body xthal_save_extra_nw 0 3232323232323232322
+@xtensa _xt_context_save
+@body _xt_context_save 0 22222222223333333323323332323332332
+@label _xt_context_save 35 block_4039595d
+@body _xt_context_save 35 33333333333333333333333322
+@xtensa _xt_context_restore
+@body _xt_context_restore 0 233233333332322222222223332
+@xtensa _xt_coproc_release
+@body _xt_coproc_release 0 323323233
+@label _xt_coproc_release 9 block_40395a20
+@body _xt_coproc_release 9 233333
+@label _xt_coproc_release 15 block_40395a31
+@body _xt_coproc_release 15 232
+@label _xt_coproc_release 18 block_40395a38
+@body _xt_coproc_release 18 2332232
+@xtensa _xt_coproc_savecs
+@body _xt_coproc_savecs 0 322322332322
+@label _xt_coproc_savecs 12 block_40395a69
+@body _xt_coproc_savecs 12 322
+@label _xt_coproc_savecs 15 block_40395a70
+@body _xt_coproc_savecs 15 2
+@xtensa _xt_coproc_restorecs
+@body _xt_coproc_restorecs 0 232233232322
+@label _xt_coproc_restorecs 12 block_40395a91
+@body _xt_coproc_restorecs 12 322
+@label _xt_coproc_restorecs 15 block_40395a98
+@body _xt_coproc_restorecs 15 2

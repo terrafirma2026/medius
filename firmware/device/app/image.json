@@ -1,0 +1,57 @@
+{
+  "chip": "ESP32-S3",
+  "role": "device",
+  "kind": "app",
+  "entry": 1077370624,
+  "sha256": "9aee0d9c9a780e8a26314fe9fe2cae078b738b3428ac4423bfeedb1a463a3db3",
+  "segments": [
+    {
+      "section": ".drom_0",
+      "address": 1006960672,
+      "size": 36092,
+      "sha256": "4647a2a6eb8d605189ceeee14d2e99c3470e8dbeb1df07900e300b43c0384652"
+    },
+    {
+      "section": ".dram_1",
+      "address": 1070297344,
+      "size": 29428,
+      "sha256": "459f9875da19c742675d1c9b9626b6dfcce3bc86629319946ede89d477577564"
+    },
+    {
+      "section": ".irom_2",
+      "address": 1107296288,
+      "size": 320172,
+      "sha256": "cf8d288305104d3bb48413a808bfb15f18a37575a6c5bc000c93eec74559ae59"
+    },
+    {
+      "section": ".dram_3",
+      "address": 1070326772,
+      "size": 33832,
+      "sha256": "c5727ffe3d3fb06566f61d7af1d4cc9309a70b7729117446ca4b1a9eede18145"
+    },
+    {
+      "section": ".iram_4",
+      "address": 1077362688,
+      "size": 208908,
+      "sha256": "4497f4fc13b19e467c5d0c92eaac4a32dd68aa781cb3af27767d22125e4a4ea8"
+    },
+    {
+      "section": ".rtc_5",
+      "address": 1342177448,
+      "size": 36,
+      "sha256": "6db65fd59fd356f6729140571b5bcd6bb3b83492a16e1bf0a3884442fc3c8a0e"
+    }
+  ],
+  "coverage": {
+    "data": 99388,
+    "literal_bytes": 16872,
+    "padding": 5998,
+    "c_linked_bytes": 128028,
+    "instruction_bytes": 378182,
+    "instructions": 142036,
+    "functions": 2962,
+    "named": 1949,
+    "c_functions": 1602,
+    "decoded_instructions": 191021
+  }
+}
